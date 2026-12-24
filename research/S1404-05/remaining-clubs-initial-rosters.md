@@ -54,6 +54,12 @@ The master player registry currently contains 454 unique player IDs. The canonic
 - Mes Rafsanjan roster expanded with Ahmadreza Zendehrouh (21 apps, 21 starts, 1,710 minutes, 0 goals, 2 assists) and Milad Fakhreddini (21 apps, 19 starts, 1,622 minutes, 0 goals, 2 assists), using FBref league-only rows.
 - Canonical records, player registry and source registry were updated together. Mehdi Sharifi's Mes Rafsanjan spell remains separate from his Fajr Sepasi spell.
 
+## Zob Ahan goalkeeper update
+
+- FBref league-only goalkeeping data updated Davoud Noushi Soufiani to 11 appearances, 11 starts and 964 minutes, and Parsa Jafari to 11 appearances, 10 starts and 922 minutes.
+- Parsa Jafari's earlier appearance count from the roster-source compilation differed; the FBref league table is used for the league record and the discrepancy is noted in the player record.
+- Source: [FBref Zob Ahan 2025-26](https://fbref.com/en/squads/f8106fc0/2025-2026/Zob-Ahan-Stats).
+
 ## Competition separation and uncertainty
 
 Fussball Europa's Sepahan season page says 30 players were used and 3 competitions were played. Its player appearances/goals/assists are across all official competitions; they are used only for roster/position/transfer context, not copied into league-only fields.
@@ -68,7 +74,7 @@ FBref's Tractor page reports a league team record of 9-10-3 and 27-12 goals, whi
 - Ratings remain null.
 - Conflicts between sources are not silently resolved. Source provenance and provisional notes are retained.
 - Some source spellings are abbreviated or transliterated; Persian spellings are working normalizations and can be improved later.
-- Current structural validation: 453 unique player IDs; 88 unique sources; 392 unique player-season records; all 477 club roster references resolve; all record and roster source IDs resolve; no duplicate player IDs within a club file; all 16 JSON squad files parse; all 393 entries with league appearance data have canonical records with matching apps/goals/assists.
+- Current structural validation: 453 unique player IDs; 89 unique sources; 392 unique player-season records; all 477 club roster references resolve; all record and roster source IDs resolve; no duplicate player IDs within a club file; all 16 JSON squad files parse; all 393 entries with league appearance data have canonical records with matching apps/goals/assists.
 
 ## Files
 

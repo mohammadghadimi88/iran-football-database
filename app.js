@@ -61,8 +61,8 @@
       if(playable.length<2) throw new Error("فهرست بازیکنان بارگذاری نشد. لطفاً اتصال را بررسی و دوباره تلاش کن. فایل‌های ناموفق: "+failedFiles.join("، "));
       state.seasonRows=playable;
       populateClubSelect();
-      const seasons=[...new Set(playable.map(r=>r.season_id))];
-      $("season-availability").textContent="در حال حاضر "+faDigits(seasons.length)+" فصل و "+faDigits(playable.length)+" باشگاه قابل بازی است. با اضافه‌شدن داده‌ها، فصل‌های بیشتری فعال می‌شوند.";
+      const availableSeasons=[...new Set(playable.map(r=>r.season_id))];
+      $("season-availability").textContent="در حال حاضر "+faDigits(availableSeasons.length)+" فصل و "+faDigits(playable.length)+" باشگاه قابل بازی است. با اضافه‌شدن داده‌ها، فصل‌های بیشتری فعال می‌شوند.";
       $("data-status").textContent=faDigits(playable.length)+" باشگاه · "+faDigits(seasons.length)+" فصل آماده";
       if(progress) progress.textContent="آماده شد؛ بازی را شروع کن.";
       show("setup-screen");

@@ -139,15 +139,19 @@
       "name_en": "Danial Esmaeilifar",
       "position_group": "DF",
       "shirt_number": 11,
-      "league_appearances": 21,
+      "league_appearances": 22,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-2025-26"
       ],
       "goals": 2,
-      "notes": "2025-26 competition-specific player statistics: 21 appearances, 2 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 22 apps, 21 starts, 1896 minutes, 2 goals, 3 assists.",
+      "starts": 21,
+      "minutes": 1896,
+      "assists": 3
     },
     {
       "player_id": "P00000036",
@@ -441,15 +445,19 @@
       "name_en": "Amirhossein Hosseinzadeh",
       "position_group": "FW",
       "shirt_number": 99,
-      "league_appearances": 21,
+      "league_appearances": 22,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-2025-26"
       ],
       "goals": 10,
-      "notes": "2025-26 competition-specific player statistics: 21 appearances, 10 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 22 apps, 22 starts, 1975 minutes, 10 goals, 4 assists.",
+      "starts": 22,
+      "minutes": 1975,
+      "assists": 4
     }
   ],
   "notes": [

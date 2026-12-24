@@ -1,0 +1,56 @@
+{
+  "season_id": "S1404",
+  "club_id": "CL041",
+  "club_name_fa": "ملوان بندرانزلی",
+  "club_name_en": "Malavan",
+  "competition_name": "Persian Gulf Pro League",
+  "roster_basis": "Initial season-specific roster/player list compiled from the sources listed per player. Coverage is partial where source previews expose only part of the squad.",
+  "roster_status": "initial_compiled_partial",
+  "player_count": 2,
+  "players": [
+    {
+      "player_id": "P00000150",
+      "name_fa": "فرزاد طیبی‌پور",
+      "name_en": "Farzad Tayebipour",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": 22,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-MALAVAN-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000151",
+      "name_fa": "افشار صداقت",
+      "name_en": "Afshar Sedaghat",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-MALAVAN-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    }
+  ],
+  "notes": [
+    "This is an initial partial roster, not a complete list of all registered players or all league appearances.",
+    "Where competition statistics were explicitly visible, appearances and goals were transcribed; unknown fields remain null.",
+    "Players listed only in a squad roster are not assumed to have appeared in the league.",
+    "Expand and correct these lists in later passes; do not block coverage of the remaining clubs."
+  ]
+}

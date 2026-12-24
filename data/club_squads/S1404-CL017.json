@@ -14,15 +14,18 @@
       "name_en": "Alireza Beiranvand",
       "position_group": "GK",
       "shirt_number": 1,
-      "league_appearances": 18,
+      "league_appearances": 19,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 0,
-      "notes": "2025-26 competition-specific player statistics: 18 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 19 apps, 19 starts, 1710 minutes, 0 goals.",
+      "starts": 19,
+      "minutes": 1710
     },
     {
       "player_id": "P00000028",
@@ -51,10 +54,13 @@
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 0,
-      "notes": "2025-26 competition-specific player statistics: 2 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 2 apps, 2 starts, 180 minutes, 0 goals.",
+      "starts": 2,
+      "minutes": 180
     },
     {
       "player_id": "P00000030",
@@ -75,15 +81,19 @@
       "name_en": "Mehdi Shiri",
       "position_group": "DF",
       "shirt_number": 2,
-      "league_appearances": 10,
+      "league_appearances": 20,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 0,
-      "notes": "2025-26 competition-specific player statistics: 10 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 20 apps, 10 starts, 872 minutes, 0 goals, 0 assists.",
+      "starts": 10,
+      "minutes": 872,
+      "assists": 0
     },
     {
       "player_id": "P00000032",
@@ -91,15 +101,18 @@
       "name_en": "Shoja Khalilzadeh",
       "position_group": "DF",
       "shirt_number": 3,
-      "league_appearances": 20,
+      "league_appearances": 21,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 0,
-      "notes": "2025-26 competition-specific player statistics: 20 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 21 apps, 21 starts, 1881 minutes, 0 goals.",
+      "starts": 21,
+      "minutes": 1881
     },
     {
       "player_id": "P00000033",
@@ -107,15 +120,18 @@
       "name_en": "Aleksandar Sedlar",
       "position_group": "DF",
       "shirt_number": 4,
-      "league_appearances": 19,
+      "league_appearances": 20,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 0,
-      "notes": "2025-26 competition-specific player statistics: 19 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 20 apps, 20 starts, 1800 minutes, 0 goals.",
+      "starts": 20,
+      "minutes": 1800
     },
     {
       "player_id": "P00000034",
@@ -145,7 +161,8 @@
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
         "SRC-TRIBUNA-TRACTOR-2025-26",
-        "SRC-FBREF-TRACTOR-2025-26"
+        "SRC-FBREF-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 2,
       "notes": "FBref 2025-26 Persian Gulf Pro League table: 22 apps, 21 starts, 1896 minutes, 2 goals, 3 assists.",
@@ -172,15 +189,18 @@
       "name_en": "Sadegh Moharrami",
       "position_group": "DF",
       "shirt_number": 18,
-      "league_appearances": 6,
+      "league_appearances": 13,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 0,
-      "notes": "2025-26 competition-specific player statistics: 6 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 13 apps, 4 starts, 427 minutes, 0 goals.",
+      "starts": 4,
+      "minutes": 427
     },
     {
       "player_id": "P00000038",
@@ -188,15 +208,18 @@
       "name_en": "Mohammad Naderi",
       "position_group": "DF",
       "shirt_number": 22,
-      "league_appearances": 18,
+      "league_appearances": 21,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 0,
-      "notes": "2025-26 competition-specific player statistics: 18 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 21 apps, 19 starts, 1625 minutes, 0 goals.",
+      "starts": 19,
+      "minutes": 1625
     },
     {
       "player_id": "P00000039",
@@ -204,15 +227,18 @@
       "name_en": "Farshad Faraji",
       "position_group": "DF",
       "shirt_number": 33,
-      "league_appearances": 2,
+      "league_appearances": 3,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 0,
-      "notes": "2025-26 competition-specific player statistics: 2 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 3 apps, 2 starts, 189 minutes, 0 goals.",
+      "starts": 2,
+      "minutes": 189
     },
     {
       "player_id": "P00000040",
@@ -249,15 +275,18 @@
       "name_en": "Igor Postonjski",
       "position_group": "MF",
       "shirt_number": 7,
-      "league_appearances": 6,
+      "league_appearances": 8,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 0,
-      "notes": "2025-26 competition-specific player statistics: 6 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 8 apps, 7 starts, 594 minutes, 0 goals.",
+      "starts": 7,
+      "minutes": 594
     },
     {
       "player_id": "P00000043",
@@ -265,15 +294,19 @@
       "name_en": "Tibor Halilović",
       "position_group": "MF",
       "shirt_number": 8,
-      "league_appearances": 15,
+      "league_appearances": 21,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 0,
-      "notes": "2025-26 competition-specific player statistics: 15 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 21 apps, 15 starts, 1466 minutes, 0 goals, 2 assists.",
+      "starts": 15,
+      "minutes": 1466,
+      "assists": 2
     },
     {
       "player_id": "P00000044",
@@ -281,15 +314,19 @@
       "name_en": "Odildzhon Khamrobekov",
       "position_group": "MF",
       "shirt_number": 21,
-      "league_appearances": 15,
+      "league_appearances": 19,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 0,
-      "notes": "2025-26 competition-specific player statistics: 15 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 19 apps, 14 starts, 1127 minutes, 0 goals, 2 assists.",
+      "starts": 14,
+      "minutes": 1127,
+      "assists": 2
     },
     {
       "player_id": "P00000045",
@@ -297,15 +334,18 @@
       "name_en": "Regi Lushkja",
       "position_group": "MF",
       "shirt_number": 31,
-      "league_appearances": 10,
+      "league_appearances": 18,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 3,
-      "notes": "2025-26 competition-specific player statistics: 10 appearances, 3 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 18 apps, 6 starts, 613 minutes, 3 goals.",
+      "starts": 6,
+      "minutes": 613
     },
     {
       "player_id": "P00000046",
@@ -313,15 +353,19 @@
       "name_en": "Mehdi Torabi",
       "position_group": "MF",
       "shirt_number": 9,
-      "league_appearances": 15,
+      "league_appearances": 18,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 0,
-      "notes": "2025-26 competition-specific player statistics: 15 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 18 apps, 16 starts, 1197 minutes, 0 goals, 4 assists.",
+      "starts": 16,
+      "minutes": 1197,
+      "assists": 4
     },
     {
       "player_id": "P00000047",
@@ -329,15 +373,18 @@
       "name_en": "Tomislav Štrkalj",
       "position_group": "FW",
       "shirt_number": 19,
-      "league_appearances": 8,
+      "league_appearances": 19,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 1,
-      "notes": "2025-26 competition-specific player statistics: 8 appearances, 1 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 19 apps, 6 starts, 637 minutes, 1 goals.",
+      "starts": 6,
+      "minutes": 637
     },
     {
       "player_id": "P00000048",
@@ -345,15 +392,18 @@
       "name_en": "Mehdi Hashemnejad",
       "position_group": "FW",
       "shirt_number": 20,
-      "league_appearances": 19,
+      "league_appearances": 22,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 3,
-      "notes": "2025-26 competition-specific player statistics: 19 appearances, 3 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 22 apps, 19 starts, 1665 minutes, 3 goals.",
+      "starts": 19,
+      "minutes": 1665
     },
     {
       "player_id": "P00000049",
@@ -361,15 +411,19 @@
       "name_en": "Domagoj Drožđek",
       "position_group": "FW",
       "shirt_number": 25,
-      "league_appearances": 15,
+      "league_appearances": 20,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
-        "SRC-TRIBUNA-TRACTOR-2025-26"
+        "SRC-TRIBUNA-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 6,
-      "notes": "2025-26 competition-specific player statistics: 15 appearances, 6 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref 2025-26 Persian Gulf Pro League table: 20 apps, 16 starts, 1457 minutes, 6 goals, 1 assists.",
+      "starts": 16,
+      "minutes": 1457,
+      "assists": 1
     },
     {
       "player_id": "P00000050",
@@ -451,7 +505,8 @@
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
         "SRC-FBREF-TRACTOR-ROSTER-2025-26",
         "SRC-TRIBUNA-TRACTOR-2025-26",
-        "SRC-FBREF-TRACTOR-2025-26"
+        "SRC-FBREF-TRACTOR-2025-26",
+        "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
       ],
       "goals": 10,
       "notes": "FBref 2025-26 Persian Gulf Pro League table: 22 apps, 22 starts, 1975 minutes, 10 goals, 4 assists.",

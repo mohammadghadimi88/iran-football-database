@@ -1,0 +1,532 @@
+{
+  "season_id": "S1404",
+  "club_id": "CL004",
+  "club_name_fa": "استقلال",
+  "club_name_en": "Esteghlal",
+  "competition_name": "Persian Gulf Pro League",
+  "roster_basis": "Players with recorded league appearances in the current initial player-season dataset; not necessarily the complete registration list.",
+  "roster_status": "initial_compiled_partially_verified",
+  "player_count": 26,
+  "players": [
+    {
+      "player_id": "P00000001",
+      "name_fa": "علیرضا کوشکی",
+      "name_en": "Ali Reza Kooshki",
+      "position_group": "MF",
+      "secondary_positions": [],
+      "league_appearances": 22,
+      "starts": 20,
+      "minutes": 1673,
+      "goals": 3,
+      "assists": 3,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000002",
+      "name_fa": "صالح حردانی",
+      "name_en": "Saleh Hardani",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": 18,
+      "starts": 17,
+      "minutes": 1504,
+      "goals": 0,
+      "assists": 2,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000003",
+      "name_fa": "امیرمحمد رزاقی‌نیا",
+      "name_en": "Amirmohammad Razzaghinia",
+      "position_group": "MF",
+      "secondary_positions": [],
+      "league_appearances": 21,
+      "starts": 17,
+      "minutes": 1494,
+      "goals": 0,
+      "assists": 0,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000004",
+      "name_fa": "سامان فلاح",
+      "name_en": "Saman Fallah",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": 17,
+      "starts": 17,
+      "minutes": 1454,
+      "goals": 1,
+      "assists": 1,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000005",
+      "name_fa": "یاسر آسانی",
+      "name_en": "Jasir Asani",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": 19,
+      "starts": 16,
+      "minutes": 1523,
+      "goals": 7,
+      "assists": 3,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000006",
+      "name_fa": "منیر الحدادی",
+      "name_en": "Munir El Haddadi",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": 18,
+      "starts": 16,
+      "minutes": 1385,
+      "goals": 3,
+      "assists": 3,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000007",
+      "name_fa": "روزبه چشمی",
+      "name_en": "Rouzbeh Cheshmi",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": 15,
+      "starts": 14,
+      "minutes": 1070,
+      "goals": 1,
+      "assists": 0,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000008",
+      "name_fa": "حسین گودرزی",
+      "name_en": "Hossein Goudarzi",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": 17,
+      "starts": 13,
+      "minutes": 1229,
+      "goals": 1,
+      "assists": 0,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000009",
+      "name_fa": "سعید سحرخیزان",
+      "name_en": "Saeid Saharkhizan",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": 21,
+      "starts": 13,
+      "minutes": 1192,
+      "goals": 4,
+      "assists": 1,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000010",
+      "name_fa": "رستم آشورماتوف",
+      "name_en": "Rustam Ashurmatov",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": 14,
+      "starts": 13,
+      "minutes": 1178,
+      "goals": 1,
+      "assists": 0,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000011",
+      "name_fa": "آنتونیو آدان",
+      "name_en": "Antonio Adán",
+      "position_group": "GK",
+      "secondary_positions": [],
+      "league_appearances": 13,
+      "starts": 12,
+      "minutes": 1113,
+      "goals": 0,
+      "assists": 0,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000012",
+      "name_fa": "حبیب فرعباسی",
+      "name_en": "Habib Farabbasi",
+      "position_group": "GK",
+      "secondary_positions": [],
+      "league_appearances": 10,
+      "starts": 10,
+      "minutes": 867,
+      "goals": 0,
+      "assists": 0,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000013",
+      "name_fa": "ابوالفضل جلالی",
+      "name_en": "Abolfazl Jalali",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": 10,
+      "starts": 9,
+      "minutes": 740,
+      "goals": 1,
+      "assists": 1,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000014",
+      "name_fa": "مهران احمدی",
+      "name_en": "Mehran Ahmadi",
+      "position_group": "MF",
+      "secondary_positions": [],
+      "league_appearances": 12,
+      "starts": 9,
+      "minutes": 667,
+      "goals": 1,
+      "assists": 1,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000015",
+      "name_fa": "دیدیه اندونگ",
+      "name_en": "Didier Ibrahim Ndong",
+      "position_group": "MF",
+      "secondary_positions": [],
+      "league_appearances": 10,
+      "starts": 8,
+      "minutes": 824,
+      "goals": 0,
+      "assists": 0,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000016",
+      "name_fa": "محمدحسین اسلامی",
+      "name_en": "Mohammadhossein Eslami",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": 16,
+      "starts": 6,
+      "minutes": 520,
+      "goals": 1,
+      "assists": 1,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000017",
+      "name_fa": "اسماعیل قلی‌زاده",
+      "name_en": "Esmaeil Gholizadeh",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": 16,
+      "starts": 5,
+      "minutes": 604,
+      "goals": 1,
+      "assists": 3,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000018",
+      "name_fa": "عارف غلامی",
+      "name_en": "Aref Gholami",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": 9,
+      "starts": 5,
+      "minutes": 479,
+      "goals": 0,
+      "assists": 0,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000019",
+      "name_fa": "ابوالفضل زمانی",
+      "name_en": "Abolfazl Zamani",
+      "position_group": "MF",
+      "secondary_positions": [],
+      "league_appearances": 7,
+      "starts": 1,
+      "minutes": 157,
+      "goals": 0,
+      "assists": 0,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000020",
+      "name_fa": "موسی جنپو",
+      "name_en": "Moussa Djenepo",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": 9,
+      "starts": 1,
+      "minutes": 142,
+      "goals": 0,
+      "assists": 0,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000021",
+      "name_fa": "جلال‌الدین ماشاریپوف",
+      "name_en": "Jaloliddin Masharipov",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": 1,
+      "starts": 0,
+      "minutes": 16,
+      "goals": 0,
+      "assists": 0,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-EST-2025-26",
+        "SRC-ALLFOOTBALL-EST-2025-26"
+      ],
+      "notes": "Recorded as a player with at least one league appearance. Position and statistics follow FBref's season competition table. All Football independently reports 28 players used but its accessible preview exposes only part of the player table."
+    },
+    {
+      "player_id": "P00000022",
+      "name_fa": "آرمین سهرابیان",
+      "name_en": "Armin Sohrabian",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": 5,
+      "starts": 4,
+      "minutes": 348,
+      "goals": 0,
+      "assists": 0,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-PLAYER-SOHRABIAN-2025-26"
+      ],
+      "notes": "FBref player-specific season profile reports these Persian Gulf Pro League figures for Esteghlal. Not counted as fully verified until cross-checked against official match sheets or a second independent player-level source."
+    },
+    {
+      "player_id": "P00000023",
+      "name_fa": "محمدرضا آزادی",
+      "name_en": "Mohammadreza Azadi",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": 15,
+      "starts": 4,
+      "minutes": 443,
+      "goals": 0,
+      "assists": 0,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-PLAYER-AZADI-2025-26"
+      ],
+      "notes": "FBref player-specific season profile reports these Persian Gulf Pro League figures for Esteghlal. Not counted as fully verified until cross-checked against official match sheets or a second independent player-level source."
+    },
+    {
+      "player_id": "P00000024",
+      "name_fa": "داکنز نازون",
+      "name_en": "Duckens Nazon",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": 10,
+      "starts": 4,
+      "minutes": 429,
+      "goals": 1,
+      "assists": 1,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-PLAYER-NAZON-2025-26"
+      ],
+      "notes": "FBref player-specific season profile reports these Persian Gulf Pro League figures for Esteghlal. Not counted as fully verified until cross-checked against official match sheets or a second independent player-level source."
+    },
+    {
+      "player_id": "P00000025",
+      "name_fa": "عارف آقاسی",
+      "name_en": "Aref Aghasi",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": 5,
+      "starts": 4,
+      "minutes": 327,
+      "goals": 0,
+      "assists": 0,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-PLAYER-AGHASI-2025-26"
+      ],
+      "notes": "FBref player-specific season profile reports these Persian Gulf Pro League figures for Esteghlal. Not counted as fully verified until cross-checked against official match sheets or a second independent player-level source."
+    },
+    {
+      "player_id": "P00000026",
+      "name_fa": "رامین رضاییان",
+      "name_en": "Ramin Rezaeian",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": 7,
+      "starts": 4,
+      "minutes": 401,
+      "goals": 1,
+      "assists": 1,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-PLAYER-REZAEIAN-2025-26"
+      ],
+      "notes": "FBref player-specific season profile reports these Persian Gulf Pro League figures for Esteghlal. Not counted as fully verified until cross-checked against official match sheets or a second independent player-level source."
+    }
+  ],
+  "notes": [
+    "Derived from the existing 26 player-season records for Esteghlal.",
+    "The roster file is a convenient season/club view; canonical player statistics remain in data/player_season_records.json.",
+    "Known discrepancies in total squad count and team statistics are documented in research/S1404-05/CL004-esteghlal.md."
+  ]
+}

@@ -1,1 +1,170 @@
-[]
+[
+  {
+    "player_id": "P00000001",
+    "name_fa": "علیرضا کوشکی",
+    "name_en": "Ali Reza Kooshki",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000002",
+    "name_fa": "صالح حردانی",
+    "name_en": "Saleh Hardani",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000003",
+    "name_fa": "امیرمحمد رزاقی‌نیا",
+    "name_en": "Amirmohammad Razzaghinia",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000004",
+    "name_fa": "سامان فلاح",
+    "name_en": "Saman Fallah",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000005",
+    "name_fa": "یاسر آسانی",
+    "name_en": "Jasir Asani",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000006",
+    "name_fa": "منیر الحدادی",
+    "name_en": "Munir El Haddadi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000007",
+    "name_fa": "روزبه چشمی",
+    "name_en": "Rouzbeh Cheshmi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000008",
+    "name_fa": "حسین گودرزی",
+    "name_en": "Hossein Goudarzi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000009",
+    "name_fa": "سعید سحرخیزان",
+    "name_en": "Saeid Saharkhizan",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000010",
+    "name_fa": "رستم آشورماتوف",
+    "name_en": "Rustam Ashurmatov",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000011",
+    "name_fa": "آنتونیو آدان",
+    "name_en": "Antonio Adán",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000012",
+    "name_fa": "حبیب فرعباسی",
+    "name_en": "Habib Farabbasi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000013",
+    "name_fa": "ابوالفضل جلالی",
+    "name_en": "Abolfazl Jalali",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000014",
+    "name_fa": "مهران احمدی",
+    "name_en": "Mehran Ahmadi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000015",
+    "name_fa": "دیدیه اندونگ",
+    "name_en": "Didier Ibrahim Ndong",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000016",
+    "name_fa": "محمدحسین اسلامی",
+    "name_en": "Mohammadhossein Eslami",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000017",
+    "name_fa": "اسماعیل قلی‌زاده",
+    "name_en": "Esmaeil Gholizadeh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000018",
+    "name_fa": "عارف غلامی",
+    "name_en": "Aref Gholami",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000019",
+    "name_fa": "ابوالفضل زمانی",
+    "name_en": "Abolfazl Zamani",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000020",
+    "name_fa": "موسی جنپو",
+    "name_en": "Moussa Djenepo",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000021",
+    "name_fa": "جلال‌الدین ماشاریپوف",
+    "name_en": "Jaloliddin Masharipov",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  }
+]

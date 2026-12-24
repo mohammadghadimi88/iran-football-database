@@ -742,5 +742,19 @@
       "shirt_numbers"
     ],
     "notes": "Season-specific roster page; search preview exposes goalkeepers, defenders and midfielders."
+  },
+  {
+    "source_id": "SRC-FBREF-PAYKAN-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Paykan Roster Details",
+    "url": "https://fbref.com/en/squads/c659a2f9/2025-2026/roster/Paykan-Roster-Details",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_roster",
+      "player_identity",
+      "positions"
+    ],
+    "notes": "Season-specific roster page; search preview confirms goalkeeper Ahmad Gohari."
   }
 ]

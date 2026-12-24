@@ -56,7 +56,7 @@ function nextPick(){
  $("pick-title").textContent="قرعه این نوبت: "+(club(s.club_id)?.name_fa||s.club_name_fa);
  $("pick-sub").textContent="یک "+pos(need)+" انتخاب کن · انتخاب "+fa(state.lineup.length+1)+" از ۱۱";
  const players=s.players.filter(p=>(p.position_group===need||!p.position_group)&&!state.used.has(p.player_id));
- $("players").innerHTML=players.map(p=>'<button class="player" data-id="'+esc(p.player_id)+'"><b>'+esc(p.name_fa)+'</b><small>'+(p.position_group?pos(p.position_group):'پست ثبت نشده · جایگاه بازی: '+pos(need))+' · '+(ratingInfo(p).status==="estimated_from_S1404"?"ریتینگ موقت "+fa(ratingInfo(p).value):"امتیاز پایه "+fa(ratingInfo(p).value))+'</small></button>').join("");
+ $("players").innerHTML=players.map(p=>'<button class="player" data-id="'+esc(p.player_id)+'"><b>'+esc(p.name_fa)+'</b><small>'+(p.position_group?pos(p.position_group):'پست ثبت نشده · جایگاه بازی: '+pos(need))+' · '+(ratingInfo(p).status==="estimated_from_S1404"?"ریتینگ آزمایشی "+fa(ratingInfo(p).value):"داده ناکافی · امتیاز خنثی "+fa(ratingInfo(p).value))+'</small></button>').join("");
  $("progress").textContent=fa(state.lineup.length)+" / ۱۱";
  $("picked").innerHTML=state.lineup.map((x,i)=>'<span>'+fa(i+1)+'. '+esc(x.player.name_fa)+' <small>('+esc(x.clubName)+')</small></span>').join("");
  show("draft");

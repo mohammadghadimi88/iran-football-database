@@ -2581,5 +2581,341 @@
       "SRC-NFT-SEPAHAN-2025-26"
     ],
     "notes": "2025-26 competition-specific player statistics: 6 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+  },
+  {
+    "record_id": "PSR-S1404-CL041-P00000262",
+    "player_id": "P00000262",
+    "season_id": "S1404",
+    "club_id": "CL041",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 20,
+    "starts": 20,
+    "minutes": 1422,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-MALAVAN-STATS"
+    ],
+    "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL016-P00000263",
+    "player_id": "P00000263",
+    "season_id": "S1404",
+    "club_id": "CL016",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 21,
+    "starts": 21,
+    "minutes": 1828,
+    "goals": 1,
+    "assists": 2,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-PAYKAN-STATS"
+    ],
+    "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL016-P00000264",
+    "player_id": "P00000264",
+    "season_id": "S1404",
+    "club_id": "CL016",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 22,
+    "starts": 21,
+    "minutes": 1773,
+    "goals": 2,
+    "assists": 2,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-PAYKAN-STATS"
+    ],
+    "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL016-P00000265",
+    "player_id": "P00000265",
+    "season_id": "S1404",
+    "club_id": "CL016",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 22,
+    "starts": 20,
+    "minutes": 1595,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-PAYKAN-STATS"
+    ],
+    "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL016-P00000266",
+    "player_id": "P00000266",
+    "season_id": "S1404",
+    "club_id": "CL016",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": 19,
+    "minutes": 1685,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-PAYKAN-STATS"
+    ],
+    "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL016-P00000267",
+    "player_id": "P00000267",
+    "season_id": "S1404",
+    "club_id": "CL016",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": 16,
+    "minutes": 1338,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-PAYKAN-STATS"
+    ],
+    "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL016-P00000268",
+    "player_id": "P00000268",
+    "season_id": "S1404",
+    "club_id": "CL016",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 16,
+    "starts": 13,
+    "minutes": 1075,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-PAYKAN-STATS"
+    ],
+    "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL016-P00000269",
+    "player_id": "P00000269",
+    "season_id": "S1404",
+    "club_id": "CL016",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 17,
+    "starts": 13,
+    "minutes": 1036,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-PAYKAN-STATS"
+    ],
+    "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL016-P00000270",
+    "player_id": "P00000270",
+    "season_id": "S1404",
+    "club_id": "CL016",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": 11,
+    "minutes": 1018,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-PAYKAN-STATS"
+    ],
+    "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL033-P00000242",
+    "player_id": "P00000242",
+    "season_id": "S1404",
+    "club_id": "CL033",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 5,
+    "starts": 5,
+    "minutes": 450,
+    "goals": null,
+    "assists": null,
+    "primary_position": "GK",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-FAJR-STATS"
+    ],
+    "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL033-P00000271",
+    "player_id": "P00000271",
+    "season_id": "S1404",
+    "club_id": "CL033",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 21,
+    "starts": 20,
+    "minutes": 1762,
+    "goals": 1,
+    "assists": 0,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-FAJR-STATS"
+    ],
+    "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL033-P00000272",
+    "player_id": "P00000272",
+    "season_id": "S1404",
+    "club_id": "CL033",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 23,
+    "starts": 20,
+    "minutes": 1756,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-FAJR-STATS"
+    ],
+    "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT002-P00000144",
+    "player_id": "P00000144",
+    "season_id": "S1404",
+    "club_id": "EXT002",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": 19,
+    "minutes": 1662,
+    "goals": 0,
+    "assists": 0,
+    "primary_position": "GK",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-CHADOR-STATS"
+    ],
+    "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL006-P00000273",
+    "player_id": "P00000273",
+    "season_id": "S1404",
+    "club_id": "CL006",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 21,
+    "starts": 21,
+    "minutes": 1890,
+    "goals": 1,
+    "assists": 0,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-ESTKHZ-STATS"
+    ],
+    "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL006-P00000274",
+    "player_id": "P00000274",
+    "season_id": "S1404",
+    "club_id": "CL006",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 21,
+    "starts": 21,
+    "minutes": 1871,
+    "goals": 0,
+    "assists": 0,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-ESTKHZ-STATS"
+    ],
+    "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL006-P00000275",
+    "player_id": "P00000275",
+    "season_id": "S1404",
+    "club_id": "CL006",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 20,
+    "starts": 20,
+    "minutes": 1719,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-ESTKHZ-STATS"
+    ],
+    "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
   }
 ]

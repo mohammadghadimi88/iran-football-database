@@ -1365,5 +1365,39 @@
       "listed_positions"
     ],
     "notes": "Competition-specific FBref team page. Updated visible rows for Ali Alipour (22 apps, 22 starts, 1,942 min, 6 goals, 6 assists), Payam Niazmand (21, 21, 1,890 min, 0 goals, 0 assists) and Hossein Kanaanizadegan (18, 17, 1,482 min, 1 goal; assists not exposed in retrieved excerpt)."
+  },
+  {
+    "source_id": "SRC-FBREF-ESTKHZ-STATS-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Esteghlal Khuzestan standard and playing-time statistics — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/squads/dbad5f2c/2025-2026/Esteghlal-Khuzestan-Stats",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists",
+      "player_identity"
+    ],
+    "notes": "Visible league rows: Mohammadreza Mehdizadeh (21 apps, 21 starts, 1,890 min, 1 goal); Mohammadmahdi Ahmadi (21, 21, 1,871 min); Mohammad Javad Kia (18, 18, 1,620 min); Omid Afshin (4, 4, 360 min); Ghasem Latifi (21, 18, 1,610 min); Sajjad Danaye Baghaki (20, 16, 1,267 min)."
+  },
+  {
+    "source_id": "SRC-FBREF-MES-STATS-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Mes Rafsanjan standard statistics — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/players/29658655/Mehdi-Sharifi",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists",
+      "player_identity"
+    ],
+    "notes": "FBref individual player page separates the two 2025-26 club spells: Mes Rafsanjan 11 apps, 9 starts, 743 minutes, 2 goals, 0 assists; Fajr Sepasi 8 apps, 6 starts, 444 minutes, 4 goals, 0 assists."
   }
 ]

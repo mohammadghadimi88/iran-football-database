@@ -604,10 +604,10 @@
       "position_group": "FW",
       "shirt_number": 11,
       "league_appearances": 8,
-      "starts": null,
-      "minutes": null,
+      "starts": 1,
+      "minutes": 131,
       "goals": 0,
-      "assists": null,
+      "assists": 0,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
@@ -615,9 +615,10 @@
         "SRC-NFT-SEPAHAN-2025-26",
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26",
-        "SRC-FUSSBALLEUROPA-SEPAHAN-2025-26"
+        "SRC-FUSSBALLEUROPA-SEPAHAN-2025-26",
+        "SRC-FBREF-PLAYER-P00000083-2025-26"
       ],
-      "notes": "2025-26 competition-specific player statistics: 8 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt. Fussball Europa 2025/26 confirms season-used squad membership and position context; its player totals span three competitions and are not used as league appearances."
+      "notes": "FBref 2025-26 domestic league player summary: 8 apps, 1 starts, 131 minutes, 0 goals, 0 assists. Separate club spell."
     },
     {
       "player_id": "P00000084",
@@ -736,11 +737,11 @@
       "name_en": "Ali Khodadadi",
       "position_group": "FW",
       "shirt_number": 70,
-      "league_appearances": null,
-      "starts": null,
-      "minutes": null,
-      "goals": null,
-      "assists": null,
+      "league_appearances": 3,
+      "starts": 2,
+      "minutes": 151,
+      "goals": 0,
+      "assists": 0,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
@@ -748,9 +749,10 @@
         "SRC-NFT-SEPAHAN-2025-26",
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26",
-        "SRC-FUSSBALLEUROPA-SEPAHAN-2025-26"
+        "SRC-FUSSBALLEUROPA-SEPAHAN-2025-26",
+        "SRC-FBREF-PLAYER-P00000089-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance. Fussball Europa 2025/26 confirms season-used squad membership and position context; its player totals span three competitions and are not used as league appearances."
+      "notes": "FBref 2025-26 domestic league player summary: 3 apps, 2 starts, 151 minutes, 0 goals, 0 assists. Separate club spell."
     },
     {
       "player_id": "P00000090",
@@ -902,21 +904,22 @@
     {
       "player_id": "P00000290",
       "name_fa": "علی‌اصغر عرابی",
-      "name_en": "Aliasghar Aarabi",
+      "name_en": "Ali Aarabi",
       "position_group": "FW",
       "shirt_number": null,
-      "league_appearances": null,
+      "league_appearances": 2,
       "starts": null,
-      "minutes": null,
-      "goals": null,
-      "assists": null,
+      "minutes": 78,
+      "goals": 0,
+      "assists": 0,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FUSSBALLEUROPA-SEPAHAN-2025-26"
+        "SRC-FUSSBALLEUROPA-SEPAHAN-2025-26",
+        "SRC-FBREF-PLAYER-P00000290-2025-26"
       ],
-      "notes": "Sepahan 2025/26 season page lists Aliasghar Aarabi among players used and records a departure to Paykan in January 2026. Its 1 appearance is across all official competitions; league appearance is left null pending league-only confirmation. Reuses Paykan player ID P00000290."
+      "notes": "FBref 2025-26 domestic league player summary: 2 apps, starts not exposed, 78 minutes, 0 goals, 0 assists. Separate club spell."
     }
   ],
   "notes": [

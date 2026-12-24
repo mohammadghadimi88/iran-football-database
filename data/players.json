@@ -1928,5 +1928,13 @@
     "aliases": [],
     "status": "partially_verified",
     "notes": "Initial 2025-26 Esteghlal Khuzestan player identity from season-specific roster source; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000261",
+    "name_fa": "مهدی محبی",
+    "name_en": "Mehdi Mohebi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Sepahan player identity; Persian spelling normalized."
   }
 ]

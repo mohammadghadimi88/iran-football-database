@@ -9260,9 +9260,15 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-PL-IPL-2026-27-ROSTERS",
-      "SRC-FBREF-PERSEPOLIS-2026-27"
+      "SRC-FBREF-PERSEPOLIS-2026-27",
+      "SRC-FBREF-PERSEPOLIS-GK-2026-27"
     ],
-    "notes": "FBref league goalkeeping table: 16 appearances, 16 starts, 1,440 minutes, 9 goals conceded and 8 clean sheets. Attacking assists not reported; kept null."
+    "notes": "FBref league goalkeeping table: 16 appearances, 16 starts, 1,440 minutes, 9 goals conceded, 8 clean sheets; team record while playing: 10 wins, 3 draws, 3 losses. Save totals unavailable in retrieved table.",
+    "goals_conceded": 9,
+    "clean_sheets": 8,
+    "wins": 10,
+    "draws": 3,
+    "losses": 3
   },
   {
     "record_id": "PSR-S1405-CL014-P00000117",

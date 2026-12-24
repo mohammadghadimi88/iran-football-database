@@ -6,7 +6,7 @@
   "competition_name": "Persian Gulf Pro League",
   "roster_basis": "Initial season-specific roster/player list compiled from the sources listed per player. Coverage is partial where source previews expose only part of the squad.",
   "roster_status": "initial_compiled_partial",
-  "player_count": 3,
+  "player_count": 23,
   "players": [
     {
       "player_id": "P00000147",
@@ -67,6 +67,386 @@
         "SRC-FBREF-KHEYBAR-2025-26"
       ],
       "notes": "Competition-specific statistics transcribed from FBref 2025-26 Persian Gulf Pro League table."
+    },
+    {
+      "player_id": "P00000203",
+      "name_fa": "مهیار عباس‌نژاد",
+      "name_en": "Mahyar Abbasnejad",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000204",
+      "name_fa": "محمدرضا دیناروند",
+      "name_en": "Mohammadreza Dinarvand",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000205",
+      "name_fa": "محسن سفیدچغایی",
+      "name_en": "Mohsen Sefid Choghaei",
+      "position_group": "DF",
+      "shirt_number": 2,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000206",
+      "name_fa": "مسعود محبی",
+      "name_en": "Masoud Mohebi",
+      "position_group": "DF",
+      "shirt_number": 15,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000207",
+      "name_fa": "محمداحسان حسینی",
+      "name_en": "Mohammad Ehsan Hosseini",
+      "position_group": "DF",
+      "shirt_number": 3,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000208",
+      "name_fa": "مصطفی علیخانی",
+      "name_en": "Mostafa Alikhani",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000209",
+      "name_fa": "علی آزادمنش",
+      "name_en": "Ali Azadmanesh",
+      "position_group": "DF",
+      "shirt_number": 77,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000210",
+      "name_fa": "سبحان پسندیده",
+      "name_en": "Sobhan Pasandideh",
+      "position_group": "DF",
+      "shirt_number": 4,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000211",
+      "name_fa": "علیرضا آراسته",
+      "name_en": "Alireza Araste",
+      "position_group": "DF",
+      "shirt_number": 27,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000212",
+      "name_fa": "علی شجاعی",
+      "name_en": "Ali Shojaei",
+      "position_group": "DF",
+      "shirt_number": 10,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000213",
+      "name_fa": "امیراتا عباس‌پور",
+      "name_en": "Amirata Abbaspour",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000214",
+      "name_fa": "حمیدرضا طرخانی",
+      "name_en": "Hamidreza Taherkhani",
+      "position_group": "MF",
+      "shirt_number": 70,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000215",
+      "name_fa": "امیرمحمد نسایی",
+      "name_en": "Amirmohammad Nesaei",
+      "position_group": "MF",
+      "shirt_number": 5,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000216",
+      "name_fa": "محمد عرفان معصومی",
+      "name_en": "Mohammad Erfan Masoumi",
+      "position_group": "MF",
+      "shirt_number": 6,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000217",
+      "name_fa": "فردین یوسفی",
+      "name_en": "Fardin Yousefi",
+      "position_group": "MF",
+      "shirt_number": 8,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000218",
+      "name_fa": "آریان معالی",
+      "name_en": "Arian Maaali",
+      "position_group": "MF",
+      "shirt_number": 66,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000219",
+      "name_fa": "صادق البوصبیح",
+      "name_en": "Sadegh Albousabih",
+      "position_group": "MF",
+      "shirt_number": 23,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000220",
+      "name_fa": "محمد آقاجان‌پور متی‌کلایی",
+      "name_en": "Mohammad Aghajanpour Mati Kalaei",
+      "position_group": "MF",
+      "shirt_number": 33,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000221",
+      "name_fa": "پرهام حسنی",
+      "name_en": "Parham Hassani",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000222",
+      "name_fa": "مهدی گودرزی",
+      "name_en": "Mehdi Goudarzi",
+      "position_group": "MF",
+      "shirt_number": 7,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-TRIBUNA-KHEYBAR-2025-26"
+      ],
+      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
     }
   ],
   "notes": [

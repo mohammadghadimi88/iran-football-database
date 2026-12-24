@@ -114,20 +114,21 @@
       "name_en": "Mehdi Sharifi",
       "position_group": "FW",
       "shirt_number": null,
-      "league_appearances": 12,
-      "starts": null,
-      "minutes": null,
+      "league_appearances": 11,
+      "starts": 9,
+      "minutes": 743,
       "goals": 2,
-      "assists": null,
+      "assists": 0,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-NFT-MES-2025-26",
         "SRC-TRIBUNA-MES-2025-26",
-        "SRC-FUSSBALLEUROPA-CL043-2025-26"
+        "SRC-FUSSBALLEUROPA-CL043-2025-26",
+        "SRC-FBREF-MES-STATS-2025-26"
       ],
-      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+      "notes": "FBref 2025-26 Persian Gulf Pro League team/player statistics; league-only values. Unknown fields remain null."
     },
     {
       "player_id": "P00000192",

@@ -275,9 +275,9 @@
     "season_id": "S1404",
     "season_fa": "1404-05",
     "season_en": "2025-2026",
-    "competition_name": null,
-    "format": null,
-    "status": "pending_research"
+    "competition_name": "Persian Gulf Pro League",
+    "format": "16-team double round-robin; 30 scheduled matchweeks; season abandoned before completion",
+    "status": "abandoned"
   },
   {
     "season_id": "S1405",

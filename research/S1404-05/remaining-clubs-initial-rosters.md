@@ -25,7 +25,7 @@ All 16 clubs in the 2025–26 Persian Gulf Pro League have season-specific roste
 | Aluminium Arak | CL001 | 29 | 24 |
 | Shams Azar | EXT001 | 27 | 24 |
 | Zob Ahan | CL022 | 26 | 24 |
-| Mes Rafsanjan | CL043 | 35 | 33 |
+| Mes Rafsanjan | CL043 | 35 | 32 |
 | **Total** | **16 clubs** | **477** | **393** |
 
 The master player registry currently contains 454 unique player IDs. The canonical player-season file contains 393 unique records. These figures are working counts; identity reconciliation may merge duplicate spellings and add further player-club spells.

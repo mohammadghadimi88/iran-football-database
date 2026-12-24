@@ -4,9 +4,9 @@
   "club_name_fa": "ذوب‌آهن اصفهان",
   "club_name_en": "Zob Ahan",
   "competition_name": "Persian Gulf Pro League",
-  "roster_basis": "Initial season-specific roster/player list compiled from the sources listed per player. Coverage is partial where source previews expose only part of the squad.",
+  "roster_basis": "Season-specific Fussball Europa 2025/26 squad and used-player list; 24 named players visible. Partial source data retained, missing fields null.",
   "roster_status": "initial_compiled_partial",
-  "player_count": 5,
+  "player_count": 26,
   "players": [
     {
       "player_id": "P00000182",
@@ -24,9 +24,10 @@
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-FBREF-ZOBAHAN-2025-26",
-        "SRC-TRIBUNA-ZOBAHAN-2025-26"
+        "SRC-TRIBUNA-ZOBAHAN-2025-26",
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
       ],
-      "notes": "Competition-specific statistics transcribed from FBref 2025-26 Persian Gulf Pro League table."
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
     },
     {
       "player_id": "P00000183",
@@ -44,9 +45,10 @@
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-FBREF-ZOBAHAN-2025-26",
-        "SRC-TRIBUNA-ZOBAHAN-2025-26"
+        "SRC-TRIBUNA-ZOBAHAN-2025-26",
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
       ],
-      "notes": "Competition-specific statistics transcribed from FBref 2025-26 Persian Gulf Pro League table."
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
     },
     {
       "player_id": "P00000184",
@@ -74,7 +76,7 @@
       "name_en": "Parsa Jafari",
       "position_group": "GK",
       "shirt_number": null,
-      "league_appearances": null,
+      "league_appearances": 10,
       "starts": null,
       "minutes": null,
       "goals": null,
@@ -84,9 +86,10 @@
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-FBREF-ZOBAHAN-2025-26",
-        "SRC-TRIBUNA-ZOBAHAN-2025-26"
+        "SRC-TRIBUNA-ZOBAHAN-2025-26",
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
       ],
-      "notes": "Season roster listing only; league appearance not established in the source preview."
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
     },
     {
       "player_id": "P00000186",
@@ -107,6 +110,405 @@
         "SRC-TRIBUNA-ZOBAHAN-2025-26"
       ],
       "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000310",
+      "name_fa": "داوود نوشی‌صوفیانی",
+      "name_en": "Davoud Noushi Soufiani",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": 10,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000311",
+      "name_fa": "امیرحسین جدی",
+      "name_en": "Amirhossein Jeddi",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 19,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": 2,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000312",
+      "name_fa": "پدرام قاضی‌پور",
+      "name_en": "Pedram Ghazipour",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 17,
+      "starts": null,
+      "minutes": null,
+      "goals": 2,
+      "assists": 2,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000313",
+      "name_fa": "نادر محمدی",
+      "name_en": "Nader Mohammadi",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 18,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": 1,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000314",
+      "name_fa": "عرفان قهرمانی",
+      "name_en": "Erfan Ghahremani",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 17,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000315",
+      "name_fa": "ابوالفضل حسینی‌فر",
+      "name_en": "Abolfazl Hosseinifar",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 7,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000316",
+      "name_fa": "شایان مصلح",
+      "name_en": "Shayan Mosleh",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 8,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000317",
+      "name_fa": "شاهین طاهرخانی",
+      "name_en": "Shahin Taherkhani",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 5,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000318",
+      "name_fa": "جلال‌الدین علی‌محمدی",
+      "name_en": "Jalalaldin Alimohammadi",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 19,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000319",
+      "name_fa": "پویا مختاری",
+      "name_en": "Pouya Mokhtari",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 16,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000320",
+      "name_fa": "حسن شوشتری",
+      "name_en": "Hassan Shoushtari",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 12,
+      "starts": null,
+      "minutes": null,
+      "goals": 3,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000285",
+      "name_fa": "نیما انتظاری",
+      "name_en": "Nima Entezari",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 4,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000321",
+      "name_fa": "احسان پهلوان",
+      "name_en": "Ehsan Pahlavan",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 17,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": 1,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000322",
+      "name_fa": "محمدجواد محمدی",
+      "name_en": "Mohammad Javad Mohammadi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 12,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000323",
+      "name_fa": "دانیل زایموویچ",
+      "name_en": "D. Zajmovic",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 6,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": 1,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000324",
+      "name_fa": "علیرضا کاظمی",
+      "name_en": "Alireza Kazemi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 4,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": 1,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000325",
+      "name_fa": "رحمان جعفری",
+      "name_en": "Rahman Jafari",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 3,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000326",
+      "name_fa": "علی اسلامی",
+      "name_en": "Ali Eslami",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 8,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000327",
+      "name_fa": "سبحان خاقانی",
+      "name_en": "Sobhan Khaghani",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 2,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000328",
+      "name_fa": "آریا برزگر",
+      "name_en": "Aria Barzegar",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 3,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000329",
+      "name_fa": "محمدهادی باغبان",
+      "name_en": "Mohammad Hadi Baghban",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 1,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
     }
   ],
   "notes": [

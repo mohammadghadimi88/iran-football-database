@@ -1416,5 +1416,21 @@
       "listed_positions"
     ],
     "notes": "Visible FBref league table rows include Ahmadreza Zendehrouh (21 apps, 21 starts, 1,710 minutes, 0 goals, 2 assists) and Milad Fakhreddini (21 apps, 19 starts, 1,622 minutes, 0 goals, 2 assists)."
+  },
+  {
+    "source_id": "SRC-FBREF-ZOBAHAN-GK-STATS-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Zob Ahan goalkeeping statistics — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/squads/f8106fc0/2025-2026/Zob-Ahan-Stats",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goalkeeping_statistics",
+      "player_identity"
+    ],
+    "notes": "FBref league goalkeeping table: Davoud Noushi Soufiani 11 apps, 11 starts, 964 minutes; Parsa Jafari 11 apps, 10 starts, 922 minutes. Earlier squad-source count for Parsa differed; FBref league-only figures are recorded with provenance."
   }
 ]

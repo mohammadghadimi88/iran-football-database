@@ -63,7 +63,7 @@
       populateClubSelect();
       const availableSeasons=[...new Set(playable.map(r=>r.season_id))];
       $("season-availability").textContent="در حال حاضر "+faDigits(availableSeasons.length)+" فصل و "+faDigits(playable.length)+" باشگاه قابل بازی است. با اضافه‌شدن داده‌ها، فصل‌های بیشتری فعال می‌شوند.";
-      $("data-status").textContent=faDigits(playable.length)+" باشگاه · "+faDigits(seasons.length)+" فصل آماده";
+      $("data-status").textContent=faDigits(playable.length)+" باشگاه · "+faDigits(availableSeasons.length)+" فصل آماده";
       if(progress) progress.textContent="آماده شد؛ بازی را شروع کن.";
       show("setup-screen");
     } catch(err) {

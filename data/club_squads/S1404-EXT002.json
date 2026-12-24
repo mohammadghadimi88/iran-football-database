@@ -4,9 +4,9 @@
   "club_name_fa": "چادرملو اردکان",
   "club_name_en": "Chadormalou Ardakan",
   "competition_name": "Persian Gulf Pro League",
-  "roster_basis": "Initial season-specific roster/player list compiled from the sources listed per player. Coverage is partial where source previews expose only part of the squad.",
+  "roster_basis": "Season-specific Fussball Europa 2025/26 squad and used-player list; 25 named players visible. Partial source data retained, missing fields null.",
   "roster_status": "initial_compiled_partial",
-  "player_count": 7,
+  "player_count": 27,
   "players": [
     {
       "player_id": "P00000144",
@@ -25,9 +25,10 @@
       "source_ids": [
         "SRC-FBREF-CHADOR-2025-26",
         "SRC-NFT-CHADOR-2025-26",
-        "SRC-FBREF-CHADOR-STATS"
+        "SRC-FBREF-CHADOR-STATS",
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
       ],
-      "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
     },
     {
       "player_id": "P00000145",
@@ -39,15 +40,16 @@
       "starts": null,
       "minutes": null,
       "goals": 6,
-      "assists": null,
+      "assists": 2,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-FBREF-CHADOR-2025-26",
-        "SRC-NFT-CHADOR-2025-26"
+        "SRC-NFT-CHADOR-2025-26",
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
       ],
-      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
     },
     {
       "player_id": "P00000237",
@@ -64,9 +66,10 @@
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FBREF-CHADOR-2025-26"
+        "SRC-FBREF-CHADOR-2025-26",
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
       ],
-      "notes": "Competition-specific statistics transcribed from the 2025-26 FBref season page."
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
     },
     {
       "player_id": "P00000238",
@@ -93,18 +96,19 @@
       "name_en": "Diego Torres",
       "position_group": "MF",
       "shirt_number": null,
-      "league_appearances": null,
+      "league_appearances": 4,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 2,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FBREF-CHADOR-2025-26"
+        "SRC-FBREF-CHADOR-2025-26",
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
       ],
-      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
     },
     {
       "player_id": "P00000240",
@@ -112,18 +116,19 @@
       "name_en": "Renny Simisterra",
       "position_group": "FW",
       "shirt_number": null,
-      "league_appearances": null,
+      "league_appearances": 13,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 6,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FBREF-CHADOR-2025-26"
+        "SRC-FBREF-CHADOR-2025-26",
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
       ],
-      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
     },
     {
       "player_id": "P00000241",
@@ -143,6 +148,386 @@
         "SRC-FBREF-CHADOR-2025-26"
       ],
       "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+    },
+    {
+      "player_id": "P00000351",
+      "name_fa": "حجت صدقی",
+      "name_en": "Hojjat Sedghi",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": 3,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000352",
+      "name_fa": "سگوندو پورتوکرو",
+      "name_en": "Segundo Portocarrero",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 18,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": 2,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000353",
+      "name_fa": "سیروس صادقیان",
+      "name_en": "Sirous Sadeghian",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 16,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000354",
+      "name_fa": "علیرضا آرتا",
+      "name_en": "Alireza Arta",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 9,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": 1,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000355",
+      "name_fa": "ویتاو",
+      "name_en": "Vitão",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 8,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000356",
+      "name_fa": "سیدمحمدرضا حسینی",
+      "name_en": "Seyed Mohammadreza Hosseini",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 7,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000357",
+      "name_fa": "رضا دهقان",
+      "name_en": "Reza Dehghan",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 17,
+      "starts": null,
+      "minutes": null,
+      "goals": 3,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000358",
+      "name_fa": "علی طاهران",
+      "name_en": "Ali Taheran",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 10,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000359",
+      "name_fa": "علیرضا صفری‌لک‌سار",
+      "name_en": "Alireza Safari Laksar",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 11,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000360",
+      "name_fa": "امیررضا محمودآبادی",
+      "name_en": "Amir Reza Mahmoud Abadi",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 6,
+      "starts": null,
+      "minutes": null,
+      "goals": 2,
+      "assists": 2,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000361",
+      "name_fa": "محمدطاها فراهانی",
+      "name_en": "Mohammad Taha Farahani",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 11,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000362",
+      "name_fa": "محمدحسین خسروی",
+      "name_en": "Mohammad Hossein Khosravi",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 4,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000363",
+      "name_fa": "محمدرضا مسلمی‌جاوید",
+      "name_en": "Mohammadreza Moslemi Javid",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 1,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000364",
+      "name_fa": "مائورو کابایرو",
+      "name_en": "Mauro Andrés Caballero Aguilera",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 1,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000089",
+      "name_fa": "علی خدادادی",
+      "name_en": "Ali Khodadadi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 13,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000365",
+      "name_fa": "رضا میرزایی",
+      "name_en": "R. Mirzaei",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 15,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000366",
+      "name_fa": "سجاد مشهدی",
+      "name_en": "Sajjad Mashhadi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 8,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000367",
+      "name_fa": "رضا جبیره",
+      "name_en": "Reza Jabireh",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 8,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000368",
+      "name_fa": "امیررضا اسلام‌طلب",
+      "name_en": "Amirreza Eslamtalab",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 5,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000369",
+      "name_fa": "محمدحسین فلاح",
+      "name_en": "Mohammad Hossein Fallah",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 4,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
     }
   ],
   "notes": [

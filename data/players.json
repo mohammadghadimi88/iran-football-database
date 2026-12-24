@@ -1936,5 +1936,117 @@
     "aliases": [],
     "status": "partially_verified",
     "notes": "Initial 2025-26 Sepahan player identity; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000262",
+    "name_fa": "محمدعلی علی‌نژاد",
+    "name_en": "Mohammad Alinejad",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Malavan player identity from FBref season statistics; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000263",
+    "name_fa": "فراز امامعلی",
+    "name_en": "Faraz Emamali",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Paykan player identity from FBref season statistics; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000264",
+    "name_fa": "فرید امیری",
+    "name_en": "Farid Amiri",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Paykan player identity from FBref season statistics; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000265",
+    "name_fa": "افشین صادقی",
+    "name_en": "Afshin Sadeghi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Paykan player identity from FBref season statistics; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000266",
+    "name_fa": "شاهین توکلی",
+    "name_en": "Shahin Tavakoli",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Paykan player identity from FBref season statistics; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000267",
+    "name_fa": "سجاد جعفری",
+    "name_en": "Sajjad Jafari",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Paykan player identity from FBref season statistics; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000268",
+    "name_fa": "میلاد باقری",
+    "name_en": "Milad Bagheri",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Paykan player identity from FBref season statistics; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000269",
+    "name_fa": "محسن آذرباد",
+    "name_en": "Mohsen Azarbad",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Paykan player identity from FBref season statistics; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000270",
+    "name_fa": "مهدی نجفی",
+    "name_en": "Mahdi Najafi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Paykan player identity from FBref season statistics; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000271",
+    "name_fa": "محمود مطلق‌زاده",
+    "name_en": "Mahmoud Motlaghzadeh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Fajr Sepasi player identity from FBref season statistics; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000272",
+    "name_fa": "مسعود ریگی",
+    "name_en": "Masoud Rigi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Fajr Sepasi player identity from FBref season statistics; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000273",
+    "name_fa": "محمدرضا مهدی‌زاده",
+    "name_en": "Mohammadreza Mehdizadeh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Esteghlal Khuzestan player identity from FBref season statistics; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000274",
+    "name_fa": "محمدمهدی احمدی",
+    "name_en": "Mohammadmahdi Ahmadi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Esteghlal Khuzestan player identity from FBref season statistics; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000275",
+    "name_fa": "ابوالفضل کوهی",
+    "name_en": "Abolfazl Koohi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Esteghlal Khuzestan player identity from FBref season statistics; Persian spelling normalized."
   }
 ]

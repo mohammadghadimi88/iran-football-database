@@ -8873,7 +8873,7 @@
     "appearances": null,
     "starts": null,
     "minutes": null,
-    "goals": null,
+    "goals": 7,
     "assists": null,
     "primary_position": "FW",
     "secondary_positions": [],
@@ -8881,9 +8881,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-PL-IPL-2026-27-ROSTERS"
+      "SRC-PL-IPL-2026-27-ROSTERS",
+      "SRC-FOOTBALLTRANSFERS-IPL-2026-27-PLAYER-LEADERBOARD"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "FootballTransfers league leaderboard updated after matchday 16 (2026-12-19) lists Saeed Saharkhizan with 7 goals. Assists not provided in the leaderboard row."
   },
   {
     "record_id": "PSR-S1405-CL004-P00000006",
@@ -9426,7 +9427,7 @@
     "appearances": 11,
     "starts": null,
     "minutes": 990,
-    "goals": 3,
+    "goals": 6,
     "assists": null,
     "primary_position": "FW",
     "secondary_positions": [],
@@ -9435,9 +9436,10 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-PL-IPL-2026-27-ROSTERS",
-      "SRC-FBREF-ALI-ALIPOUR-2026-27"
+      "SRC-FBREF-ALI-ALIPOUR-2026-27",
+      "SRC-FOOTBALLTRANSFERS-IPL-2026-27-PLAYER-LEADERBOARD"
     ],
-    "notes": "FBref player profile: 11 league appearances, 990 minutes and 3 goals. Starts and assists are not exposed in the retrieved league summary; kept null."
+    "notes": "FootballTransfers league leaderboard updated after matchday 16 (2026-12-19) lists Ali Alipour with 6 goals. FBref player profile had a conflicting earlier snapshot (3 goals); current leaderboard value is stored with explicit source and conflict note. Assists not reported in this leaderboard row."
   },
   {
     "record_id": "PSR-S1405-CL014-P00000494",
@@ -9491,7 +9493,7 @@
     "starts": 16,
     "minutes": 1440,
     "goals": 4,
-    "assists": 0,
+    "assists": 4,
     "primary_position": "FW",
     "secondary_positions": [],
     "rating": null,
@@ -9499,9 +9501,10 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-PL-IPL-2026-27-ROSTERS",
-      "SRC-FBREF-PERSEPOLIS-2026-27"
+      "SRC-FBREF-PERSEPOLIS-2026-27",
+      "SRC-FOOTBALLTRANSFERS-IPL-2026-27-PLAYER-LEADERBOARD"
     ],
-    "notes": "FBref league table: 16 appearances, 16 starts, 1,440 minutes and 4 goals. Assists recorded as 0 in the FBref roster summary."
+    "notes": "FootballTransfers league leaderboard updated after matchday 16 (2026-12-19) lists Mohammadmehdi Mohebi with 4 goals and 4 assists. Values are season-to-date totals; appearances/minutes remain unfilled."
   },
   {
     "record_id": "PSR-S1405-CL016-P00000249",
@@ -10646,7 +10649,7 @@
     "appearances": null,
     "starts": null,
     "minutes": null,
-    "goals": null,
+    "goals": 5,
     "assists": null,
     "primary_position": "DF",
     "secondary_positions": [],
@@ -10654,9 +10657,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-PL-IPL-2026-27-ROSTERS"
+      "SRC-PL-IPL-2026-27-ROSTERS",
+      "SRC-FOOTBALLTRANSFERS-IPL-2026-27-PLAYER-LEADERBOARD"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "FootballTransfers league leaderboard updated after matchday 16 (2026-12-19) lists Ehsan Hajsafi with 5 goals. Assists not provided in the leaderboard row."
   },
   {
     "record_id": "PSR-S1405-CL025-P00000516",
@@ -10772,17 +10776,18 @@
     "appearances": null,
     "starts": null,
     "minutes": null,
-    "goals": null,
-    "assists": null,
+    "goals": 2,
+    "assists": 6,
     "primary_position": "MF",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-PL-IPL-2026-27-ROSTERS"
+      "SRC-PL-IPL-2026-27-ROSTERS",
+      "SRC-FOOTBALLTRANSFERS-IPL-2026-27-PLAYER-LEADERBOARD"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "FootballTransfers league leaderboard updated after matchday 16 (2026-12-19) lists Omid Noorafkan with 2 goals and 6 assists. A second feed reports a different assist total; this value follows FootballTransfers and remains source-attributed."
   },
   {
     "record_id": "PSR-S1405-CL025-P00000091",

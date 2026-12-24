@@ -2800,5 +2800,781 @@
     "aliases": [],
     "status": "partially_verified",
     "notes": "2025-26 Chadormalou Ardakan season roster identity from Fussball Europa; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000370",
+    "name_fa": "فرزین گروسیان",
+    "name_en": "Farzin Garoosian",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Gol Gohar Sirjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000371",
+    "name_fa": "مارکائو",
+    "name_en": "Marcão",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Gol Gohar Sirjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000372",
+    "name_fa": "مجید عیدی",
+    "name_en": "Majid Eydi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Gol Gohar Sirjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000373",
+    "name_fa": "آرمان اکوان",
+    "name_en": "Arman Akvan",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Gol Gohar Sirjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000374",
+    "name_fa": "امیر جعفری",
+    "name_en": "Amir Jafari",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Gol Gohar Sirjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000375",
+    "name_fa": "نمانیا توماشویچ",
+    "name_en": "Nemanja Tomašević",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Gol Gohar Sirjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000376",
+    "name_fa": "مسیح زاهدی",
+    "name_en": "Masih Zahedi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Gol Gohar Sirjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000377",
+    "name_fa": "امیر شعبانی",
+    "name_en": "Amir Shabani",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Gol Gohar Sirjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000378",
+    "name_fa": "مجتبی نجاریان",
+    "name_en": "Mojtaba Najarian",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Gol Gohar Sirjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000379",
+    "name_fa": "پوریا پورعلی",
+    "name_en": "Pouria Pourali",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Gol Gohar Sirjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000380",
+    "name_fa": "علی‌اصغر عاشوری",
+    "name_en": "Ali Asghar Ashouri",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Gol Gohar Sirjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000381",
+    "name_fa": "امید حامدی‌فر",
+    "name_en": "Omid Hamedifar",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Gol Gohar Sirjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000382",
+    "name_fa": "پوریا شهرآبادی",
+    "name_en": "Pouria Shahrabadi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Gol Gohar Sirjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000383",
+    "name_fa": "رضا جعفری",
+    "name_en": "R. Jafari",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Gol Gohar Sirjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000384",
+    "name_fa": "علی‌اصغر شیخ‌الاسلامی",
+    "name_en": "Ali Asghar Sheikholeslami",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Gol Gohar Sirjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000385",
+    "name_fa": "ابوالفضل رزاق‌پور",
+    "name_en": "Abolfazl Razzaghpour",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000386",
+    "name_fa": "سینا مریدی",
+    "name_en": "Sina Moridi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000387",
+    "name_fa": "محمدعلی کاظمی",
+    "name_en": "Mohammad Ali Kazemi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000388",
+    "name_fa": "حسین سنگرگیر",
+    "name_en": "Hossein Sangar Gir",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000389",
+    "name_fa": "سینا اسدبیگی",
+    "name_en": "Sina Asadbeigi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000390",
+    "name_fa": "امیرمسعود سرآبادانی",
+    "name_en": "Amirmasoud Sarabadani",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000391",
+    "name_fa": "محمد عباسی",
+    "name_en": "Mohammad Abbasi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000392",
+    "name_fa": "امین ساعدی",
+    "name_en": "Amin Saedi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000393",
+    "name_fa": "امیرحسین جولانی",
+    "name_en": "Amirhossein Joulani",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000394",
+    "name_fa": "ساسان انصاری",
+    "name_en": "Sasan Ansari",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000395",
+    "name_fa": "احسان محروقی",
+    "name_en": "Ehsan Mahroughi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000396",
+    "name_fa": "یوسف مزرعه",
+    "name_en": "Yousef Mazraeh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000397",
+    "name_fa": "محمدرضا سلیمانی",
+    "name_en": "Mohammad Reza Soleimani",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000398",
+    "name_fa": "گوستاوو بلانکو",
+    "name_en": "Gustavo Blanco",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000399",
+    "name_fa": "فرشاد احمدزاده",
+    "name_en": "Farshad Ahmadzadeh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000400",
+    "name_fa": "محمدرضا کشاورزی",
+    "name_en": "Mohammadreza Keshavarzi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000401",
+    "name_fa": "سعید صادقی",
+    "name_en": "Saeid Sadeghi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000402",
+    "name_fa": "ابوالفضل زاده‌عطار",
+    "name_en": "Abolfazl Zadehattar",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Foolad Khuzestan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000403",
+    "name_fa": "احسان حسینی",
+    "name_en": "Ehsan Hosseini",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Kheybar Khorramabad player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000404",
+    "name_fa": "محمد آقاجانپور",
+    "name_en": "Mohammad Aghajanpour",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Kheybar Khorramabad player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000405",
+    "name_fa": "صادق آل‌صابح",
+    "name_en": "Sadegh Alousabih",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Kheybar Khorramabad player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000406",
+    "name_fa": "مهرداد گن‌بری",
+    "name_en": "Mehrdad Ghanbari",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Kheybar Khorramabad player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000407",
+    "name_fa": "عیسی مرادی",
+    "name_en": "Isa Moradi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Kheybar Khorramabad player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000408",
+    "name_fa": "امیرحسین فارسی",
+    "name_en": "Amirhossein Farsi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Kheybar Khorramabad player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000409",
+    "name_fa": "علی مصطفی‌خانزادی",
+    "name_en": "Ali Mostafa Khanzadi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Kheybar Khorramabad player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000410",
+    "name_fa": "محمد صابری‌پور",
+    "name_en": "Mohammad Saberipour",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Kheybar Khorramabad player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000411",
+    "name_fa": "حمیدرضا زرونی",
+    "name_en": "Hamidreza Zarouni",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Kheybar Khorramabad player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000412",
+    "name_fa": "محمدطاها طباطبایی",
+    "name_en": "Mohammadtaha Tabatabaei",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Kheybar Khorramabad player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000413",
+    "name_fa": "حمید حاج‌آقایی",
+    "name_en": "Hamid Hajiaghaei",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Kheybar Khorramabad player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000414",
+    "name_fa": "محمد خلیفه",
+    "name_en": "Mohammad Khalife",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000415",
+    "name_fa": "بهروز نوروزی‌فرد",
+    "name_en": "Behrouz Norouzifard",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000416",
+    "name_fa": "امیرمحمد هوشمند",
+    "name_en": "Amir Mohammad Houshmand",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000417",
+    "name_fa": "بهرام گودرزی",
+    "name_en": "Bahram Goudarzi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000418",
+    "name_fa": "یاسین جورجانی",
+    "name_en": "Yasin Jorjani",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000419",
+    "name_fa": "مهدی مهدوی",
+    "name_en": "Mehdi Mahdavi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000420",
+    "name_fa": "میلاد بدرقه",
+    "name_en": "Milad Badragheh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000421",
+    "name_fa": "ابوالفضل سخت‌انلو",
+    "name_en": "Abolfaz Sokhtanloo",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000422",
+    "name_fa": "امین جهان‌کهن",
+    "name_en": "Amin Jahan Kohan",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000423",
+    "name_fa": "ابوالفضل قنبری",
+    "name_en": "Abolfazl Ghanbari",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000424",
+    "name_fa": "امیر نوری",
+    "name_en": "Amir Nouri",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000425",
+    "name_fa": "کوروش اژدهاکش",
+    "name_en": "Koroush Ezhdehakosh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000426",
+    "name_fa": "عباس کهریزی",
+    "name_en": "Abbas Kahrizi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000427",
+    "name_fa": "علی وطندوست",
+    "name_en": "Ali Vatandoust",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000428",
+    "name_fa": "مهدی خدایاری",
+    "name_en": "Mehdi Khodayari",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000429",
+    "name_fa": "رضا مرزبان",
+    "name_en": "Reza Marzban",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000430",
+    "name_fa": "ساسان حسینی",
+    "name_en": "Sasan Hosseini",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Aluminium Arak player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000431",
+    "name_fa": "علی‌رضا جعفری‌پور",
+    "name_en": "A. Jafarpour",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000432",
+    "name_fa": "هومن ربیع‌زاده",
+    "name_en": "Hooman Rabizadeh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000433",
+    "name_fa": "صائب محبی",
+    "name_en": "Saeb Mohebi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000434",
+    "name_fa": "فرزین مؤمل‌قاری",
+    "name_en": "Farzin Moamelegari",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000435",
+    "name_fa": "علیرضا دقاقله",
+    "name_en": "Alireza Daghagheleh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000436",
+    "name_fa": "محمدرضا رضایی",
+    "name_en": "M. Rezaei",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000437",
+    "name_fa": "مهدی محمدی",
+    "name_en": "Mehdi Mohammadi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000438",
+    "name_fa": "داریوش شجاعیان",
+    "name_en": "Dariush Shojaeian",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000439",
+    "name_fa": "محمدجواد آزاده",
+    "name_en": "Mohammadjavad Azadeh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000440",
+    "name_fa": "حامد بحیرایی",
+    "name_en": "Hamed Bahiraei",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000441",
+    "name_fa": "امیرمحمد محکم‌کار",
+    "name_en": "Amirmohammad Mohkamkar",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000442",
+    "name_fa": "علی پوراسماعیل",
+    "name_en": "Ali Pouresmaeil",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000443",
+    "name_fa": "میرمحمدرضا ترابی‌شهدی",
+    "name_en": "Mir Mohammad Reza Torabi Shahdi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000444",
+    "name_fa": "محمد میلاد سورگی",
+    "name_en": "Mohammad Milad Sourgi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000445",
+    "name_fa": "مهدی ممی‌زاده",
+    "name_en": "Mehdi Mamizadeh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000446",
+    "name_fa": "سهیل فداکار",
+    "name_en": "Soheil Fadakar",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000447",
+    "name_fa": "رضا محمدی",
+    "name_en": "Reza Mohammadi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000448",
+    "name_fa": "سینا معزمی‌تبار",
+    "name_en": "Sina Moazemitabar",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000449",
+    "name_fa": "محمدمهدی منصوری",
+    "name_en": "Mohammadmehdi Mansouri",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Shams Azar player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000450",
+    "name_fa": "میلاد فخرالدینی",
+    "name_en": "Milad Fakhreddini",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000451",
+    "name_fa": "ایمان سلیمی",
+    "name_en": "Iman Salimi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000452",
+    "name_fa": "مجید نصیری",
+    "name_en": "Majid Nasiri",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000453",
+    "name_fa": "نیکولای کورديچ",
+    "name_en": "N. Kurdić",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000454",
+    "name_fa": "امیرحسین صدقی",
+    "name_en": "Amirhossein Sedghi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000455",
+    "name_fa": "علی‌اکبر رنجبر",
+    "name_en": "Aliakbar Ranjbar",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000456",
+    "name_fa": "پوریا آریاکیا",
+    "name_en": "Pouria Aria Kia",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000457",
+    "name_fa": "احمد زنده‌روح",
+    "name_en": "Ahmad Zendeh Rouh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000458",
+    "name_fa": "سامان نریمان‌جهان",
+    "name_en": "Saman Nariman Jahan",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000459",
+    "name_fa": "علیرضا نقی‌زاده",
+    "name_en": "Alireza Naghizadeh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000460",
+    "name_fa": "سعید مهری",
+    "name_en": "Saeid Mehri",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000461",
+    "name_fa": "میرزاد میهانوویچ",
+    "name_en": "Mirzad Mehanović",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000462",
+    "name_fa": "آرمان رمضانی",
+    "name_en": "Arman Ramezani",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000463",
+    "name_fa": "ماتئوس کوستا",
+    "name_en": "Matheus Costa",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000464",
+    "name_fa": "نوید کومار",
+    "name_en": "Navid Komar",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000465",
+    "name_fa": "محمدحسین کریم‌زاده",
+    "name_en": "Mohammad Hossein Karimzadeh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
+  },
+  {
+    "player_id": "P00000466",
+    "name_fa": "فرنام عرب",
+    "name_en": "Farnam Arab",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "2025-26 Mes Rafsanjan player identity from Fussball Europa season roster."
   }
 ]

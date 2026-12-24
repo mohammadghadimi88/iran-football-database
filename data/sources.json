@@ -1432,5 +1432,20 @@
       "player_identity"
     ],
     "notes": "FBref league goalkeeping table: Davoud Noushi Soufiani 11 apps, 11 starts, 964 minutes; Parsa Jafari 11 apps, 10 starts, 922 minutes. Earlier squad-source count for Parsa differed; FBref league-only figures are recorded with provenance."
+  },
+  {
+    "source_id": "SRC-PL-IPL-2026-27-ROSTERS",
+    "publisher": "PersianLeague.com",
+    "title": "Persian Gulf Pro League 2026-2027 — player list and club squad pages",
+    "url": "https://www.persianleague.com/component/joomsport/playerlist/76-persian-gulf-pro-league-ipl-2026-2027?Itemid=1",
+    "source_type": "current_season_player_rosters",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "2026-27 player identity",
+      "club association",
+      "listed playing position where available",
+      "club squad membership"
+    ],
+    "notes": "Primary working source for the current-season roster pass. The league-wide player list and individual club pages expose partial squad data; position is blank for some players and duplicate/overlapping club associations require reconciliation. Do not infer ratings or fill missing positions as facts."
   }
 ]

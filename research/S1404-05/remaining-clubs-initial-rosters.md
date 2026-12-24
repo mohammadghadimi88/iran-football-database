@@ -30,15 +30,18 @@ All 16 clubs in the 2025–26 Persian Gulf Pro League have season-specific roste
 
 The master player registry currently contains 453 unique player IDs. The canonical player-season file contains 391 unique records. These figures are working counts; identity reconciliation may merge duplicate spellings and add further player-club spells.
 
-## Latest verified additions and corrections
+## Latest FBref league-only updates
 
-FBref league-only player summaries were used to extend or correct the following season records:
+- Tractor: 18 player records refreshed from the FBref Persian Gulf Pro League tables, including appearances, starts and minutes. For visible standard-stat rows, goals and assists were also recorded. Examples: Amirhossein Hosseinzadeh (22 apps, 22 starts, 1,975 min, 10 goals, 4 assists); Domagoj Drožđek (20, 16, 1,457, 6, 1); Mehdi Torabi (18, 16, 1,197, 0, 4); Tibor Halilović (21, 15, 1,466, 0, 2).
+- Sepahan: further league-only playing time added for Mohammad Daneshgar (21 apps, 21 starts, 1,844 min), Ehsan Hajsafi (21, 21, 1,822), Aria Yousefi (20, 20, 1,791), Vakhdat Khanonov (4, 3, 214), and Amin Hazbavi (17, 13, 1,183, 2 goals, 0 assists).
+- Sepahan player data was also improved for Hossein Hosseini, Mohammad Reza Akhbari, Arash Rezavand, Ricardo Alves, Majid Aliyari, Omid Noorafkan, Mohammadmehdi Lotfi, Mohammad Askari and Kaveh Rezaei.
+- Cross-club spells: Ali Khodadadi is recorded separately for Chadormalu (15 apps, 778 min) and Sepahan (3 apps, 151 min); Javad Aghaeipour for Sepahan (8 apps, 131 min) and Aluminium Arak (5 apps, 424 min); Ali Aarabi/Aliasghar Aarabi for Sepahan (2 apps, 78 min) and Paykan (6 apps, 482 min). Each person reuses one player ID across the two club records.
 
-- Sepahan: Hossein Hosseini (15 apps, 15 starts, 1,350 min); Mohammad Reza Akhbari (7, 7, 630); Arash Rezavand (18, 12, 1,065); Ricardo Alves (16, 16, 1,417); Majid Aliyari (13, 5, 619); plus earlier updates for Omid Noorafkan, Amin Hazbavi, Mohammadmehdi Lotfi, Mohammad Askari and Kaveh Rezaei.
-- Tractor: Amirhossein Hosseinzadeh (22 apps, 22 starts, 1,975 min, 10 goals, 4 assists) and Danial Esmaeilifar (22, 21, 1,896, 2 goals, 3 assists).
-- Cross-club spells: Ali Khodadadi is recorded separately for Chadormalu (15 apps, 778 min) and Sepahan (3 apps, 151 min); Javad Aghaeipour for Sepahan (8 apps, 131 min) and Aluminium Arak (5 apps, 424 min); Ali Aarabi/Aliasghar Aarabi for Sepahan (2 apps, 78 min) and Paykan (6 apps, 482 min). These spell splits reuse one player ID per person.
+## Competition separation and uncertainty
 
 Fussball Europa's Sepahan season page says 30 players were used and 3 competitions were played. Its player appearances/goals/assists are across all official competitions; they are used only for roster/position/transfer context, not copied into league-only fields.
+
+FBref's Tractor page reports a league team record of 9-10-3 and 27-12 goals, which differs from the PersianLeague table used in the repository. This discrepancy remains documented rather than silently reconciled. The same caution applies to other provider-level conflicts.
 
 ## Data handling
 
@@ -48,7 +51,7 @@ Fussball Europa's Sepahan season page says 30 players were used and 3 competitio
 - Ratings remain null.
 - Conflicts between sources are not silently resolved. Source provenance and provisional notes are retained.
 - Some source spellings are abbreviated or transliterated; Persian spellings are working normalizations and can be improved later.
-- Current structural validation: 453 unique player IDs; 391 unique player-season records; all 476 club roster references resolve; all record and roster source IDs resolve; no duplicate player IDs within a club file; all 16 JSON squad files parse; all 391 entries with league appearance data have canonical records with matching apps/goals/assists.
+- Current structural validation: 453 unique player IDs; 84 unique sources; 391 unique player-season records; all 476 club roster references resolve; all record and roster source IDs resolve; no duplicate player IDs within a club file; all 16 JSON squad files parse; all 391 entries with league appearance data have canonical records with matching apps/goals/assists.
 
 ## Files
 
@@ -59,7 +62,7 @@ Fussball Europa's Sepahan season page says 30 players were used and 3 competitio
 
 ## Next steps
 
-1. Continue extracting league-only starts/minutes/assists for Tractor and Sepahan.
+1. Continue extracting league-only stats for the remaining players in Sepahan and Tractor.
 2. Expand remaining thin roster files where reliable season sources are available.
 3. Reconcile cross-club identities and mid-season transfers across all clubs.
 4. Only after broader data coverage, develop the season-aware rating model.

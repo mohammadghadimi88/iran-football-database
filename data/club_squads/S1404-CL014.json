@@ -15,18 +15,19 @@
       "position_group": "GK",
       "shirt_number": null,
       "league_appearances": 21,
-      "starts": null,
-      "minutes": null,
+      "starts": 21,
+      "minutes": 1890,
       "goals": 0,
-      "assists": null,
+      "assists": 0,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-NFT-PERSEPOLIS-2025-26",
-        "SRC-FBREF-PERSEPOLIS-2025-26"
+        "SRC-FBREF-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-STATS-2025-26"
       ],
-      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+      "notes": "FBref 2025-26 Persian Gulf Pro League team statistics: league-only appearances, starts, minutes and visible goals/assists. Unknown values remain null."
     },
     {
       "player_id": "P00000116",
@@ -55,8 +56,8 @@
       "position_group": "DF",
       "shirt_number": null,
       "league_appearances": 18,
-      "starts": null,
-      "minutes": null,
+      "starts": 17,
+      "minutes": 1482,
       "goals": 1,
       "assists": null,
       "rating": null,
@@ -64,9 +65,10 @@
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-NFT-PERSEPOLIS-2025-26",
-        "SRC-FBREF-PERSEPOLIS-2025-26"
+        "SRC-FBREF-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-STATS-2025-26"
       ],
-      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+      "notes": "FBref 2025-26 Persian Gulf Pro League team statistics: league-only appearances, starts, minutes and visible goals/assists. Unknown values remain null."
     },
     {
       "player_id": "P00000118",
@@ -255,18 +257,19 @@
       "position_group": "FW",
       "shirt_number": null,
       "league_appearances": 22,
-      "starts": null,
-      "minutes": null,
+      "starts": 22,
+      "minutes": 1942,
       "goals": 6,
-      "assists": null,
+      "assists": 6,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-NFT-PERSEPOLIS-2025-26",
-        "SRC-FBREF-PERSEPOLIS-2025-26"
+        "SRC-FBREF-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-STATS-2025-26"
       ],
-      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+      "notes": "FBref 2025-26 Persian Gulf Pro League team statistics: league-only appearances, starts, minutes and visible goals/assists. Unknown values remain null."
     },
     {
       "player_id": "P00000128",

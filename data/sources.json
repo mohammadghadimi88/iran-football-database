@@ -1154,5 +1154,20 @@
       "assists"
     ],
     "notes": "Individual player profile; values taken from the 2025-2026 1. Pro League row only, not all competitions."
+  },
+  {
+    "source_id": "SRC-FUSSBALLEUROPA-SEPAHAN-2025-26",
+    "publisher": "Fussball Europa",
+    "title": "Sepahan 2025/26 squad, positions and transfer history",
+    "url": "https://www.fussballeuropa.com/team/sepahan/2025-26",
+    "source_type": "season_squad_and_transfer_history",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_used_player_list",
+      "position_groups",
+      "transfer_in_out_dates",
+      "all_competition_appearances_context"
+    ],
+    "notes": "Page explicitly says 30 players used and 3 competitions. The displayed appearances/goals/assists are across all official competitions; they must not be copied into Persian Gulf Pro League statistics. League-specific record separately reports 22 matches and 24 goals."
   }
 ]

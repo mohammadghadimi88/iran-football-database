@@ -28,10 +28,10 @@ Team-level totals are inconsistent:
 Do not silently merge these totals. The previous league table is retained provisionally on the PersianLeague basis; a match-by-match reconciliation is required before marking Esteghlal's team statistics fully verified.
 
 ## Next tasks
-- Obtain complete player list beyond the 21 players shown in the FBref stats output.
-- Compare player appearances against official match sheets and AFC registration.
+- Continue reconciliation from the current 26-player appearance list; the earlier 21-player batch was incomplete.
+- Compare player appearances against official match sheets and independent player-level sources.
 - Verify Persian-script names.
-- Add position detail and any registered-but-no-appearance players only with season-specific evidence.
+- Add position detail and registered-but-no-appearance players only with season-specific evidence.
 - Do not assign player ratings until a defensible position-aware method is established.
 
 

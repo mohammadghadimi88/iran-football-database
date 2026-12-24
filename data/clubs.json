@@ -398,5 +398,25 @@
     "aliases": [],
     "status": "provisional",
     "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "EXT001",
+    "name_fa": "شمس‌آذر قزوین",
+    "name_en": "Shams Azar Qazvin",
+    "aliases": [
+      "Shams Azar"
+    ],
+    "status": "verified",
+    "notes": "Confirmed participant in Persian Gulf Pro League 2025-26; source records in data/sources.json."
+  },
+  {
+    "club_id": "EXT002",
+    "name_fa": "چادرملو اردکان",
+    "name_en": "Chadormalou Ardakan",
+    "aliases": [
+      "Chadormalu"
+    ],
+    "status": "verified",
+    "notes": "Confirmed participant in Persian Gulf Pro League 2025-26; source records in data/sources.json."
   }
 ]

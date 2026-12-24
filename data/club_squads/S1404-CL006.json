@@ -54,18 +54,19 @@
       "name_en": "Omid Afshin",
       "position_group": "GK",
       "shirt_number": null,
-      "league_appearances": null,
-      "starts": null,
-      "minutes": null,
+      "league_appearances": 4,
+      "starts": 4,
+      "minutes": 360,
       "goals": null,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-TRIBUNA-ESTKHZ-2025-26"
+        "SRC-TRIBUNA-ESTKHZ-2025-26",
+        "SRC-FBREF-ESTKHZ-STATS-2025-26"
       ],
-      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+      "notes": "FBref 2025-26 Persian Gulf Pro League goalkeeper table: 4 appearances, 4 starts, 360 minutes. Goals and assists are not applicable/not reported."
     },
     {
       "player_id": "P00000225",

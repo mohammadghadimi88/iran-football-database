@@ -2,7 +2,7 @@
   "use strict";
   const $ = (id) => document.getElementById(id);
   const screens = ["loading-screen","error-screen","setup-screen","draw-screen","draft-screen","complete-screen"];
-  const state = { clubs: [], seasonRows: [], squads: new Map(), userClub: null, draw: null, lineup: [], slotIndex: 0, filter: "required" };
+  const state = { clubs: [], seasons: [], seasonRows: [], squads: new Map(), userClub: null, draw: null, lineup: [], slotIndex: 0, targetSlotId: null, filter: "required" };
   const slotPlan = [
     {id:"GK1",pos:"GK",label:"دروازه‌بان",row:"gk"},
     ...[1,2,3,4].map(n=>({id:"DF"+n,pos:"DF",label:"مدافع",row:"def"})),
@@ -12,7 +12,7 @@
   const faDigits = n => String(n).replace(/\d/g,d=>"۰۱۲۳۴۵۶۷۸۹"[d]);
   const show = id => screens.forEach(s => $(s).classList.toggle("hidden",s!==id));
   const getClub = id => state.clubs.find(c=>c.club_id===id);
-  const seasonLabel = id => { const r=state.seasonRows.find(x=>x.season_id===id); return r ? (r.season_fa || id) : id; };
+  const seasonLabel = id => { const r=state.seasons.find(x=>x.season_id===id); return r ? (r.season_fa || id) : id; };
   const posName = p => ({GK:"دروازه‌بان",DF:"مدافع",MF:"هافبک",FW:"مهاجم"}[p] || "نامشخص");
   const initials = name => (name||"؟").trim().split(/\s+/).slice(0,2).map(x=>x[0]).join("");
   const escapeHtml = s => String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -24,8 +24,8 @@
   async function loadData() {
     show("loading-screen");
     try {
-      const [clubs,seasonRows] = await Promise.all([getJson("data/clubs.json"),getJson("data/club_seasons.json")]);
-      state.clubs=clubs; state.seasonRows=seasonRows.filter(r=>r.participation_status==="confirmed" && r.season_id);
+      const [clubs,seasons,seasonRows] = await Promise.all([getJson("data/clubs.json"),getJson("data/seasons.json"),getJson("data/club_seasons.json")]);
+      state.clubs=clubs; state.seasons=seasons; state.seasonRows=seasonRows.filter(r=>r.participation_status==="confirmed" && r.season_id);
       const loaded = await Promise.allSettled(state.seasonRows.map(async row=>{
         const squad=await getJson("data/club_squads/"+row.season_id+"-"+row.club_id+".json");
         if(Array.isArray(squad.players) && squad.players.length) state.squads.set(row.season_id+"-"+row.club_id,squad);
@@ -60,7 +60,7 @@
     if(!pool.length) return;
     state.draw=pool[Math.floor(Math.random()*pool.length)];
     const squad=state.squads.get(state.draw.season_id+"-"+state.draw.club_id);
-    state.lineup=[];state.slotIndex=0;state.filter="required";
+    state.lineup=[];state.slotIndex=0;state.targetSlotId=null;state.filter="required";
     $("my-team-name").textContent=state.userClub.name_fa;
     $("my-crest").textContent=initials(state.userClub.name_fa);
     const opponent=getClub(state.draw.club_id);
@@ -77,7 +77,7 @@
     $("draft-subtitle").textContent="تیم قرعه: "+squad.club_name_fa+" · فصل "+seasonLabel(state.draw.season_id);
     renderDraft();show("draft-screen");
   }
-  function currentSlot(){return slotPlan[state.slotIndex]||null;}
+  function currentSlot(){const target=state.targetSlotId&&slotPlan.find(s=>s.id===state.targetSlotId&&!state.lineup.some(x=>x.slot.id===s.id));return target||slotPlan.find(s=>!state.lineup.some(x=>x.slot.id===s.id))||null;}
   function isEligible(player,slot){const positions=[player.position_group,...(player.secondary_positions||[])].filter(Boolean);return positions.includes(slot.pos);}
   function selectedIds(){return new Set(state.lineup.map(x=>x.player.player_id));}
   function renderPitch(){
@@ -110,7 +110,8 @@
     const squad=state.squads.get(state.draw.season_id+"-"+state.draw.club_id),player=squad.players.find(p=>p.player_id===id),slot=currentSlot();
     if(!player||!slot||selectedIds().has(id))return;
     if(!isEligible(player,slot)){return;}
-    state.lineup.push({slot,player});state.slotIndex++;
+    if(state.lineup.some(x=>x.slot.id===slot.id))return;
+    state.lineup.push({slot,player});state.targetSlotId=null;state.slotIndex=slotPlan.findIndex(s=>!state.lineup.some(x=>x.slot.id===s.id));
     if(state.lineup.length===11){renderPitch();finishGame();return;}
     renderDraft();
   }
@@ -138,6 +139,6 @@
   $("change-club").addEventListener("click",resetToSetup);
   $("position-filters").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(!b)return;state.filter=b.dataset.filter;renderRoster();});
   $("roster-list").addEventListener("click",e=>{const b=e.target.closest("[data-player]");if(b)choosePlayer(b.dataset.player);});
-  $("slots-layer").addEventListener("click",e=>{const b=e.target.closest("[data-slot]");if(!b||b.disabled)return;const slot=slotPlan.find(s=>s.id===b.dataset.slot);if(slot){state.slotIndex=slotPlan.findIndex(s=>s.id===slot.id);state.filter="required";renderDraft();}});
+  $("slots-layer").addEventListener("click",e=>{const b=e.target.closest("[data-slot]");if(!b||b.disabled)return;const slot=slotPlan.find(s=>s.id===b.dataset.slot);if(slot&&!state.lineup.some(x=>x.slot.id===slot.id)){state.targetSlotId=slot.id;state.filter="required";renderDraft();}});
   loadData();
 })();

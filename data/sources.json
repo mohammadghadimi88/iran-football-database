@@ -207,5 +207,79 @@
       "cross_check_player_appearance_discrepancy"
     ],
     "notes": "Reports one Persian Gulf Pro League appearance and 67 minutes for Zoleikhaei in 2025/26; conflicts with FBref roster output showing zero appearances. Kept as discrepancy evidence, not used to create a player-season record."
+  },
+  {
+    "source_id": "SRC-FBREF-TRACTOR-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Tractor Stats — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/squads/0230c3aa/2025-2026/Tractor-Sazi-Stats",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "tractor_league_player_statistics",
+      "appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists",
+      "positions"
+    ],
+    "notes": "Competition-specific standard, goalkeeping, shooting and playing-time tables. Search output confirms examples including Amirhossein Hosseinzadeh, Danial Esmaeilifar, Alireza Beiranvand, Adib Zarei and Marko Johansson. Use as the main source for later player-stat completion."
+  },
+  {
+    "source_id": "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Tractor Roster Details",
+    "url": "https://fbref.com/en/squads/0230c3aa/2025-2026/roster/Tractor-Sazi-Roster-Details",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_roster",
+      "player_identity",
+      "position"
+    ],
+    "notes": "Season roster detail page; used as a cross-check, not as proof of league appearances."
+  },
+  {
+    "source_id": "SRC-TRIBUNA-TRACTOR-2025-26",
+    "publisher": "Tribuna.com",
+    "title": "Tractor Players statistics — 2025/2026 Iran: Gulf Pro League",
+    "url": "https://tribuna.com/en/clubs/tractor/squad/stat/2025-2026/iran-pro-league/",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "partial_appearances",
+      "goals"
+    ],
+    "notes": "Competition-specific player statistics; search preview exposes a partial table and several player appearances. Used as a secondary cross-check."
+  },
+  {
+    "source_id": "SRC-AFC-TRACTOR-ACL-2025-09",
+    "publisher": "Asian Football Confederation",
+    "title": "AFC Champions League Elite 2025/26 — Tractor FC preliminary squad list",
+    "url": "https://assets.the-afc.com/2025-26_ACL_Elite/Squad_Lists/ACL-Elite-League-Stage-2025-26-Preliminary-Squad-Lists---As-of-14-Sep-2025.pdf",
+    "source_type": "official_competition_registration",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "registered_positions",
+      "shirt_numbers"
+    ],
+    "notes": "Official AFC squad registration for continental competition; useful for identity and shirt-number cross-checks, not a complete domestic-league appearance list."
+  },
+  {
+    "source_id": "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+    "publisher": "Wikipedia (Spanish)",
+    "title": "Tractor Sazi FC — 2025/2026 season squad",
+    "url": "https://es.wikipedia.org/wiki/Tractor_Sazi_FC",
+    "source_type": "secondary_season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_squad_list",
+      "shirt_numbers",
+      "broad_positions"
+    ],
+    "notes": "Season-specific squad table, updated 3 February 2026. Used to create a broad initial roster; registration does not imply a Persian Gulf Pro League appearance."
   }
 ]

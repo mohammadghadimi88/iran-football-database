@@ -1447,5 +1447,61 @@
       "club squad membership"
     ],
     "notes": "Primary working source for the current-season roster pass. The league-wide player list and individual club pages expose partial squad data; position is blank for some players and duplicate/overlapping club associations require reconciliation. Do not infer ratings or fill missing positions as facts."
+  },
+  {
+    "source_id": "SRC-WIKI-SANAT-2026-27",
+    "publisher": "Wikipedia",
+    "title": "Sanat Naft 2026-27 first-team squad",
+    "url": "https://en.wikipedia.org/wiki/Sanat_Naft_Abadan_F.C.",
+    "source_type": "current_season_player_rosters",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "player identity",
+      "current club roster membership",
+      "listed position where shown"
+    ],
+    "notes": "Used for the partial 2026-27 roster update; player ratings and match statistics are not inferred."
+  },
+  {
+    "source_id": "SRC-WIKI-NASSAJI-2026-27",
+    "publisher": "Wikipedia",
+    "title": "Nassaji 2026-27 first-team squad",
+    "url": "https://en.wikipedia.org/wiki/F.C._Nassaji_Mazandaran",
+    "source_type": "current_season_player_rosters",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "player identity",
+      "current club roster membership",
+      "listed position where shown"
+    ],
+    "notes": "Used for the partial 2026-27 roster update; player ratings and match statistics are not inferred."
+  },
+  {
+    "source_id": "SRC-FOTMOB-MES-2026-27",
+    "publisher": "FotMob",
+    "title": "Mes Shahr Babak 2026-27 squad list",
+    "url": "https://www.fotmob.com/teams/961464/overview/mes-shahr-babak/players",
+    "source_type": "current_season_player_rosters",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "player identity",
+      "current club roster membership",
+      "listed position where shown"
+    ],
+    "notes": "Used for the partial 2026-27 roster update; player ratings and match statistics are not inferred."
+  },
+  {
+    "source_id": "SRC-MALAVAN-OFFICIAL-2026-27",
+    "publisher": "Malavan FC",
+    "title": "Official first-team player list",
+    "url": "https://malavanfc.com/en/",
+    "source_type": "official_club_roster",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "player identity",
+      "current club roster membership",
+      "listed position where shown"
+    ],
+    "notes": "Used for the partial 2026-27 roster update; player ratings and match statistics are not inferred."
   }
 ]

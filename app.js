@@ -17,9 +17,18 @@
   const initials = name => (name||"؟").trim().split(/\s+/).slice(0,2).map(x=>x[0]).join("");
   const escapeHtml = s => String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   async function getJson(path) {
-    const response = await fetch("./"+path,{cache:"no-store"});
-    if(!response.ok) throw new Error("فایل "+path+" دریافت نشد ("+response.status+")");
-    return response.json();
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 15000);
+    try {
+      const response = await fetch("./"+path,{cache:"no-store",signal:controller.signal});
+      if(!response.ok) throw new Error("فایل "+path+" دریافت نشد ("+response.status+")");
+      return await response.json();
+    } catch (err) {
+      if (err.name === "AbortError") throw new Error("بارگذاری فایل "+path+" بیش از ۱۵ ثانیه طول کشید. اتصال را بررسی و دوباره تلاش کن.");
+      throw err;
+    } finally {
+      clearTimeout(timer);
+    }
   }
   async function loadData() {
     show("loading-screen");

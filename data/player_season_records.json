@@ -2261,8 +2261,8 @@
     "club_id": "CL025",
     "competition_name": "Persian Gulf Pro League",
     "appearances": 15,
-    "starts": null,
-    "minutes": null,
+    "starts": 15,
+    "minutes": 1350,
     "goals": 0,
     "assists": null,
     "primary_position": "GK",
@@ -2271,9 +2271,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-NFT-SEPAHAN-2025-26"
+      "SRC-NFT-SEPAHAN-2025-26",
+      "SRC-FBREF-SEPAHAN-STATS-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 15 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League row: 15 appearances, 15 starts, 1350 minutes. League-only playing-time data."
   },
   {
     "record_id": "PSR-S1404-CL025-P00000057",
@@ -2282,8 +2283,8 @@
     "club_id": "CL025",
     "competition_name": "Persian Gulf Pro League",
     "appearances": 7,
-    "starts": null,
-    "minutes": null,
+    "starts": 7,
+    "minutes": 630,
     "goals": 0,
     "assists": null,
     "primary_position": "GK",
@@ -2292,9 +2293,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-NFT-SEPAHAN-2025-26"
+      "SRC-NFT-SEPAHAN-2025-26",
+      "SRC-FBREF-SEPAHAN-STATS-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 7 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League row: 7 appearances, 7 starts, 630 minutes. League-only playing-time data."
   },
   {
     "record_id": "PSR-S1404-CL025-P00000062",
@@ -2558,8 +2560,8 @@
     "club_id": "CL025",
     "competition_name": "Persian Gulf Pro League",
     "appearances": 13,
-    "starts": null,
-    "minutes": null,
+    "starts": 5,
+    "minutes": 619,
     "goals": 0,
     "assists": null,
     "primary_position": "FW",
@@ -2568,9 +2570,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-NFT-SEPAHAN-2025-26"
+      "SRC-NFT-SEPAHAN-2025-26",
+      "SRC-FBREF-PLAYER-MAJID-ALIYARI-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 13 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League row: 13 appearances, 5 starts, 619 minutes. League-only playing-time data."
   },
   {
     "record_id": "PSR-S1404-CL025-P00000083",
@@ -8276,5 +8279,47 @@
       "SRC-FBREF-PLAYER-P00000290-2025-26"
     ],
     "notes": "FBref 2025-26 domestic league player summary: 2 apps, starts not exposed, 78 minutes, 0 goals, 0 assists. Separate club spell."
+  },
+  {
+    "record_id": "PSR-S1404-CL025-P00000077",
+    "player_id": "P00000077",
+    "season_id": "S1404",
+    "club_id": "CL025",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 18,
+    "starts": 12,
+    "minutes": 1065,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-PLAYER-ARASH-REZAVAND-2025-26"
+    ],
+    "notes": "FBref 2025-26 Persian Gulf Pro League row: 18 appearances, 12 starts, 1065 minutes. League-only playing-time data."
+  },
+  {
+    "record_id": "PSR-S1404-CL025-P00000079",
+    "player_id": "P00000079",
+    "season_id": "S1404",
+    "club_id": "CL025",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 16,
+    "starts": 16,
+    "minutes": 1417,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-PLAYER-RICARDO-ALVES-2025-26"
+    ],
+    "notes": "FBref 2025-26 Persian Gulf Pro League row: 16 appearances, 16 starts, 1417 minutes. League-only playing-time data."
   }
 ]

@@ -48,3 +48,12 @@ Publish from the `main` branch and repository root in GitHub Settings → Pages.
 - “Undo one pick” removes the most recently added player and reopens that position.
 - The user may inspect all players, but ineligible players cannot be placed in the active position.
 - Completing all 11 positions ends the round and saves the lineup locally.
+
+
+## Result card and sharing
+
+- Completed lineups are shown in formation order (GK, defenders, midfielders, forwards), not selection order.
+- The result card identifies the user's selected club, drawn club and season, and local completion date/time.
+- The share action uses the device share sheet when available, with clipboard fallback.
+- Recent lineups are retained locally in the browser; this is not a cloud account or public leaderboard.
+- Tapping any occupied pitch position selects it for replacement.

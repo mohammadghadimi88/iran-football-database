@@ -43,6 +43,12 @@ The master player registry currently contains 453 unique player IDs. The canonic
 - Source: [FBref Persepolis 2025-26 Persian Gulf Pro League stats](https://fbref.com/en/squads/95f42e44/2025-2026/c64/Persepolis-Stats-Persian-Gulf-Pro-League).
 - Roster coverage is still partial: FBref's team page reports 29 players used, while this working file contains 17. Further expansion is queued without blocking other clubs.
 
+## Additional FBref enrichment
+
+- Esteghlal Khuzestan: added league-only playing-time rows for Mohammad Javad Kia, Omid Afshin, Mohammadreza Mehdizadeh, Mohammadmahdi Ahmadi, Ghasem Latifi and Sajjad Danaye Baghaki.
+- Mes Rafsanjan: added Mehdi Sharifi's separate Mes Rafsanjan spell (11 apps, 9 starts, 743 minutes, 2 goals, 0 assists). His 2025-26 Fajr Sepasi spell remains a separate club record.
+- Sources: [FBref Esteghlal Khuzestan](https://fbref.com/en/squads/dbad5f2c/2025-2026/Esteghlal-Khuzestan-Stats) and [FBref Mehdi Sharifi](https://fbref.com/en/players/29658655/Mehdi-Sharifi).
+
 ## Competition separation and uncertainty
 
 Fussball Europa's Sepahan season page says 30 players were used and 3 competitions were played. Its player appearances/goals/assists are across all official competitions; they are used only for roster/position/transfer context, not copied into league-only fields.

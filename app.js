@@ -114,7 +114,7 @@
     layer.innerHTML=rows.map(row=>'<div class="slot-row">'+row.slots.map(slot=>{
       const chosen=state.lineup.find(x=>x.slot.id===slot.id);
       const active=currentSlot()?.id===slot.id;
-      return '<button class="slot '+(chosen?'filled ':'')+(active?'active':'')+'" data-slot="'+slot.id+'"><span<span class="slot-number">'+(chosen?escapeHtml(initials(chosen.player.name_fa)):active?'●':"＋")+'</span><span class="slot-name">'+(chosen?escapeHtml(chosen.player.name_fa):"خالی")+'</span><span class="slot-pos">'+posName(slot.pos)+'</span></button>';
+      return '<button class="slot '+(chosen?'filled ':'')+(active?'active':'')+'" data-slot="'+slot.id+'"><span class="slot-number">'+(chosen?escapeHtml(initials(chosen.player.name_fa)):active?'●':"＋")+'</span><span class="slot-name">'+(chosen?escapeHtml(chosen.player.name_fa):"خالی")+'</span><span class="slot-pos">'+posName(slot.pos)+'</span></button>';
     }).join("")+'</div>').join("");
     const count=state.lineup.length;$("progress-label").textContent=faDigits(count)+" از ۱۱ بازیکن";
     $("progress-bar").style.width=(count/11*100)+"%";
@@ -163,13 +163,25 @@
     const squad=state.squads.get(state.draw.season_id+"-"+state.draw.club_id);
     $("complete-description").textContent="تو از فهرست "+squad.club_name_fa+" در فصل "+seasonLabel(state.draw.season_id)+" یک ترکیب کامل ساختی.";
     $("final-team-name").textContent=squad.club_name_fa+" · "+seasonLabel(state.draw.season_id);
-    $("final-lineup").innerHTML=state.lineup.map((x,i)=>'<div class="final-player"><span>'+faDigits(i+1)+'</span><div><strong>'+escapeHtml(x.player.name_fa)+'</strong><small>'+posName(x.slot.pos)+(x.player.league_appearances!=null?" · "+faDigits(x.player.league_appearances)+" بازی":"")+'</small></div></div>').join("");
+    const ordered=slotPlan.map(slot=>state.lineup.find(x=>x.slot.id===slot.id)).filter(Boolean);
+    $("final-lineup").innerHTML=ordered.map((x,i)=>'<div class="final-player"><span>'+faDigits(i+1)+'</span><div><strong>'+escapeHtml(x.player.name_fa)+'</strong><small>'+posName(x.slot.pos)+(x.player.league_appearances!=null?" · "+faDigits(x.player.league_appearances)+" بازی":"")+'</small></div></div>').join("");
+    $("final-meta").textContent="باشگاه انتخابی: "+(state.userClub?.name_fa||"—")+" · قرعه: "+(squad.club_name_fa||"—")+" · فصل "+seasonLabel(state.draw.season_id);
+    $("final-date").textContent=new Intl.DateTimeFormat("fa-IR",{dateStyle:"medium",timeStyle:"short"}).format(new Date());
     saveHistory();show("complete-screen");
+  }
+  function safePosition(pos){return posName(pos);}
+  function shareLineup(){
+    const squad=state.squads.get(state.draw.season_id+"-"+state.draw.club_id);
+    const lines=slotPlan.map(s=>{const x=state.lineup.find(y=>y.slot.id===s.id);return x?posName(s.pos)+": "+x.player.name_fa:null;}).filter(Boolean);
+    const text="ترکیب من در بازی یازده ⚽\n"+(state.userClub?.name_fa||"")+" مقابل "+(squad?.club_name_fa||"")+" · فصل "+seasonLabel(state.draw.season_id)+"\nآرایش ۴–۳–۳\n"+lines.join("\n")+"\n\nبازی یازده: "+location.href;
+    if(navigator.share){navigator.share({title:"ترکیب من در یازده",text}).catch(()=>{});return;}
+    if(navigator.clipboard?.writeText){navigator.clipboard.writeText(text).then(()=>{$("share-status").textContent="متن ترکیب کپی شد؛ می‌توانی آن را ارسال کنی.";}).catch(()=>{$("share-status").textContent="اشتراک‌گذاری در این مرورگر پشتیبانی نمی‌شود.";});return;}
+    $("share-status").textContent="اشتراک‌گذاری در این مرورگر پشتیبانی نمی‌شود.";
   }
   function saveHistory(){
     try{
       const history=JSON.parse(localStorage.getItem("yazdah-history")||"[]");
-      history.unshift({date:new Date().toISOString(),userClub:state.userClub?.club_id,drawClub:state.draw.club_id,season:state.draw.season_id,players:state.lineup.map(x=>x.player.player_id)});
+      history.unshift({date:new Date().toISOString(),userClub:state.userClub?.club_id,drawClub:state.draw.club_id,season:state.draw.season_id,players:slotPlan.map(s=>state.lineup.find(x=>x.slot.id===s.id)).filter(Boolean).map(x=>({player_id:x.player.player_id,name_fa:x.player.name_fa,position:safePosition(x.slot.pos)}))});
       localStorage.setItem("yazdah-history",JSON.stringify(history.slice(0,20)));
     }catch(_){}
   }
@@ -181,9 +193,10 @@
   $("quit-draft").addEventListener("click",()=>show("draw-screen"));
   $("undo-pick").addEventListener("click",undoPick);
   $("new-game").addEventListener("click",startDraw);
+  $("share-lineup").addEventListener("click",shareLineup);
   $("change-club").addEventListener("click",resetToSetup);
   $("position-filters").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(!b)return;state.filter=b.dataset.filter;renderRoster();});
   $("roster-list").addEventListener("click",e=>{const b=e.target.closest("[data-player]");if(b)choosePlayer(b.dataset.player);});
-  $("slots-layer").addEventListener("click",e=>{const b=e.target.closest("[data-slot]");if(!b||b.disabled)return;const slot=slotPlan.find(s=>s.id===b.dataset.slot);if(slot&&!state.lineup.some(x=>x.slot.id===slot.id)){state.targetSlotId=slot.id;state.filter="required";renderDraft();}});
+  $("slots-layer").addEventListener("click",e=>{const b=e.target.closest("[data-slot]");if(!b)return;const slot=slotPlan.find(s=>s.id===b.dataset.slot);if(slot){state.targetSlotId=slot.id;state.filter="required";renderDraft();}});
   loadData();
 })();

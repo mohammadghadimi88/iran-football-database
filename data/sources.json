@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "source_id": "SRC-RSSSF-IRAN-2026",
+    "publisher": "RSSSF",
+    "title": "Iran 2025/26",
+    "url": "https://www.rsssf.org/tablesi/iran2026.html",
+    "source_type": "historical_league_compilation",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_abandoned",
+      "table_at_abandonment",
+      "played_wins_draws_losses_goals_points_raw",
+      "championship_not_awarded"
+    ],
+    "notes": "Lists all 16 clubs in the table. Reports raw points before the separately recorded 3-point deductions applied by PersianLeague. Its ordering around ranks 11-14 therefore differs from the penalty-adjusted table."
+  },
+  {
+    "source_id": "SRC-PL-IPL-2025-26",
+    "publisher": "PersianLeague.com",
+    "title": "Persian Gulf Pro League IPL 2025-2026",
+    "url": "https://www.persianleague.com/iranian-leagues/iran-pro-league",
+    "source_type": "league_table",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "16_participants",
+      "table_position",
+      "played_wins_losses_draws_goals_points_after_deductions",
+      "point_deductions"
+    ],
+    "notes": "Shows 16 ranked clubs, a 30-week schedule, complete standings rows, and separate -3 point deductions for Esteghlal Khuzestan and Shams Azar."
+  },
+  {
+    "source_id": "SRC-WIKI-PGPL-2025-26",
+    "publisher": "Wikipedia",
+    "title": "2025–26 Persian Gulf Pro League",
+    "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Persian_Gulf_Pro_League",
+    "source_type": "secondary_season_overview",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "16_participants",
+      "promoted_relegated_preseason",
+      "season_dates",
+      "season_abandoned"
+    ],
+    "notes": "Used as a secondary cross-check for the participant list and promotion/relegation context, not as the sole source for league statistics."
+  }
+]

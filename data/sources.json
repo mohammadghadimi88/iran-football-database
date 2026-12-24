@@ -1568,5 +1568,20 @@
       "assists"
     ],
     "notes": "Opta Analyst reports 14 appearances, 937 minutes, 6 goals and 0 assists for 2026/27. This conflicts with FBref player profile, which currently reports 11 appearances, 990 minutes and 3 goals. Kept the existing FBref record unchanged pending reconciliation; do not merge these values."
+  },
+  {
+    "source_id": "SRC-FOOTBALLTRANSFERS-IPL-2026-27-PLAYER-LEADERBOARD",
+    "publisher": "FootballTransfers",
+    "title": "Persian Gulf Pro League player statistics 2026/27 — updated after matchday 16",
+    "url": "https://www.footballtransfers.com/us/leagues-cups/national/ir/persian-gulf-pro-league/statistics/players",
+    "source_type": "league_player_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "league_goals",
+      "league_assists",
+      "player_identity",
+      "club_association"
+    ],
+    "notes": "Leaderboard states it was updated after matchday 16 (2026-12-19). Used only for player goal and assist totals. Does not provide a complete player-by-player appearances/minutes dataset. Values are kept source-attributed; discrepancies with other feeds are noted rather than silently reconciled."
   }
 ]

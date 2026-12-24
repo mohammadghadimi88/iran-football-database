@@ -77,7 +77,7 @@ function goals(att,def){
 }
 function makeLeague(){
  const user={id:"USER",name:"ترکیب تو",lineup:state.lineup,strength:teamStrength(state.lineup)};
- const rivals=state.squads.filter(s=>s.club_id!==state.club.club_id).map(s=>({id:s.club_id,name:club(s.club_id)?.name_fa||s.club_name_fa,lineup:autoLineup(s)})).filter(t=>t.lineup.length>=9).slice(0,17);
+ const rivals=state.squads.filter(s=>s.club_id!==state.club.club_id).map(s=>({id:s.club_id,name:club(s.club_id)?.name_fa||s.club_name_fa,lineup:autoLineup(s)})).filter(t=>t.lineup.length>=1).slice(0,17);
  const teams=[user,...rivals];teams.forEach(t=>{t.strength=teamStrength(t.lineup);t.p=0;t.w=0;t.d=0;t.l=0;t.gf=0;t.ga=0;});
  const rounds=[];for(let r=0;r<teams.length-1;r++){const games=[];for(let i=0;i<teams.length/2;i++)games.push([teams[i],teams[teams.length-1-i]]);rounds.push(games);teams.splice(1,0,teams.pop());}
  const all=[];for(let leg=0;leg<2;leg++)for(let r=0;r<rounds.length;r++)for(let [a,b] of rounds[r]){if(leg)b=[b,a][0];const home=leg?b:a,away=leg?a:b;const hg=goals(home.strength,away.strength),ag=goals(away.strength,home.strength);home.gf+=hg;home.ga+=ag;away.gf+=ag;away.ga+=hg;if(hg>ag){home.w++;home.p+=3;away.l++;}else if(hg<ag){away.w++;away.p+=3;home.l++;}else{home.d++;away.d++;home.p++;away.p++;}all.push({home:home.name,away:away.name,hg,ag,user:home.id==="USER"||away.id==="USER",round:all.length+1});}

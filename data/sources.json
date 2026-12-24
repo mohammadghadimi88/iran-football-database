@@ -756,5 +756,95 @@
       "positions"
     ],
     "notes": "Season-specific roster page; search preview confirms goalkeeper Ahmad Gohari."
+  },
+  {
+    "source_id": "SRC-FBREF-MALAVAN-STATS",
+    "publisher": "FBref",
+    "title": "2025-2026 Malavan Stats",
+    "url": "https://fbref.com/en/squads/e4ec7ab0/2025-2026/Malavan-Stats",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "Competition-specific FBref standard/playing-time statistics. Only values visible in the retrieved table excerpt are populated."
+  },
+  {
+    "source_id": "SRC-FBREF-PAYKAN-STATS",
+    "publisher": "FBref",
+    "title": "2025-2026 Paykan Stats",
+    "url": "https://fbref.com/en/squads/c659a2f9/2025-2026/c64/Paykan-Stats-Persian-Gulf-Pro-League",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "Competition-specific FBref standard/playing-time statistics. Only values visible in the retrieved table excerpt are populated."
+  },
+  {
+    "source_id": "SRC-FBREF-FAJR-STATS",
+    "publisher": "FBref",
+    "title": "2025-2026 Fajr Sepasi Stats",
+    "url": "https://fbref.com/en/squads/70fc9d60/2025-2026/Fajr-Sepasi-Stats",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "Competition-specific FBref standard/playing-time statistics. Only values visible in the retrieved table excerpt are populated."
+  },
+  {
+    "source_id": "SRC-FBREF-CHADOR-STATS",
+    "publisher": "FBref",
+    "title": "2025-2026 Chadormalu SC Stats",
+    "url": "https://fbref.com/en/squads/2cd76900/2025-2026/c64/Chadormalu-SC-Stats-Persian-Gulf-Pro-League",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "Competition-specific FBref standard/playing-time statistics. Only values visible in the retrieved table excerpt are populated."
+  },
+  {
+    "source_id": "SRC-FBREF-ESTKHZ-STATS",
+    "publisher": "FBref",
+    "title": "2025-2026 Esteghlal Khuzestan Stats",
+    "url": "https://fbref.com/en/squads/dbad5f2c/2025-2026/Esteghlal-Khuzestan-Stats",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "Competition-specific FBref standard/playing-time statistics. Only values visible in the retrieved table excerpt are populated."
   }
 ]

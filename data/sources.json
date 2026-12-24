@@ -1283,5 +1283,53 @@
       "player_identity"
     ],
     "notes": "Individual FBref season row gives league playing time: 13 appearances, 5 starts, 619 minutes."
+  },
+  {
+    "source_id": "SRC-FBREF-SEPAHAN-PLAYINGTIME-2025-26",
+    "publisher": "FBref",
+    "title": "Sepahan 2025-26 playing time — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/squads/e39cf61a/2025-2026/Sepahan-Stats",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "FBref playing-time table gives league-only appearances, starts and minutes for Daneshgar, Hajsafi and Yousefi."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-ARIAYOUSEFI-2025-26",
+    "publisher": "FBref",
+    "title": "Aria Yousefi 2025-26 domestic league statistics",
+    "url": "https://fbref.com/en/squads/e39cf61a/2025-2026/roster/Sepahan-Roster-Details",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "FBref player club summary explicitly lists 20 league appearances, 1,791 minutes, 1 goal and 1 assist."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-VAHDAT-KHANONOV-2025-26",
+    "publisher": "FBref",
+    "title": "Vakhdat Khanonov 2025-26 domestic league statistics",
+    "url": "https://fbref.com/en/players/56653417/Vahdat-Hanonov",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "FBref player profile lists 4 apps, 3 starts and 214 minutes for Sepahan."
   }
 ]

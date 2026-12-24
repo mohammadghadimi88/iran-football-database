@@ -1464,5 +1464,349 @@
     "aliases": [],
     "status": "partially_verified",
     "notes": "2025-26 Shams Azar league player. Identity and competition statistics transcribed from FBref standard statistics table."
+  },
+  {
+    "player_id": "P00000203",
+    "name_fa": "مهیار عباس‌نژاد",
+    "name_en": "Mahyar Abbasnejad",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000204",
+    "name_fa": "محمدرضا دیناروند",
+    "name_en": "Mohammadreza Dinarvand",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000205",
+    "name_fa": "محسن سفیدچغایی",
+    "name_en": "Mohsen Sefid Choghaei",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000206",
+    "name_fa": "مسعود محبی",
+    "name_en": "Masoud Mohebi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000207",
+    "name_fa": "محمداحسان حسینی",
+    "name_en": "Mohammad Ehsan Hosseini",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000208",
+    "name_fa": "مصطفی علیخانی",
+    "name_en": "Mostafa Alikhani",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000209",
+    "name_fa": "علی آزادمنش",
+    "name_en": "Ali Azadmanesh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000210",
+    "name_fa": "سبحان پسندیده",
+    "name_en": "Sobhan Pasandideh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000211",
+    "name_fa": "علیرضا آراسته",
+    "name_en": "Alireza Araste",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000212",
+    "name_fa": "علی شجاعی",
+    "name_en": "Ali Shojaei",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000213",
+    "name_fa": "امیراتا عباس‌پور",
+    "name_en": "Amirata Abbaspour",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000214",
+    "name_fa": "حمیدرضا طرخانی",
+    "name_en": "Hamidreza Taherkhani",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000215",
+    "name_fa": "امیرمحمد نسایی",
+    "name_en": "Amirmohammad Nesaei",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000216",
+    "name_fa": "محمد عرفان معصومی",
+    "name_en": "Mohammad Erfan Masoumi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000217",
+    "name_fa": "فردین یوسفی",
+    "name_en": "Fardin Yousefi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000218",
+    "name_fa": "آریان معالی",
+    "name_en": "Arian Maaali",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000219",
+    "name_fa": "صادق البوصبیح",
+    "name_en": "Sadegh Albousabih",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000220",
+    "name_fa": "محمد آقاجان‌پور متی‌کلایی",
+    "name_en": "Mohammad Aghajanpour Mati Kalaei",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000221",
+    "name_fa": "پرهام حسنی",
+    "name_en": "Parham Hassani",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000222",
+    "name_fa": "مهدی گودرزی",
+    "name_en": "Mehdi Goudarzi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Kheybar Khorramabad season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000223",
+    "name_fa": "ابوالفضل جمی قمصری",
+    "name_en": "Abolfazl Jamei Qamsari",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000224",
+    "name_fa": "امید افشین",
+    "name_en": "Omid Afshin",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000225",
+    "name_fa": "سجاد دانایی‌باقی",
+    "name_en": "Sajjad Danaye Baghaki",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000226",
+    "name_fa": "پویا رشادی‌محمد",
+    "name_en": "Pouya Reshadi Mohammad",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000227",
+    "name_fa": "محمدرضا مهدی‌زاده‌کاسانی",
+    "name_en": "Mohammadreza Mehdizadeh Kasani",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000228",
+    "name_fa": "امیرعلی منجزی‌پور",
+    "name_en": "Amirali Monjezipour",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000229",
+    "name_fa": "قاسم لطیفی",
+    "name_en": "Ghasem Latifi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000230",
+    "name_fa": "امیرحسین جلالی‌وند",
+    "name_en": "Amirhossein Jalalivand",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000231",
+    "name_fa": "امید محمدی‌فرهانی",
+    "name_en": "Omid Mohammadi Farhani",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000232",
+    "name_fa": "عرفان سازگاری",
+    "name_en": "Erfan Sazegari",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000233",
+    "name_fa": "محمد شریفی",
+    "name_en": "Mohamad Sharifi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000234",
+    "name_fa": "محمدحسین زواری",
+    "name_en": "Mohammad Hossein Zavari",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000235",
+    "name_fa": "عارف رستمی",
+    "name_en": "Aref Rostami",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000236",
+    "name_fa": "امیرحسین فرهادی",
+    "name_en": "Amirhossein Farhadi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000237",
+    "name_fa": "سعید محمدی‌فر",
+    "name_en": "Saeid Mohammadfar",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Chadormalou Ardakan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000238",
+    "name_fa": "ماریو اوتازو",
+    "name_en": "Mario Otazu",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Chadormalou Ardakan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000239",
+    "name_fa": "دیگو تورس",
+    "name_en": "Diego Torres",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Chadormalou Ardakan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000240",
+    "name_fa": "رنی سیمیستررا",
+    "name_en": "Renny Simisterra",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Chadormalou Ardakan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000241",
+    "name_fa": "محمد کریمی",
+    "name_en": "Mohammad Karimi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Chadormalou Ardakan season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000242",
+    "name_fa": "علیرضا رضایی",
+    "name_en": "Alireza Rezaei",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Fajr Sepasi season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000243",
+    "name_fa": "علی‌رضا مکرم",
+    "name_en": "Ali Reza Mokarram",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Fajr Sepasi season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000244",
+    "name_fa": "مهران موسوی",
+    "name_en": "Mehran Mousavi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Fajr Sepasi season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000245",
+    "name_fa": "حسین شهابی",
+    "name_en": "Hossein Shahabi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Fajr Sepasi season roster entry; Persian spelling normalized."
   }
 ]

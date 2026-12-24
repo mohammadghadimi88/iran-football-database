@@ -1,0 +1,402 @@
+[
+  {
+    "club_id": "CL001",
+    "name_fa": "آلومینیوم اراک",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL002",
+    "name_fa": "ابومسلم مشهد",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL003",
+    "name_fa": "اتکاء گلستان",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL004",
+    "name_fa": "استقلال",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL005",
+    "name_fa": "استقلال اهواز",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL006",
+    "name_fa": "استقلال خوزستان",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL007",
+    "name_fa": "استقلال رشت",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL008",
+    "name_fa": "استیل‌آذین",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL009",
+    "name_fa": "ایران‌جوان بوشهر",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL010",
+    "name_fa": "بادران تهران",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL011",
+    "name_fa": "برق شیراز",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL012",
+    "name_fa": "پاس تهران",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL013",
+    "name_fa": "پاس همدان",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL014",
+    "name_fa": "پرسپولیس",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL015",
+    "name_fa": "پیام مشهد",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL016",
+    "name_fa": "پیکان",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL017",
+    "name_fa": "تراکتور",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL018",
+    "name_fa": "تربیت یزد (شهید قندی)",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL019",
+    "name_fa": "چوکا تالش",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL020",
+    "name_fa": "خیبر خرم‌آباد",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL021",
+    "name_fa": "داماش گیلان",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL022",
+    "name_fa": "ذوب‌آهن",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL023",
+    "name_fa": "راه‌آهن",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL024",
+    "name_fa": "سایپا",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL025",
+    "name_fa": "سپاهان",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL026",
+    "name_fa": "سپیدرود رشت",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL027",
+    "name_fa": "شاهین بوشهر",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL028",
+    "name_fa": "شهرداری تبریز",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL029",
+    "name_fa": "شموشک نوشهر",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL030",
+    "name_fa": "شیرین‌فراز کرمانشاه",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL031",
+    "name_fa": "صبای قم",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL032",
+    "name_fa": "صنعت نفت آبادان",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL033",
+    "name_fa": "فجر سپاسی شیراز",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL034",
+    "name_fa": "فولاد خوزستان",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL035",
+    "name_fa": "قشقایی شیراز",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL036",
+    "name_fa": "کاسپین قزوین",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL037",
+    "name_fa": "گسترش فولاد تبریز",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL038",
+    "name_fa": "گهر زاگرس دورود",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL039",
+    "name_fa": "گل‌گهر سیرجان",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL040",
+    "name_fa": "ماشین‌سازی تبریز",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL041",
+    "name_fa": "ملوان بندرانزلی",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL042",
+    "name_fa": "مس کرمان",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL043",
+    "name_fa": "مس رفسنجان",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL044",
+    "name_fa": "مس سرچشمه",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL045",
+    "name_fa": "مقاومت سپاسی شیراز",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL046",
+    "name_fa": "نفت تهران",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL047",
+    "name_fa": "نفت مسجدسلیمان",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL048",
+    "name_fa": "نساجی مازندران",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL049",
+    "name_fa": "هپکو اراک",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  },
+  {
+    "club_id": "CL050",
+    "name_fa": "هوادار",
+    "name_en": null,
+    "aliases": [],
+    "status": "provisional",
+    "notes": "User-provided seed entry; historical top-flight participation must be verified season by season."
+  }
+]

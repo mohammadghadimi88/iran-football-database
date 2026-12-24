@@ -14,12 +14,15 @@
       "name_en": "Alireza Beiranvand",
       "position_group": "GK",
       "shirt_number": 1,
-      "league_appearances": null,
+      "league_appearances": 18,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 0,
+      "notes": "2025-26 competition-specific player statistics: 18 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000028",
@@ -27,12 +30,15 @@
       "name_en": "Marko Johansson",
       "position_group": "GK",
       "shirt_number": 30,
-      "league_appearances": null,
+      "league_appearances": 1,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 0,
+      "notes": "2025-26 competition-specific player statistics: 1 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000029",
@@ -40,12 +46,15 @@
       "name_en": "Adib Zarei",
       "position_group": "GK",
       "shirt_number": 49,
-      "league_appearances": null,
+      "league_appearances": 2,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 0,
+      "notes": "2025-26 competition-specific player statistics: 2 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000030",
@@ -66,12 +75,15 @@
       "name_en": "Mehdi Shiri",
       "position_group": "DF",
       "shirt_number": 2,
-      "league_appearances": null,
+      "league_appearances": 10,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 0,
+      "notes": "2025-26 competition-specific player statistics: 10 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000032",
@@ -79,12 +91,15 @@
       "name_en": "Shoja Khalilzadeh",
       "position_group": "DF",
       "shirt_number": 3,
-      "league_appearances": null,
+      "league_appearances": 20,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 0,
+      "notes": "2025-26 competition-specific player statistics: 20 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000033",
@@ -92,12 +107,15 @@
       "name_en": "Aleksandar Sedlar",
       "position_group": "DF",
       "shirt_number": 4,
-      "league_appearances": null,
+      "league_appearances": 19,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 0,
+      "notes": "2025-26 competition-specific player statistics: 19 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000034",
@@ -105,12 +123,15 @@
       "name_en": "Milad Kor",
       "position_group": "DF",
       "shirt_number": 5,
-      "league_appearances": null,
+      "league_appearances": 1,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 0,
+      "notes": "2025-26 competition-specific player statistics: 1 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000035",
@@ -118,12 +139,15 @@
       "name_en": "Danial Esmaeilifar",
       "position_group": "DF",
       "shirt_number": 11,
-      "league_appearances": null,
+      "league_appearances": 21,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 2,
+      "notes": "2025-26 competition-specific player statistics: 21 appearances, 2 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000036",
@@ -144,12 +168,15 @@
       "name_en": "Sadegh Moharrami",
       "position_group": "DF",
       "shirt_number": 18,
-      "league_appearances": null,
+      "league_appearances": 6,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 0,
+      "notes": "2025-26 competition-specific player statistics: 6 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000038",
@@ -157,12 +184,15 @@
       "name_en": "Mohammad Naderi",
       "position_group": "DF",
       "shirt_number": 22,
-      "league_appearances": null,
+      "league_appearances": 18,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 0,
+      "notes": "2025-26 competition-specific player statistics: 18 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000039",
@@ -170,12 +200,15 @@
       "name_en": "Farshad Faraji",
       "position_group": "DF",
       "shirt_number": 33,
-      "league_appearances": null,
+      "league_appearances": 2,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 0,
+      "notes": "2025-26 competition-specific player statistics: 2 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000040",
@@ -196,12 +229,15 @@
       "name_en": "Seyed Mehdi Hosseini",
       "position_group": "MF",
       "shirt_number": 6,
-      "league_appearances": null,
+      "league_appearances": 1,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 0,
+      "notes": "2025-26 competition-specific player statistics: 1 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000042",
@@ -209,12 +245,15 @@
       "name_en": "Igor Postonjski",
       "position_group": "MF",
       "shirt_number": 7,
-      "league_appearances": null,
+      "league_appearances": 6,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 0,
+      "notes": "2025-26 competition-specific player statistics: 6 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000043",
@@ -222,12 +261,15 @@
       "name_en": "Tibor Halilović",
       "position_group": "MF",
       "shirt_number": 8,
-      "league_appearances": null,
+      "league_appearances": 15,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 0,
+      "notes": "2025-26 competition-specific player statistics: 15 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000044",
@@ -235,12 +277,15 @@
       "name_en": "Odildzhon Khamrobekov",
       "position_group": "MF",
       "shirt_number": 21,
-      "league_appearances": null,
+      "league_appearances": 15,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 0,
+      "notes": "2025-26 competition-specific player statistics: 15 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000045",
@@ -248,25 +293,31 @@
       "name_en": "Regi Lushkja",
       "position_group": "MF",
       "shirt_number": 31,
-      "league_appearances": null,
+      "league_appearances": 10,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 3,
+      "notes": "2025-26 competition-specific player statistics: 10 appearances, 3 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000046",
       "name_fa": "مهدی ترابی",
       "name_en": "Mehdi Torabi",
-      "position_group": "FW",
+      "position_group": "MF",
       "shirt_number": 9,
-      "league_appearances": null,
+      "league_appearances": 15,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 0,
+      "notes": "2025-26 competition-specific player statistics: 15 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000047",
@@ -274,12 +325,15 @@
       "name_en": "Tomislav Štrkalj",
       "position_group": "FW",
       "shirt_number": 19,
-      "league_appearances": null,
+      "league_appearances": 8,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 1,
+      "notes": "2025-26 competition-specific player statistics: 8 appearances, 1 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000048",
@@ -287,12 +341,15 @@
       "name_en": "Mehdi Hashemnejad",
       "position_group": "FW",
       "shirt_number": 20,
-      "league_appearances": null,
+      "league_appearances": 19,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 3,
+      "notes": "2025-26 competition-specific player statistics: 19 appearances, 3 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000049",
@@ -300,12 +357,15 @@
       "name_en": "Domagoj Drožđek",
       "position_group": "FW",
       "shirt_number": 25,
-      "league_appearances": null,
+      "league_appearances": 15,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 6,
+      "notes": "2025-26 competition-specific player statistics: 15 appearances, 6 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000050",
@@ -352,12 +412,15 @@
       "name_en": "Masoud Zayer Kazemayn",
       "position_group": "FW",
       "shirt_number": 88,
-      "league_appearances": null,
+      "league_appearances": 3,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 1,
+      "notes": "2025-26 competition-specific player statistics: 3 appearances, 1 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000054",
@@ -378,12 +441,15 @@
       "name_en": "Amirhossein Hosseinzadeh",
       "position_group": "FW",
       "shirt_number": 99,
-      "league_appearances": null,
+      "league_appearances": 21,
       "appearances_status": "not_yet_checked",
       "source_ids": [
         "SRC-WIKI-TRACTOR-SQUAD-2025-26",
-        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
-      ]
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26",
+        "SRC-TRIBUNA-TRACTOR-2025-26"
+      ],
+      "goals": 10,
+      "notes": "2025-26 competition-specific player statistics: 21 appearances, 10 goals. Starts, minutes and assists are not available in this source excerpt."
     }
   ],
   "notes": [

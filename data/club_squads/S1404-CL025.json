@@ -6,7 +6,7 @@
   "competition_name": "Persian Gulf Pro League",
   "roster_basis": "Season-specific 2025-26 squad sources; this is a broad registration roster, not a confirmed league-appearance list.",
   "roster_status": "initial_compiled",
-  "player_count": 39,
+  "player_count": 41,
   "players": [
     {
       "player_id": "P00000056",
@@ -14,10 +14,10 @@
       "name_en": "Hossein Hosseini",
       "position_group": "GK",
       "shirt_number": 21,
-      "league_appearances": null,
+      "league_appearances": 15,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 0,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
@@ -27,7 +27,7 @@
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "2025-26 competition-specific player statistics: 15 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000057",
@@ -35,10 +35,10 @@
       "name_en": "Mohammad Reza Akhbari",
       "position_group": "GK",
       "shirt_number": 1,
-      "league_appearances": null,
+      "league_appearances": 7,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 0,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
@@ -48,7 +48,7 @@
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "2025-26 competition-specific player statistics: 7 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000058",
@@ -140,10 +140,10 @@
       "name_en": "Ehsan Hajsafi",
       "position_group": "DF",
       "shirt_number": 28,
-      "league_appearances": null,
+      "league_appearances": 21,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 3,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
@@ -153,7 +153,7 @@
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "2025-26 competition-specific player statistics: 21 appearances, 3 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000063",
@@ -161,10 +161,10 @@
       "name_en": "Mohammad Daneshgar",
       "position_group": "DF",
       "shirt_number": 58,
-      "league_appearances": null,
+      "league_appearances": 21,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 1,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
@@ -174,7 +174,7 @@
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "2025-26 competition-specific player statistics: 21 appearances, 1 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000064",
@@ -182,10 +182,10 @@
       "name_en": "Aria Yousefi",
       "position_group": "DF",
       "shirt_number": 14,
-      "league_appearances": null,
+      "league_appearances": 20,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 1,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
@@ -195,7 +195,7 @@
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "2025-26 competition-specific player statistics: 20 appearances, 1 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000065",
@@ -203,10 +203,10 @@
       "name_en": "Amin Hazbavi",
       "position_group": "DF",
       "shirt_number": 55,
-      "league_appearances": null,
+      "league_appearances": 17,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 2,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
@@ -216,7 +216,7 @@
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "2025-26 competition-specific player statistics: 17 appearances, 2 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000066",
@@ -245,10 +245,10 @@
       "name_en": "Milad Zakipour",
       "position_group": "DF",
       "shirt_number": 18,
-      "league_appearances": null,
+      "league_appearances": 12,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 0,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
@@ -258,7 +258,7 @@
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "2025-26 competition-specific player statistics: 12 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000068",
@@ -266,10 +266,10 @@
       "name_en": "Vakhdat Khanonov",
       "position_group": "DF",
       "shirt_number": 66,
-      "league_appearances": null,
+      "league_appearances": 4,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 0,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
@@ -279,7 +279,7 @@
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "2025-26 competition-specific player statistics: 4 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000069",
@@ -287,10 +287,10 @@
       "name_en": "Giorgi Gvelesiani",
       "position_group": "DF",
       "shirt_number": 30,
-      "league_appearances": null,
+      "league_appearances": 1,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 0,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
@@ -300,7 +300,7 @@
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "2025-26 competition-specific player statistics: 1 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000070",
@@ -434,10 +434,10 @@
       "name_en": "Ali Karimi",
       "position_group": "MF",
       "shirt_number": 24,
-      "league_appearances": null,
+      "league_appearances": 0,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 0,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
@@ -447,7 +447,7 @@
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "2025-26 competition-specific player statistics: 0 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000077",
@@ -476,10 +476,10 @@
       "name_en": "Omid Noorafkan",
       "position_group": "MF",
       "shirt_number": 19,
-      "league_appearances": null,
+      "league_appearances": 19,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 0,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
@@ -489,7 +489,7 @@
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "2025-26 competition-specific player statistics: 19 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000079",
@@ -560,10 +560,10 @@
       "name_en": "Majid Aliyari",
       "position_group": "FW",
       "shirt_number": 20,
-      "league_appearances": null,
+      "league_appearances": 13,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 0,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
@@ -573,7 +573,7 @@
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "2025-26 competition-specific player statistics: 13 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000083",
@@ -581,10 +581,10 @@
       "name_en": "Javad Aghaeipour",
       "position_group": "FW",
       "shirt_number": 11,
-      "league_appearances": null,
+      "league_appearances": 8,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 0,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
@@ -594,7 +594,7 @@
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "2025-26 competition-specific player statistics: 8 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000084",
@@ -623,10 +623,10 @@
       "name_en": "Mehdi Limouchi",
       "position_group": "FW",
       "shirt_number": 7,
-      "league_appearances": null,
+      "league_appearances": 6,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 0,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
@@ -636,7 +636,7 @@
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "2025-26 competition-specific player statistics: 6 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000086",
@@ -644,10 +644,10 @@
       "name_en": "Kaveh Rezaei",
       "position_group": "FW",
       "shirt_number": 9,
-      "league_appearances": null,
+      "league_appearances": 16,
       "starts": null,
       "minutes": null,
-      "goals": null,
+      "goals": 2,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
@@ -657,7 +657,7 @@
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "2025-26 competition-specific player statistics: 16 appearances, 2 goals. Starts, minutes and assists are not available in this source excerpt."
     },
     {
       "player_id": "P00000087",
@@ -826,6 +826,44 @@
         "SRC-ZEROZERO-SEPAHAN-2025-26"
       ],
       "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+    },
+    {
+      "player_id": "P00000261",
+      "name_fa": "مهدی محبی",
+      "name_en": "Mehdi Mohebi",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 5,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-SEPAHAN-2025-26"
+      ],
+      "notes": "2025-26 competition-specific player statistics: 5 appearances, 1 goals. Starts, minutes and assists are not available in this source excerpt."
+    },
+    {
+      "player_id": "P00000241",
+      "name_fa": "محمد کریمی",
+      "name_en": "Mohammad Karimi",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 0,
+      "starts": null,
+      "minutes": null,
+      "goals": 0,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-SEPAHAN-2025-26"
+      ],
+      "notes": "2025-26 competition-specific player statistics: 0 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
     }
   ],
   "notes": [

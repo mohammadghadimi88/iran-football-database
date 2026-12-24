@@ -31,7 +31,8 @@ Target seasons: 1991–92 through 2026–27 (Persian seasons 1370–71 through 1
 - `data/seasons.json`: season registry.
 - `data/club_seasons.json`: participating clubs and season-level league records.
 - `data/players.json`: global player identities.
-- `data/player_season_records.json`: player appearances/participation by club and season.
+- `data/club_squads/`: season-by-season roster views for each club; squad inclusion is not proof of a league appearance.
+- `data/player_season_records.json`: canonical player appearances/participation and statistics by club and season.
 - `data/sources.json`: source registry.
 - `schemas/`: JSON schemas and data contracts.
 - `research/`: season-by-season research notes and unresolved questions.
@@ -39,7 +40,7 @@ Target seasons: 1991–92 through 2026–27 (Persian seasons 1370–71 through 1
 
 ## Status
 
-The repository is initialized. The club list is a user-provided starting registry, not a verified list of every historical top-flight club. No season rosters are considered complete until independently researched and audited.
+The repository is initialized. The club list is a user-provided starting registry, not a verified list of every historical top-flight club. For season 1404–05 (2025–26), initial roster files have been created for all 16 participating clubs; these are partial working lists, not complete audited squads. Player-season statistics are recorded only where a source exposes them, and ratings remain null.
 
 ## License
 

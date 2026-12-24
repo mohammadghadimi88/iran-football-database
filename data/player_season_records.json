@@ -604,9 +604,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-FBREF-KHEYBAR-2025-26"
+      "SRC-FBREF-KHEYBAR-2025-26",
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
     ],
-    "notes": "Competition-specific statistics transcribed from FBref 2025-26 Persian Gulf Pro League table."
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   },
   {
     "record_id": "PSR-S1404-CL020-P00000149",
@@ -821,9 +822,10 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-NFT-GOLGOHAR-2025-26",
-      "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      "SRC-TRIBUNA-GOLGOHAR-2025-26",
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
     ],
-    "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   },
   {
     "record_id": "PSR-S1404-CL039-P00000096",
@@ -835,17 +837,18 @@
     "starts": null,
     "minutes": null,
     "goals": 5,
-    "assists": null,
-    "primary_position": "MF",
+    "assists": 1,
+    "primary_position": "DF",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-NFT-GOLGOHAR-2025-26",
-      "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      "SRC-TRIBUNA-GOLGOHAR-2025-26",
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
     ],
-    "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   },
   {
     "record_id": "PSR-S1404-CL039-P00000097",
@@ -865,9 +868,10 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-NFT-GOLGOHAR-2025-26",
-      "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      "SRC-TRIBUNA-GOLGOHAR-2025-26",
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
     ],
-    "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   },
   {
     "record_id": "PSR-S1404-CL039-P00000098",
@@ -887,9 +891,10 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-NFT-GOLGOHAR-2025-26",
-      "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      "SRC-TRIBUNA-GOLGOHAR-2025-26",
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
     ],
-    "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   },
   {
     "record_id": "PSR-S1404-CL039-P00000099",
@@ -909,9 +914,10 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-NFT-GOLGOHAR-2025-26",
-      "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      "SRC-TRIBUNA-GOLGOHAR-2025-26",
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
     ],
-    "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   },
   {
     "record_id": "PSR-S1404-CL039-P00000100",
@@ -924,16 +930,17 @@
     "minutes": null,
     "goals": 0,
     "assists": null,
-    "primary_position": "MF",
+    "primary_position": "FW",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-NFT-GOLGOHAR-2025-26",
-      "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      "SRC-TRIBUNA-GOLGOHAR-2025-26",
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
     ],
-    "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   },
   {
     "record_id": "PSR-S1404-CL039-P00000101",
@@ -1394,9 +1401,10 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-NFT-FOOLAD-2025-26",
-      "SRC-TRIBUNA-FOOLAD-2025-26"
+      "SRC-TRIBUNA-FOOLAD-2025-26",
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
     ],
-    "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   },
   {
     "record_id": "PSR-S1404-CL034-P00000133",
@@ -1438,9 +1446,10 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-NFT-FOOLAD-2025-26",
-      "SRC-TRIBUNA-FOOLAD-2025-26"
+      "SRC-TRIBUNA-FOOLAD-2025-26",
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
     ],
-    "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   },
   {
     "record_id": "PSR-S1404-CL034-P00000026",
@@ -1452,7 +1461,7 @@
     "starts": null,
     "minutes": null,
     "goals": 1,
-    "assists": null,
+    "assists": 2,
     "primary_position": "DF",
     "secondary_positions": [],
     "rating": null,
@@ -1460,9 +1469,10 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-NFT-FOOLAD-2025-26",
-      "SRC-TRIBUNA-FOOLAD-2025-26"
+      "SRC-TRIBUNA-FOOLAD-2025-26",
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
     ],
-    "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   },
   {
     "record_id": "PSR-S1404-CL034-P00000135",
@@ -1475,16 +1485,17 @@
     "minutes": null,
     "goals": 0,
     "assists": null,
-    "primary_position": "MF",
+    "primary_position": "FW",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-NFT-FOOLAD-2025-26",
-      "SRC-TRIBUNA-FOOLAD-2025-26"
+      "SRC-TRIBUNA-FOOLAD-2025-26",
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
     ],
-    "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   },
   {
     "record_id": "PSR-S1404-CL020-P00000147",
@@ -1504,9 +1515,10 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-NFT-KHEYBAR-2025-26",
-      "SRC-FBREF-KHEYBAR-2025-26"
+      "SRC-FBREF-KHEYBAR-2025-26",
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
     ],
-    "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   },
   {
     "record_id": "PSR-S1404-CL041-P00000150",
@@ -1571,9 +1583,10 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-NFT-ALUMINIUM-2025-26",
-      "SRC-TRIBUNA-ALUMINIUM-2025-26"
+      "SRC-TRIBUNA-ALUMINIUM-2025-26",
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
     ],
-    "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   },
   {
     "record_id": "PSR-S1404-CL001-P00000083",
@@ -1585,7 +1598,7 @@
     "starts": null,
     "minutes": null,
     "goals": 1,
-    "assists": null,
+    "assists": 1,
     "primary_position": "FW",
     "secondary_positions": [],
     "rating": null,
@@ -1593,9 +1606,10 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-NFT-ALUMINIUM-2025-26",
-      "SRC-TRIBUNA-ALUMINIUM-2025-26"
+      "SRC-TRIBUNA-ALUMINIUM-2025-26",
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
     ],
-    "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   },
   {
     "record_id": "PSR-S1404-CL001-P00000155",
@@ -1615,9 +1629,10 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-NFT-ALUMINIUM-2025-26",
-      "SRC-TRIBUNA-ALUMINIUM-2025-26"
+      "SRC-TRIBUNA-ALUMINIUM-2025-26",
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
     ],
-    "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   },
   {
     "record_id": "PSR-S1404-CL043-P00000136",
@@ -1747,9 +1762,10 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-NFT-MES-2025-26",
-      "SRC-TRIBUNA-MES-2025-26"
+      "SRC-TRIBUNA-MES-2025-26",
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
     ],
-    "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   },
   {
     "record_id": "PSR-S1404-CL041-P00000246",
@@ -5164,5 +5180,2672 @@
       "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
     ],
     "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000370",
+    "player_id": "P00000370",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 21,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "GK",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000371",
+    "player_id": "P00000371",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 1,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "GK",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000372",
+    "player_id": "P00000372",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 21,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": 2,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000373",
+    "player_id": "P00000373",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 20,
+    "starts": null,
+    "minutes": null,
+    "goals": 3,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000374",
+    "player_id": "P00000374",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 16,
+    "starts": null,
+    "minutes": null,
+    "goals": 2,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000375",
+    "player_id": "P00000375",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 13,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": 1,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000376",
+    "player_id": "P00000376",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 12,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000377",
+    "player_id": "P00000377",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 4,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000378",
+    "player_id": "P00000378",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 2,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000379",
+    "player_id": "P00000379",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000380",
+    "player_id": "P00000380",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 18,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": 2,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000111",
+    "player_id": "P00000111",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 12,
+    "starts": null,
+    "minutes": null,
+    "goals": 2,
+    "assists": 1,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000381",
+    "player_id": "P00000381",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 11,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000382",
+    "player_id": "P00000382",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 13,
+    "starts": null,
+    "minutes": null,
+    "goals": 4,
+    "assists": 2,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000383",
+    "player_id": "P00000383",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 10,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000109",
+    "player_id": "P00000109",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 1,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL039-P00000384",
+    "player_id": "P00000384",
+    "season_id": "S1404",
+    "club_id": "CL039",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 3,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL039-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000385",
+    "player_id": "P00000385",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 21,
+    "starts": null,
+    "minutes": null,
+    "goals": 2,
+    "assists": 3,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000139",
+    "player_id": "P00000139",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 20,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000386",
+    "player_id": "P00000386",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000387",
+    "player_id": "P00000387",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 10,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000388",
+    "player_id": "P00000388",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 1,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000389",
+    "player_id": "P00000389",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": 3,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000390",
+    "player_id": "P00000390",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 17,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000391",
+    "player_id": "P00000391",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 5,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000392",
+    "player_id": "P00000392",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 1,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000142",
+    "player_id": "P00000142",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 1,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000393",
+    "player_id": "P00000393",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 2,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000394",
+    "player_id": "P00000394",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": 1,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000395",
+    "player_id": "P00000395",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": null,
+    "minutes": null,
+    "goals": 8,
+    "assists": 2,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000396",
+    "player_id": "P00000396",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 16,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000397",
+    "player_id": "P00000397",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 15,
+    "starts": null,
+    "minutes": null,
+    "goals": 4,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000398",
+    "player_id": "P00000398",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 12,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000399",
+    "player_id": "P00000399",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 5,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": 1,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000400",
+    "player_id": "P00000400",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 13,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000401",
+    "player_id": "P00000401",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 3,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL034-P00000402",
+    "player_id": "P00000402",
+    "season_id": "S1404",
+    "club_id": "CL034",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 7,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL034-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000204",
+    "player_id": "P00000204",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 12,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "GK",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000403",
+    "player_id": "P00000403",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": null,
+    "minutes": null,
+    "goals": 4,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000216",
+    "player_id": "P00000216",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000206",
+    "player_id": "P00000206",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000205",
+    "player_id": "P00000205",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 17,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000212",
+    "player_id": "P00000212",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 14,
+    "starts": null,
+    "minutes": null,
+    "goals": 2,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000404",
+    "player_id": "P00000404",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 14,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000210",
+    "player_id": "P00000210",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 11,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000209",
+    "player_id": "P00000209",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 6,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000222",
+    "player_id": "P00000222",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": 1,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000405",
+    "player_id": "P00000405",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 12,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000406",
+    "player_id": "P00000406",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 15,
+    "starts": null,
+    "minutes": null,
+    "goals": 5,
+    "assists": 1,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000217",
+    "player_id": "P00000217",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 12,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000215",
+    "player_id": "P00000215",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 3,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000407",
+    "player_id": "P00000407",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 12,
+    "starts": null,
+    "minutes": null,
+    "goals": 2,
+    "assists": 1,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000408",
+    "player_id": "P00000408",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 10,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000409",
+    "player_id": "P00000409",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 9,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000410",
+    "player_id": "P00000410",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 5,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000411",
+    "player_id": "P00000411",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 8,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000412",
+    "player_id": "P00000412",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 7,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000214",
+    "player_id": "P00000214",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 4,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": 1,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL020-P00000413",
+    "player_id": "P00000413",
+    "season_id": "S1404",
+    "club_id": "CL020",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 2,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL020-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000414",
+    "player_id": "P00000414",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 22,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "GK",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000415",
+    "player_id": "P00000415",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000416",
+    "player_id": "P00000416",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000417",
+    "player_id": "P00000417",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": 1,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000418",
+    "player_id": "P00000418",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 16,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000419",
+    "player_id": "P00000419",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 14,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000420",
+    "player_id": "P00000420",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 4,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000335",
+    "player_id": "P00000335",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 2,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000421",
+    "player_id": "P00000421",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 1,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000422",
+    "player_id": "P00000422",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 21,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": 2,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000423",
+    "player_id": "P00000423",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 17,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000424",
+    "player_id": "P00000424",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 11,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000284",
+    "player_id": "P00000284",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 7,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000425",
+    "player_id": "P00000425",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 6,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000426",
+    "player_id": "P00000426",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 22,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": 2,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000325",
+    "player_id": "P00000325",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 17,
+    "starts": null,
+    "minutes": null,
+    "goals": 3,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000427",
+    "player_id": "P00000427",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 16,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000428",
+    "player_id": "P00000428",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 11,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000429",
+    "player_id": "P00000429",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 1,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000430",
+    "player_id": "P00000430",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 9,
+    "starts": null,
+    "minutes": null,
+    "goals": 3,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL001-P00000356",
+    "player_id": "P00000356",
+    "season_id": "S1404",
+    "club_id": "CL001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 3,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000431",
+    "player_id": "P00000431",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 21,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "GK",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000162",
+    "player_id": "P00000162",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 1,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "GK",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000432",
+    "player_id": "P00000432",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 21,
+    "starts": null,
+    "minutes": null,
+    "goals": 7,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000433",
+    "player_id": "P00000433",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": null,
+    "minutes": null,
+    "goals": 2,
+    "assists": 2,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000164",
+    "player_id": "P00000164",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 18,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000434",
+    "player_id": "P00000434",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 14,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000435",
+    "player_id": "P00000435",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 5,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000436",
+    "player_id": "P00000436",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 2,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000437",
+    "player_id": "P00000437",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 1,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000438",
+    "player_id": "P00000438",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 17,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000439",
+    "player_id": "P00000439",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 15,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000440",
+    "player_id": "P00000440",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 15,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000441",
+    "player_id": "P00000441",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 12,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000215",
+    "player_id": "P00000215",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 7,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000442",
+    "player_id": "P00000442",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 1,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000443",
+    "player_id": "P00000443",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 1,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000444",
+    "player_id": "P00000444",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 20,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000445",
+    "player_id": "P00000445",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 18,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000446",
+    "player_id": "P00000446",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 15,
+    "starts": null,
+    "minutes": null,
+    "goals": 2,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000447",
+    "player_id": "P00000447",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 8,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000448",
+    "player_id": "P00000448",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 4,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000449",
+    "player_id": "P00000449",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 2,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-EXT001-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000059",
+    "player_id": "P00000059",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 15,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "GK",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000192",
+    "player_id": "P00000192",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 3,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "GK",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000450",
+    "player_id": "P00000450",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 18,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000197",
+    "player_id": "P00000197",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 15,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000195",
+    "player_id": "P00000195",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 14,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000451",
+    "player_id": "P00000451",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 13,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000452",
+    "player_id": "P00000452",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 10,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000453",
+    "player_id": "P00000453",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 8,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000454",
+    "player_id": "P00000454",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 8,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000455",
+    "player_id": "P00000455",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 6,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000456",
+    "player_id": "P00000456",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 1,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000457",
+    "player_id": "P00000457",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 17,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000458",
+    "player_id": "P00000458",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 14,
+    "starts": null,
+    "minutes": null,
+    "goals": 2,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000459",
+    "player_id": "P00000459",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 11,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000393",
+    "player_id": "P00000393",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 12,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000460",
+    "player_id": "P00000460",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 3,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000461",
+    "player_id": "P00000461",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 2,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000391",
+    "player_id": "P00000391",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 2,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000462",
+    "player_id": "P00000462",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 15,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000463",
+    "player_id": "P00000463",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 8,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": 1,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000464",
+    "player_id": "P00000464",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 11,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": 1,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000367",
+    "player_id": "P00000367",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 5,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000465",
+    "player_id": "P00000465",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 8,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000466",
+    "player_id": "P00000466",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 5,
+    "starts": null,
+    "minutes": null,
+    "goals": 1,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+  },
+  {
+    "record_id": "PSR-S1404-CL043-P00000214",
+    "player_id": "P00000214",
+    "season_id": "S1404",
+    "club_id": "CL043",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 2,
+    "starts": null,
+    "minutes": null,
+    "goals": null,
+    "assists": null,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+    ],
+    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
   }
 ]

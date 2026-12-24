@@ -1535,5 +1535,38 @@
       "goals"
     ],
     "notes": "FBref player profile reports 11 league appearances, 990 minutes and 3 goals. Starts and assists are not exposed in the retrieved league summary; not inferred."
+  },
+  {
+    "source_id": "SRC-FBREF-PERSEPOLIS-GK-2026-27",
+    "publisher": "FBref",
+    "title": "Persepolis 2026-2027 goalkeeping statistics — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/squads/95f42e44/2026-2027/c64/Persepolis-Stats-Persian-Gulf-Pro-League",
+    "source_type": "goalkeeping_season_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "goalkeeper_appearances",
+      "starts",
+      "minutes",
+      "goals_conceded",
+      "clean_sheets",
+      "team_record"
+    ],
+    "notes": "League-only goalkeeper table reports Payam Niazmand: 16 MP, 16 starts, 1,440 minutes, 9 goals against, 8 clean sheets; 10 W, 3 D, 3 L."
+  },
+  {
+    "source_id": "SRC-OPTA-ALI-ALIPOUR-2026-27",
+    "publisher": "Opta Analyst",
+    "title": "Ali Alipour career history — 2026/27 Persian Gulf Pro League",
+    "url": "https://theanalyst.com/players/11870/ali-alipour/career",
+    "source_type": "player_season_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "player_identity",
+      "league_appearances",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "Opta Analyst reports 14 appearances, 937 minutes, 6 goals and 0 assists for 2026/27. This conflicts with FBref player profile, which currently reports 11 appearances, 990 minutes and 3 goals. Kept the existing FBref record unchanged pending reconciliation; do not merge these values."
   }
 ]

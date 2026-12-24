@@ -33,3 +33,14 @@ Ratings are optional. If used, store:
 - season-specific evidence references.
 
 Estimated ratings must never be presented as verified facts.
+
+
+## Club-season squad files
+
+- Store a season-and-club roster view at `data/club_squads/S{season}-{club_id}.json`.
+- `player_count` is the number of entries in the file, not a claim that every listed player made a league appearance.
+- Use `roster_status` values such as `initial_compiled`, `initial_compiled_partial`, and `initial_compiled_partially_verified` to describe coverage.
+- Each player entry references the canonical `player_id` in `data/players.json`; reuse the same ID for the same person across clubs and seasons.
+- Store competition-specific appearances, starts, minutes, goals and assists only when a source establishes them. Unknown values are `null`.
+- `source_ids` must resolve to `data/sources.json`. Squad registration alone does not establish a league appearance.
+- Ratings remain `null` until a documented, season-specific rating method is adopted.

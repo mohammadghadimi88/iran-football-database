@@ -43,5 +43,67 @@
       "season_abandoned"
     ],
     "notes": "Used as a secondary cross-check for the participant list and promotion/relegation context, not as the sole source for league statistics."
+  },
+  {
+    "source_id": "SRC-FBREF-EST-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Esteghlal Stats — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/squads/fe550dbf/2025-2026/c64/Esteghlal-Stats-Persian-Gulf-Pro-League",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "esteghlal_player_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists",
+      "listed_positions"
+    ],
+    "notes": "Lists league-specific player appearances and performance. Its club record and goals differ from PersianLeague and All Football (10-9-3, 27-17 vs 11-8-3, 29-16); treat team-level totals as disputed pending match-by-match reconciliation."
+  },
+  {
+    "source_id": "SRC-ALLFOOTBALL-EST-2025-26",
+    "publisher": "All Football / Dongqiudi",
+    "title": "Esteghlal Tehran squad 2025/26 — Persian Gulf Pro League",
+    "url": "https://m.dongqiudi.com/en/squad/50000973-25173",
+    "source_type": "season_player_appearances",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "players_used_in_league",
+      "appearances",
+      "starts",
+      "goals",
+      "assists"
+    ],
+    "notes": "States that 28 players made at least one appearance across 22 league matches and provides a partial public preview of player-level statistics."
+  },
+  {
+    "source_id": "SRC-AFC-EST-ACL2-2025-09",
+    "publisher": "Asian Football Confederation",
+    "title": "AFC Champions League Two 2025/26 — Esteghlal preliminary squad list",
+    "url": "https://assets.the-afc.com/2025-26_ACL_Two/Squad_Lists/ACL-Two-Group-Stage-2025-26-Preliminary-Squad-Lists---As-of-11-Sep-2025.pdf",
+    "source_type": "official_competition_registration",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "cross_check_player_identity",
+      "registered_positions",
+      "shirt_numbers"
+    ],
+    "notes": "Official AFC registration list; useful for identity/position cross-checks, but not a complete Persian Gulf Pro League squad list."
+  },
+  {
+    "source_id": "SRC-NFT-EST-2025-26",
+    "publisher": "National-Football-Teams.com",
+    "title": "Esteghlal Tehran 2025/26",
+    "url": "https://www.national-football-teams.com/app.php/club/1230/2025/Esteghlal_Tehran.html",
+    "source_type": "season_player_roster_and_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "league_appearances",
+      "goals"
+    ],
+    "notes": "Independent player-season listing; useful cross-check for player identity, position, appearances and goals."
   }
 ]

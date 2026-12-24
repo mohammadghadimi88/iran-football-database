@@ -1,0 +1,418 @@
+{
+  "season_id": "S1404",
+  "club_id": "CL039",
+  "club_name_fa": "گل‌گهر سیرجان",
+  "club_name_en": "Gol Gohar Sirjan",
+  "competition_name": "Persian Gulf Pro League",
+  "roster_basis": "Initial season-specific roster/player list compiled from the sources listed per player. Coverage is partial where source previews expose only part of the squad.",
+  "roster_status": "initial_compiled_partial",
+  "player_count": 20,
+  "players": [
+    {
+      "player_id": "P00000095",
+      "name_fa": "سیاوش یزدانی",
+      "name_en": "Siavash Yazdani",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 16,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000096",
+      "name_fa": "مهدی تیکدری",
+      "name_en": "Mehdi Tikdari",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 23,
+      "starts": null,
+      "minutes": null,
+      "goals": 5,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000097",
+      "name_fa": "رضا اسدی",
+      "name_en": "Reza Asadi",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 19,
+      "starts": null,
+      "minutes": null,
+      "goals": 2,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000098",
+      "name_fa": "علیرضا علیزاده",
+      "name_en": "Alireza Alizadeh",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 17,
+      "starts": null,
+      "minutes": null,
+      "goals": 0,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000099",
+      "name_fa": "اریک بوکوم",
+      "name_en": "Eric Bocoum",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 15,
+      "starts": null,
+      "minutes": null,
+      "goals": 0,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000100",
+      "name_fa": "سیامک نعمتی",
+      "name_en": "Siamak Nemati",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 11,
+      "starts": null,
+      "minutes": null,
+      "goals": 0,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000101",
+      "name_fa": "ژرمی اوبونت",
+      "name_en": "Jeremie Obounet",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 4,
+      "starts": null,
+      "minutes": null,
+      "goals": 0,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000102",
+      "name_fa": "حامد کمالوف",
+      "name_en": "Hamadoni Kamolov",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 0,
+      "starts": null,
+      "minutes": null,
+      "goals": 0,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000103",
+      "name_fa": "محمدعلی شکیبا",
+      "name_en": "Mohammadali Shakiba",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000104",
+      "name_fa": "محمدمهدی امینی‌راد",
+      "name_en": "Mohammadmehdi Amini Rad",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000105",
+      "name_fa": "مارکوس ونیشیوس سانتوس میراندا",
+      "name_en": "Marcos Venicius Santos Miranda",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000106",
+      "name_fa": "ابوالفضل عباسی",
+      "name_en": "Abolfazl Abbasi",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000107",
+      "name_fa": "فرزین گروسیان",
+      "name_en": "Farzin Garousian",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000108",
+      "name_fa": "پویا پورعلی‌رودباری",
+      "name_en": "Pouya Pourali Roudbari",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000109",
+      "name_fa": "محمدرضا عباسی",
+      "name_en": "Mohammadreza Abbasi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000110",
+      "name_fa": "علیرضا احسانی‌فر",
+      "name_en": "Alireza Ehsanifar",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000111",
+      "name_fa": "پوریا لطیفی‌فر",
+      "name_en": "Pouria Latififar",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000112",
+      "name_fa": "بنیامین علیپور",
+      "name_en": "Benyamin Alipour",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000113",
+      "name_fa": "شهاب گردان",
+      "name_en": "Shahab Gordon",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000114",
+      "name_fa": "علی حسین‌زاده",
+      "name_en": "Ali Hosseinzadeh",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-GOLGOHAR-2025-26",
+        "SRC-TRIBUNA-GOLGOHAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    }
+  ],
+  "notes": [
+    "This is an initial partial roster, not a complete list of all registered players or all league appearances.",
+    "Where competition statistics were explicitly visible, appearances and goals were transcribed; unknown fields remain null.",
+    "Players listed only in a squad roster are not assumed to have appeared in the league.",
+    "Expand and correct these lists in later passes; do not block coverage of the remaining clubs."
+  ]
+}

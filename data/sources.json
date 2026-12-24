@@ -1599,5 +1599,73 @@
       "club_association"
     ],
     "notes": "Retrieved table states last updated 2026-12-22 and attributes player statistics to finished-match events and lineups. Used for supplementary goals/assists and appearance cross-checks. Values can differ from other feeds and are kept source-attributed; no unexposed starts or minutes are inferred."
+  },
+  {
+    "source_id": "SRC-FBREF-SEPAHAN-GK-2026-27",
+    "publisher": "FBref",
+    "title": "Sepahan 2026-27 goalkeeping statistics — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/squads/e39cf61a/2026-2027/c64/Sepahan-Stats-Persian-Gulf-Pro-League",
+    "source_type": "goalkeeping_season_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "goalkeeper_appearances",
+      "starts",
+      "minutes",
+      "goals_conceded",
+      "clean_sheets",
+      "team_record"
+    ],
+    "notes": "FBref league goalkeeper table: Hossein Hosseini 15 MP, 15 starts, 1,350 minutes, 13 goals conceded, 7 clean sheets; 8 W, 3 D, 4 L."
+  },
+  {
+    "source_id": "SRC-FBREF-FAJR-GK-2026-27",
+    "publisher": "FBref",
+    "title": "Fajr Sepasi 2026-27 goalkeeping statistics — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/squads/70fc9d60/2026-2027/c64/Fajr-Sepasi-Stats-Persian-Gulf-Pro-League",
+    "source_type": "goalkeeping_season_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "goalkeeper_appearances",
+      "starts",
+      "minutes",
+      "goals_conceded",
+      "clean_sheets",
+      "team_record"
+    ],
+    "notes": "FBref league goalkeeper table: Ali Gholamzadeh 15 MP, 15 starts, 1,350 minutes, 11 goals conceded, 6 clean sheets; 4 W, 10 D, 1 L."
+  },
+  {
+    "source_id": "SRC-FBREF-ESTKHZ-GK-2026-27",
+    "publisher": "FBref",
+    "title": "Esteghlal Khuzestan 2026-27 goalkeeping statistics — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/squads/dbad5f2c/2026-2027/c64/Esteghlal-Khuzestan-Stats-Persian-Gulf-Pro-League",
+    "source_type": "goalkeeping_season_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "goalkeeper_appearances",
+      "starts",
+      "minutes",
+      "goals_conceded",
+      "clean_sheets",
+      "team_record"
+    ],
+    "notes": "FBref league goalkeeper table: Mohammad Javad Kia 2 MP, 2 starts, 180 minutes, 6 goals conceded, 0 clean sheets; 0 W, 0 D, 2 L."
+  },
+  {
+    "source_id": "SRC-FBREF-MESBABAK-GK-2026-27",
+    "publisher": "FBref",
+    "title": "Mes Shahr Babak 2026-27 goalkeeping statistics — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/squads/67af224a/2026-2027/c64/Mes-Shahr-Babak-Stats-Persian-Gulf-Pro-League",
+    "source_type": "goalkeeping_season_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "goalkeeper_appearances",
+      "starts",
+      "minutes",
+      "goals_conceded",
+      "clean_sheets",
+      "team_record"
+    ],
+    "notes": "FBref league goalkeeper table: Mohammadreza Ghavidel 11 MP, 990 minutes, 22 goals conceded, 1 clean sheet; Mohammad Sadegh Naderpour 3 MP, 270 minutes, 3 goals conceded, 0 clean sheets. Individual team records while playing also captured."
   }
 ]

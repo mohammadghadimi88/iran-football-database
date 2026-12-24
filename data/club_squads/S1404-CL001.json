@@ -36,8 +36,8 @@
       "position_group": "FW",
       "shirt_number": null,
       "league_appearances": 5,
-      "starts": null,
-      "minutes": null,
+      "starts": 5,
+      "minutes": 424,
       "goals": 1,
       "assists": 1,
       "rating": null,
@@ -46,9 +46,10 @@
       "source_ids": [
         "SRC-NFT-ALUMINIUM-2025-26",
         "SRC-TRIBUNA-ALUMINIUM-2025-26",
-        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+        "SRC-FUSSBALLEUROPA-CL001-2025-26",
+        "SRC-FBREF-PLAYER-P00000083-2025-26"
       ],
-      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+      "notes": "FBref 2025-26 domestic league player summary: 5 apps, 5 starts, 424 minutes, 1 goals, 1 assists. Separate club spell."
     },
     {
       "player_id": "P00000155",

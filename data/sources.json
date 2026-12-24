@@ -1348,5 +1348,22 @@
       "listed_positions"
     ],
     "notes": "FBref page explicitly separates Persian Gulf Pro League tables. Player playing-time values and the visible standard-stat rows are transcribed from the league-only tables, not all competitions."
+  },
+  {
+    "source_id": "SRC-FBREF-PERSEPOLIS-STATS-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Persepolis standard and playing-time statistics — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/squads/95f42e44/2025-2026/c64/Persepolis-Stats-Persian-Gulf-Pro-League",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists",
+      "listed_positions"
+    ],
+    "notes": "Competition-specific FBref team page. Updated visible rows for Ali Alipour (22 apps, 22 starts, 1,942 min, 6 goals, 6 assists), Payam Niazmand (21, 21, 1,890 min, 0 goals, 0 assists) and Hossein Kanaanizadegan (18, 17, 1,482 min, 1 goal; assists not exposed in retrieved excerpt)."
   }
 ]

@@ -8681,20 +8681,21 @@
     "season_id": "S1405",
     "club_id": "CL004",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": null,
-    "starts": null,
+    "appearances": 15,
+    "starts": 15,
     "minutes": null,
-    "goals": null,
-    "assists": null,
+    "goals": 0,
+    "assists": 0,
     "primary_position": "GK",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-PL-IPL-2026-27-ROSTERS"
+      "SRC-PL-IPL-2026-27-ROSTERS",
+      "SRC-ALLFOOTBALL-ESTEghlal-SQUAD-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "Current-season squad membership recorded; match statistics not yet imported. All Football 2026/27 squad table accessed 2026-12-25: Habib Far Abbasi, 15 appearances, 15 starts, 0 goals, 0 assists. Minutes not supplied in accessible preview."
   },
   {
     "record_id": "PSR-S1405-CL004-P00000025",
@@ -8745,20 +8746,21 @@
     "season_id": "S1405",
     "club_id": "CL004",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": null,
-    "starts": null,
+    "appearances": 12,
+    "starts": 12,
     "minutes": null,
-    "goals": null,
-    "assists": null,
+    "goals": 0,
+    "assists": 1,
     "primary_position": "DF",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-PL-IPL-2026-27-ROSTERS"
+      "SRC-PL-IPL-2026-27-ROSTERS",
+      "SRC-ALLFOOTBALL-ESTEghlal-SQUAD-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "Current-season squad membership recorded; match statistics not yet imported. All Football 2026/27 squad table accessed 2026-12-25: Hossein Godarzi, 12 appearances, 12 starts, 0 goals, 1 assists. Minutes not supplied in accessible preview."
   },
   {
     "record_id": "PSR-S1405-CL004-P00000026",
@@ -9880,7 +9882,7 @@
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-ALLFOOTBALL-TRACTOR-SQUAD-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported. All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Farshad Faraji, 8 league appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table."
+    "notes": "All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Farshad Faraji, 8 league appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Farshad Faraji, 8 appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in accessible preview."
   },
   {
     "record_id": "PSR-S1405-CL017-P00000031",
@@ -9888,20 +9890,21 @@
     "season_id": "S1405",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": null,
-    "starts": null,
+    "appearances": 10,
+    "starts": 4,
     "minutes": null,
-    "goals": null,
-    "assists": null,
+    "goals": 0,
+    "assists": 0,
     "primary_position": "DF",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-PL-IPL-2026-27-ROSTERS"
+      "SRC-PL-IPL-2026-27-ROSTERS",
+      "SRC-ALLFOOTBALL-TRACTOR-SQUAD-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "Current-season squad membership recorded; match statistics not yet imported. All Football 2026/27 squad table accessed 2026-12-25: Mehdi Shiri, 10 appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in accessible preview."
   },
   {
     "record_id": "PSR-S1405-CL017-P00000038",
@@ -9923,7 +9926,7 @@
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-ALLFOOTBALL-TRACTOR-SQUAD-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported. All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Mohammad Naderi, 10 league appearances, 10 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table."
+    "notes": "All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Mohammad Naderi, 10 league appearances, 10 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Mohammad Naderi, 10 appearances, 10 starts, 0 goals, 0 assists. Minutes not supplied in accessible preview."
   },
   {
     "record_id": "PSR-S1405-CL017-P00000498",
@@ -9945,7 +9948,7 @@
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-ALLFOOTBALL-TRACTOR-SQUAD-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported. All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Sadegh Moharrami, 6 league appearances, 2 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table."
+    "notes": "All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Sadegh Moharrami, 6 league appearances, 2 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Sadegh Moharami, 6 appearances, 2 starts, 0 goals, 0 assists. Minutes not supplied in accessible preview."
   },
   {
     "record_id": "PSR-S1405-CL017-P00000032",
@@ -9967,7 +9970,7 @@
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-ALLFOOTBALL-TRACTOR-SQUAD-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported. All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Shoja Khalilzadeh, 11 league appearances, 11 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table."
+    "notes": "All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Shoja Khalilzadeh, 11 league appearances, 11 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Shoja Khalilzadeh, 11 appearances, 11 starts, 0 goals, 0 assists. Minutes not supplied in accessible preview."
   },
   {
     "record_id": "PSR-S1405-CL017-P00000042",

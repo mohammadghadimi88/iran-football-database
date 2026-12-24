@@ -1,0 +1,118 @@
+{
+  "season_id": "S1404",
+  "club_id": "CL022",
+  "club_name_fa": "ذوب‌آهن اصفهان",
+  "club_name_en": "Zob Ahan",
+  "competition_name": "Persian Gulf Pro League",
+  "roster_basis": "Initial season-specific roster/player list compiled from the sources listed per player. Coverage is partial where source previews expose only part of the squad.",
+  "roster_status": "initial_compiled_partial",
+  "player_count": 5,
+  "players": [
+    {
+      "player_id": "P00000182",
+      "name_fa": "آرش قادری",
+      "name_en": "Arash Ghaderi",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 20,
+      "starts": null,
+      "minutes": null,
+      "goals": 3,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-ZOBAHAN-2025-26",
+        "SRC-TRIBUNA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000183",
+      "name_fa": "امید لطیفی",
+      "name_en": "Omid Latifi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 21,
+      "starts": null,
+      "minutes": null,
+      "goals": 2,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-ZOBAHAN-2025-26",
+        "SRC-TRIBUNA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000184",
+      "name_fa": "اشکان راشدی",
+      "name_en": "Ashkan Rashedi",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-ZOBAHAN-2025-26",
+        "SRC-TRIBUNA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000185",
+      "name_fa": "پارسا جعفری",
+      "name_en": "Parsa Jafari",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-ZOBAHAN-2025-26",
+        "SRC-TRIBUNA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000186",
+      "name_fa": "داوود نوشی‌سفیانی",
+      "name_en": "Davoud Noushi Sofiani",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-ZOBAHAN-2025-26",
+        "SRC-TRIBUNA-ZOBAHAN-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    }
+  ],
+  "notes": [
+    "This is an initial partial roster, not a complete list of all registered players or all league appearances.",
+    "Where competition statistics were explicitly visible, appearances and goals were transcribed; unknown fields remain null.",
+    "Players listed only in a squad roster are not assumed to have appeared in the league.",
+    "Expand and correct these lists in later passes; do not block coverage of the remaining clubs."
+  ]
+}

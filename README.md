@@ -1,0 +1,46 @@
+# Iran Football Database
+
+A source-grounded historical database for Iranian top-flight football, designed to power a future football lineup/quiz game.
+
+## Project principles
+
+- Historical facts must be traceable to sources.
+- Never invent player names, statistics, appearances, positions, or ratings.
+- Keep unknown values as `null`; distinguish missing, disputed, estimated, and verified data.
+- Player identity is global; club-season participation is stored separately.
+- A player's rating, when defensible, represents that player's performance in the specific season and should account for position.
+- Existing club IDs `CL001`–`CL050` are stable and must not be reassigned.
+- Logos and visual assets are out of scope for the initial data phase.
+
+## Coverage
+
+Target seasons: 1991–92 through 2026–27 (Persian seasons 1370–71 through 1405–06), subject to historical competition verification. The competition's actual name and format must be recorded per season; do not assume every season was the modern Persian Gulf Pro League.
+
+## Data workflow
+
+1. Establish the competition and participating clubs for one season.
+2. Verify the season table and club identities against reliable sources.
+3. Collect player-season records from traceable sources.
+4. Normalize names, identities, positions, and statistics.
+5. Record conflicts rather than silently resolving them.
+6. Run validation and publish only reviewed data.
+
+## Repository layout
+
+- `data/clubs.json`: stable club registry.
+- `data/seasons.json`: season registry.
+- `data/club_seasons.json`: participating clubs and season-level league records.
+- `data/players.json`: global player identities.
+- `data/player_season_records.json`: player appearances/participation by club and season.
+- `data/sources.json`: source registry.
+- `schemas/`: JSON schemas and data contracts.
+- `research/`: season-by-season research notes and unresolved questions.
+- `scripts/`: validation and build utilities.
+
+## Status
+
+The repository is initialized. The club list is a user-provided starting registry, not a verified list of every historical top-flight club. No season rosters are considered complete until independently researched and audited.
+
+## License
+
+To be decided before public redistribution of collected data. Source facts, compilations, and third-party content may have different rights.

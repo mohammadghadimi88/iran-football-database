@@ -195,5 +195,17 @@
       "listed_position"
     ],
     "notes": "Individual FBref player profile. Statistics are specific to Esteghlal in the 2025-26 Persian Gulf Pro League; the player's other clubs/competitions are not included in this club-season record."
+  },
+  {
+    "source_id": "SRC-FOOTYSTATS-ZOLEIKHAEI-2025-26",
+    "publisher": "FootyStats",
+    "title": "Abolfazl Zoleikhaei — 2025/2026 season statistics",
+    "url": "https://footystats.org/players/iran/abolfazl-zoleikhaei",
+    "source_type": "player_season_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "cross_check_player_appearance_discrepancy"
+    ],
+    "notes": "Reports one Persian Gulf Pro League appearance and 67 minutes for Zoleikhaei in 2025/26; conflicts with FBref roster output showing zero appearances. Kept as discrepancy evidence, not used to create a player-season record."
   }
 ]

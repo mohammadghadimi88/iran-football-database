@@ -1169,5 +1169,59 @@
       "all_competition_appearances_context"
     ],
     "notes": "Page explicitly says 30 players used and 3 competitions. The displayed appearances/goals/assists are across all official competitions; they must not be copied into Persian Gulf Pro League statistics. League-specific record separately reports 22 matches and 24 goals."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-P00000089-2025-26",
+    "publisher": "FBref",
+    "title": "Ali Khodadadi — 2025-2026 Persian Gulf Pro League club spells",
+    "url": "https://fbref.com/en/players/3a81c00a/",
+    "source_type": "player_season_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "club_transfer_spells",
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "FBref player club summary explicitly separates 2025-26 domestic league statistics by club. Each club spell is recorded separately."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-P00000083-2025-26",
+    "publisher": "FBref",
+    "title": "Javad Aghaeipour — 2025-2026 Persian Gulf Pro League club spells",
+    "url": "https://fbref.com/en/players/3bb8647e/Javad-Aghaeipour",
+    "source_type": "player_season_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "club_transfer_spells",
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "FBref player club summary explicitly separates 2025-26 domestic league statistics by club. Each club spell is recorded separately."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-P00000290-2025-26",
+    "publisher": "FBref",
+    "title": "Ali Aarabi — 2025-2026 Persian Gulf Pro League club spells",
+    "url": "https://fbref.com/en/squads/c659a2f9/2025-2026/roster/Paykan-Roster-Details",
+    "source_type": "player_season_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "club_transfer_spells",
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "FBref player club summary explicitly separates 2025-26 domestic league statistics by club. Each club spell is recorded separately."
   }
 ]

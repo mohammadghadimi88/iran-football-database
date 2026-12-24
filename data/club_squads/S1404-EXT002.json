@@ -1,0 +1,58 @@
+{
+  "season_id": "S1404",
+  "club_id": "EXT002",
+  "club_name_fa": "چادرملو اردکان",
+  "club_name_en": "Chadormalou Ardakan",
+  "competition_name": "Persian Gulf Pro League",
+  "roster_basis": "Initial season-specific roster/player list compiled from the sources listed per player. Coverage is partial where source previews expose only part of the squad.",
+  "roster_status": "initial_compiled_partial",
+  "player_count": 2,
+  "players": [
+    {
+      "player_id": "P00000144",
+      "name_fa": "ادسون ماردن",
+      "name_en": "Edson Mardden",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-CHADOR-2025-26",
+        "SRC-NFT-CHADOR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000145",
+      "name_fa": "هادی حبیبی‌نژاد",
+      "name_en": "Hadi Habibinejad",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 17,
+      "starts": null,
+      "minutes": null,
+      "goals": 6,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-CHADOR-2025-26",
+        "SRC-NFT-CHADOR-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    }
+  ],
+  "notes": [
+    "This is an initial partial roster, not a complete list of all registered players or all league appearances.",
+    "Where competition statistics were explicitly visible, appearances and goals were transcribed; unknown fields remain null.",
+    "Players listed only in a squad roster are not assumed to have appeared in the league.",
+    "Expand and correct these lists in later passes; do not block coverage of the remaining clubs."
+  ]
+}

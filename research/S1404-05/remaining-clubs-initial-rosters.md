@@ -1,6 +1,6 @@
 # 2025–26 league club roster expansion — working coverage
 
-Updated: 2026-12-24 (Persepolis FBref statistics pass)
+Updated: 2026-12-24 (FBref enrichment and validation pass)
 
 ## Scope and status
 
@@ -21,14 +21,14 @@ All 16 clubs in the 2025–26 Persian Gulf Pro League have season-specific roste
 | Kheybar | CL020 | 34 | 25 |
 | Malavan | CL041 | 29 | 27 |
 | Paykan | CL016 | 30 | 30 |
-| Esteghlal Khuzestan | CL006 | 36 | 19 |
+| Esteghlal Khuzestan | CL006 | 36 | 20 |
 | Aluminium Arak | CL001 | 29 | 24 |
 | Shams Azar | EXT001 | 27 | 24 |
 | Zob Ahan | CL022 | 26 | 24 |
 | Mes Rafsanjan | CL043 | 34 | 31 |
-| **Total** | **16 clubs** | **476** | **391** |
+| **Total** | **16 clubs** | **476** | **392** |
 
-The master player registry currently contains 453 unique player IDs. The canonical player-season file contains 391 unique records. These figures are working counts; identity reconciliation may merge duplicate spellings and add further player-club spells.
+The master player registry currently contains 453 unique player IDs. The canonical player-season file contains 392 unique records. These figures are working counts; identity reconciliation may merge duplicate spellings and add further player-club spells.
 
 ## Latest FBref league-only updates
 
@@ -63,7 +63,7 @@ FBref's Tractor page reports a league team record of 9-10-3 and 27-12 goals, whi
 - Ratings remain null.
 - Conflicts between sources are not silently resolved. Source provenance and provisional notes are retained.
 - Some source spellings are abbreviated or transliterated; Persian spellings are working normalizations and can be improved later.
-- Current structural validation: 453 unique player IDs; 84 unique sources; 391 unique player-season records; all 476 club roster references resolve; all record and roster source IDs resolve; no duplicate player IDs within a club file; all 16 JSON squad files parse; all 391 entries with league appearance data have canonical records with matching apps/goals/assists.
+- Current structural validation: 453 unique player IDs; 87 unique sources; 392 unique player-season records; all 476 club roster references resolve; all record and roster source IDs resolve; no duplicate player IDs within a club file; all 16 JSON squad files parse; all 392 entries with league appearance data have canonical records with matching apps/goals/assists.
 
 ## Files
 

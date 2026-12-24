@@ -1,0 +1,498 @@
+{
+  "season_id": "S1404",
+  "club_id": "EXT001",
+  "club_name_fa": "شمس‌آذر قزوین",
+  "club_name_en": "Shams Azar",
+  "competition_name": "Persian Gulf Pro League",
+  "roster_basis": "Initial season-specific roster/player list compiled from the sources listed per player. Coverage is partial where source previews expose only part of the squad.",
+  "roster_status": "initial_compiled_partial",
+  "player_count": 24,
+  "players": [
+    {
+      "player_id": "P00000161",
+      "name_fa": "مهرشاد اسدی",
+      "name_en": "Mehrshad Asadi",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000162",
+      "name_fa": "محمدرضا خالدآبادی",
+      "name_en": "Mohammadreza Khaledabadi",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000029",
+      "name_fa": "ادیب زارعی",
+      "name_en": "Adib Zarei",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000163",
+      "name_fa": "ابراهیم مرادی",
+      "name_en": "Ebrahim Moradi",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000164",
+      "name_fa": "محمد نژاد مهدی",
+      "name_en": "Mohammad Nejadmahdi",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000165",
+      "name_fa": "محمدرضا رضایی",
+      "name_en": "Mohammadreza Rezaei",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000041",
+      "name_fa": "سید مهدی حسینی",
+      "name_en": "Seyed Mehdi Hosseini",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000166",
+      "name_fa": "امیر طاهر",
+      "name_en": "Amir Taher",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000114",
+      "name_fa": "علی حسین‌زاده",
+      "name_en": "Ali Hosseinzadeh",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000167",
+      "name_fa": "امیرمحمد محکم‌کار",
+      "name_en": "Amirmohammad Mohkamkar",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000168",
+      "name_fa": "محمدماهان کیانی",
+      "name_en": "Mohammad Mahan Kiani",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000169",
+      "name_fa": "مهرداد آقامحمدی",
+      "name_en": "Mehrdad Aghamohammadi",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000170",
+      "name_fa": "علی جلوخانی نیارکی",
+      "name_en": "Ali Jelokhani Niaraki",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000171",
+      "name_fa": "امیررضا کرمی",
+      "name_en": "Amirreza Karami",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000172",
+      "name_fa": "صابر حردانی",
+      "name_en": "Saber Hardani",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000173",
+      "name_fa": "سینا معزمی‌تبار",
+      "name_en": "Sina Moazemitabar",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000174",
+      "name_fa": "احمد نصیری",
+      "name_en": "Ahmad Nasiri",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000175",
+      "name_fa": "رضا فزونی",
+      "name_en": "Reza Fazooni",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000176",
+      "name_fa": "کیانوش معظمی‌گودرزی",
+      "name_en": "Kianoush Moazami Goudarzi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000177",
+      "name_fa": "مهدی ممیزاده",
+      "name_en": "Mehdi Mamizadeh",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000178",
+      "name_fa": "محمدمهدی منصوری",
+      "name_en": "Mohammadmehdi Mansouri",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000179",
+      "name_fa": "محمد میلاد سورگی",
+      "name_en": "Mohammad Milad Sourgi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000180",
+      "name_fa": "آرمین ابراهیمی",
+      "name_en": "Armin Ebrahimi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000181",
+      "name_fa": "آهورا زند",
+      "name_en": "Ahoora Zand",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FOTMOB-SHAMSAZAR-2025-26",
+        "SRC-TRIBUNA-SHAMSAZAR-2025-26"
+      ],
+      "notes": "Season roster listing only; league appearance not established in the source preview."
+    }
+  ],
+  "notes": [
+    "This is an initial partial roster, not a complete list of all registered players or all league appearances.",
+    "Where competition statistics were explicitly visible, appearances and goals were transcribed; unknown fields remain null.",
+    "Players listed only in a squad roster are not assumed to have appeared in the league.",
+    "Expand and correct these lists in later passes; do not block coverage of the remaining clubs."
+  ]
+}

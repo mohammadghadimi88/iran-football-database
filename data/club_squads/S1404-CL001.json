@@ -4,9 +4,9 @@
   "club_name_fa": "آلومینیوم اراک",
   "club_name_en": "Aluminium Arak",
   "competition_name": "Persian Gulf Pro League",
-  "roster_basis": "Initial season-specific roster/player list compiled from the sources listed per player. Coverage is partial where source previews expose only part of the squad.",
+  "roster_basis": "Season-specific Fussball Europa 2025/26 used-player list; 24 named entries captured. Partial fields retained, unknowns null.",
   "roster_status": "initial_compiled_partial",
-  "player_count": 8,
+  "player_count": 29,
   "players": [
     {
       "player_id": "P00000154",
@@ -24,9 +24,10 @@
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-NFT-ALUMINIUM-2025-26",
-        "SRC-TRIBUNA-ALUMINIUM-2025-26"
+        "SRC-TRIBUNA-ALUMINIUM-2025-26",
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
       ],
-      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
     },
     {
       "player_id": "P00000083",
@@ -38,15 +39,16 @@
       "starts": null,
       "minutes": null,
       "goals": 1,
-      "assists": null,
+      "assists": 1,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-NFT-ALUMINIUM-2025-26",
-        "SRC-TRIBUNA-ALUMINIUM-2025-26"
+        "SRC-TRIBUNA-ALUMINIUM-2025-26",
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
       ],
-      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
     },
     {
       "player_id": "P00000155",
@@ -64,9 +66,10 @@
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-NFT-ALUMINIUM-2025-26",
-        "SRC-TRIBUNA-ALUMINIUM-2025-26"
+        "SRC-TRIBUNA-ALUMINIUM-2025-26",
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
       ],
-      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
     },
     {
       "player_id": "P00000156",
@@ -167,6 +170,405 @@
         "SRC-TRIBUNA-ALUMINIUM-2025-26"
       ],
       "notes": "Season roster listing only; league appearance not established in the source preview."
+    },
+    {
+      "player_id": "P00000414",
+      "name_fa": "محمد خلیفه",
+      "name_en": "Mohammad Khalife",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": 22,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000415",
+      "name_fa": "بهروز نوروزی‌فرد",
+      "name_en": "Behrouz Norouzifard",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 19,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000416",
+      "name_fa": "امیرمحمد هوشمند",
+      "name_en": "Amir Mohammad Houshmand",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 19,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000417",
+      "name_fa": "بهرام گودرزی",
+      "name_en": "Bahram Goudarzi",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 19,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": 1,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000418",
+      "name_fa": "یاسین جورجانی",
+      "name_en": "Yasin Jorjani",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 16,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000419",
+      "name_fa": "مهدی مهدوی",
+      "name_en": "Mehdi Mahdavi",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 14,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000420",
+      "name_fa": "میلاد بدرقه",
+      "name_en": "Milad Badragheh",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 4,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000335",
+      "name_fa": "یاسین اکبرپور",
+      "name_en": "Y. Akbarpour",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 2,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000421",
+      "name_fa": "ابوالفضل سخت‌انلو",
+      "name_en": "Abolfaz Sokhtanloo",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 1,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000422",
+      "name_fa": "امین جهان‌کهن",
+      "name_en": "Amin Jahan Kohan",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 21,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": 2,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000423",
+      "name_fa": "ابوالفضل قنبری",
+      "name_en": "Abolfazl Ghanbari",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 17,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000424",
+      "name_fa": "امیر نوری",
+      "name_en": "Amir Nouri",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 11,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000284",
+      "name_fa": "منصور باقری",
+      "name_en": "Mansour Bagheri",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 7,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000425",
+      "name_fa": "کوروش اژدهاکش",
+      "name_en": "Koroush Ezhdehakosh",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 6,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000426",
+      "name_fa": "عباس کهریزی",
+      "name_en": "Abbas Kahrizi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 22,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": 2,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000325",
+      "name_fa": "رحمان جعفری",
+      "name_en": "Rahman Jafari",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 17,
+      "starts": null,
+      "minutes": null,
+      "goals": 3,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000427",
+      "name_fa": "علی وطندوست",
+      "name_en": "Ali Vatandoust",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 16,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000428",
+      "name_fa": "مهدی خدایاری",
+      "name_en": "Mehdi Khodayari",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 11,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000429",
+      "name_fa": "رضا مرزبان",
+      "name_en": "Reza Marzban",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 1,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000430",
+      "name_fa": "ساسان حسینی",
+      "name_en": "Sasan Hosseini",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 9,
+      "starts": null,
+      "minutes": null,
+      "goals": 3,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000356",
+      "name_fa": "سیدمحمدرضا حسینی",
+      "name_en": "Seyed Mohammadreza Hosseini",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 3,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
     }
   ],
   "notes": [

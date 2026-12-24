@@ -12539,10 +12539,10 @@
     "season_id": "S1405",
     "club_id": "CL032",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
+    "appearances": 14,
+    "starts": 14,
+    "minutes": 1260,
+    "goals": 0,
     "assists": null,
     "primary_position": "GK",
     "secondary_positions": [],
@@ -12550,9 +12550,15 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-WIKI-SANAT-2026-27"
+      "SRC-WIKI-SANAT-2026-27",
+      "SRC-FBREF-SANAT-GK-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "FBref Sanat Naft 2026-27 goalkeeping table retrieved 2026-12-25: Ahmad Gohari 14 appearances, 14 starts, 1,260 minutes, 17 goals conceded, 5 clean sheets; team record while playing 3 wins, 5 draws, 6 losses. Note: same player ID appears in the Paykan roster too; club association needs identity/transfer reconciliation, so this record is attached only to Sanat Naft's existing roster row and should not be merged with Paykan.",
+    "goals_conceded": 17,
+    "clean_sheets": 5,
+    "wins": 3,
+    "draws": 5,
+    "losses": 6
   },
   {
     "record_id": "PSR-S1405-CL032-P00000404",

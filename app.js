@@ -27,7 +27,7 @@ async function init(){
  $("club").innerHTML='<option value="">انتخاب باشگاه…</option>'+options.map(x=>'<option value="'+esc(x.id)+'">'+esc(x.name)+'</option>').join("");
  $("status").textContent=fa(state.squads.length)+" باشگاه آماده";
  show("setup");
- }catch(e){$("error").textContent=e.message;show("error");}
+ }catch(e){$("error-message").textContent=e.message;show("error-screen");}
 }
 function start(){
  state.club=club($("club").value);if(!state.club)return;
@@ -93,6 +93,7 @@ function prepareLeague(){
  renderTable(false);
 }
 function renderTable(final){
+ $("table-wrap").hidden=!final;
  const rows=state.table.map((t,i)=>'<tr class="'+(t.id==="USER"?'you':'')+'"><td>'+fa(i+1)+'</td><td>'+esc(t.name)+'</td><td>'+fa(t.p)+'</td><td>'+fa(t.w)+'</td><td>'+fa(t.d)+'</td><td>'+fa(t.l)+'</td><td>'+fa(t.gf-t.ga)+'</td></tr>').join("");
  $("table-body").innerHTML=rows;$("rank").textContent=final?"رتبه نهایی تو: "+fa(state.table.findIndex(t=>t.id==="USER")+1)+" از "+fa(state.table.length):"جدول موقت";
 }

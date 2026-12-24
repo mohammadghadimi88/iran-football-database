@@ -21,20 +21,22 @@ All 16 clubs in the 2025–26 Persian Gulf Pro League have season-specific roste
 | Kheybar | CL020 | 34 | 25 |
 | Malavan | CL041 | 29 | 27 |
 | Paykan | CL016 | 30 | 30 |
-| Esteghlal Khuzestan | CL006 | 29 | 3 |
+| Esteghlal Khuzestan | CL006 | 36 | 19 |
 | Aluminium Arak | CL001 | 29 | 24 |
 | Shams Azar | EXT001 | 27 | 24 |
 | Zob Ahan | CL022 | 26 | 24 |
 | Mes Rafsanjan | CL043 | 34 | 31 |
-| **Total** | **16 clubs** | **468** | **369** |
+| **Total** | **16 clubs** | **475** | **385** |
 
-The master player registry currently contains 447 unique player IDs. The canonical player-season file contains 369 unique records. These figures are working counts; identity reconciliation may merge duplicate spellings and add further player-club spells.
+The master player registry currently contains 453 unique player IDs. The canonical player-season file contains 385 unique records. These figures are working counts; identity reconciliation may merge duplicate spellings and add further player-club spells.
 
 ## Recent additions
 
-Fussball Europa season pages were used to substantially expand Paykan, Fajr Sepasi, Zob Ahan, Malavan, Chadormalu, Gol Gohar, Foolad, Kheybar, Aluminium Arak, Shams Azar and Mes Rafsanjan. These pages identify one competition for each season and provide used-player lists, positions and appearance totals, with goals/assists for many entries. Starts and unavailable fields remain null.
+Fussball Europa season pages were used to substantially expand Paykan, Fajr Sepasi, Zob Ahan, Malavan, Chadormalu, Gol Gohar, Foolad, Kheybar, Aluminium Arak, Shams Azar, Mes Rafsanjan and Esteghlal Khuzestan. These pages provide season-specific used-player lists, positions and appearance totals, with goals/assists for many entries. Where a season page covers multiple competitions (notably Sepahan and Tractor), its all-competition player totals were not substituted for league-only statistics.
 
-The source-reported used-player counts and the current file counts do not always match. For example, some files retain provisional names from earlier sources or alternate transliterations that have not yet been merged. Do not interpret the larger file counts as verified unique appearances.
+Esteghlal Khuzestan now has 19 player-season records with appearance evidence. The season-specific page lists 16 players used; the club file retains extra provisional names gathered earlier, and some names overlap under different transliterations.
+
+The source-reported used-player counts and the current file counts do not always match. Some files retain provisional names or alternate transliterations that have not yet been merged. Do not interpret the larger file counts as verified unique appearances.
 
 ## Data handling
 
@@ -56,6 +58,6 @@ The source-reported used-player counts and the current file counts do not always
 ## Next steps
 
 1. Reconcile obvious duplicate identities and cross-club transfers, especially mid-season moves.
-2. Expand Esteghlal Khuzestan, Sepahan and Tractor statistics where player-level sources are still incomplete.
+2. Expand remaining missing player statistics for Sepahan and Tractor using league-only sources.
 3. Add missing starts/minutes/assists where source tables expose them.
 4. Only after broader data coverage, develop the season-aware rating model.

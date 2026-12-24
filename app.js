@@ -35,18 +35,36 @@
     try {
       const [clubs,seasons,seasonRows] = await Promise.all([getJson("data/clubs.json"),getJson("data/seasons.json"),getJson("data/club_seasons.json")]);
       state.clubs=clubs; state.seasons=seasons; state.seasonRows=seasonRows.filter(r=>r.participation_status==="confirmed" && r.season_id);
-      const loaded = await Promise.allSettled(state.seasonRows.map(async row=>{
-        const squad=await getJson("data/club_squads/"+row.season_id+"-"+row.club_id+".json");
-        if(Array.isArray(squad.players) && squad.players.length) state.squads.set(row.season_id+"-"+row.club_id,squad);
-      }));
+      state.squads.clear();
+      const failedFiles=[];
+      let completed=0;
+      const progress=$("loading-progress");
+      const queue=[...state.seasonRows];
+      const worker=async()=>{
+        while(queue.length){
+          const row=queue.shift();
+          const key=row.season_id+"-"+row.club_id;
+          try{
+            const squad=await getJson("data/club_squads/"+key+".json");
+            if(Array.isArray(squad.players) && squad.players.length) state.squads.set(key,squad);
+            else failedFiles.push(key+" (فهرست خالی)");
+          }catch(err){
+            failedFiles.push(key);
+          }finally{
+            completed++;
+            if(progress) progress.textContent="بارگذاری فهرست‌ها: "+faDigits(completed)+" از "+faDigits(state.seasonRows.length)+" · آماده: "+faDigits(state.squads.size);
+          }
+        }
+      };
+      await Promise.all(Array.from({length:Math.min(4,queue.length)},worker));
       const playable = state.seasonRows.filter(r=>state.squads.has(r.season_id+"-"+r.club_id));
-      if(playable.length<2) throw new Error("برای شروع بازی حداقل دو باشگاه با فهرست بازیکنان لازم است.");
+      if(playable.length<2) throw new Error("فهرست بازیکنان بارگذاری نشد. لطفاً اتصال را بررسی و دوباره تلاش کن. فایل‌های ناموفق: "+failedFiles.join("، "));
       state.seasonRows=playable;
       populateClubSelect();
       const seasons=[...new Set(playable.map(r=>r.season_id))];
       $("season-availability").textContent="در حال حاضر "+faDigits(seasons.length)+" فصل و "+faDigits(playable.length)+" باشگاه قابل بازی است. با اضافه‌شدن داده‌ها، فصل‌های بیشتری فعال می‌شوند.";
       $("data-status").textContent=faDigits(playable.length)+" باشگاه · "+faDigits(seasons.length)+" فصل آماده";
-      show("setup-screen");
+      if(progress) progress.textContent="آماده شد؛ بازی را شروع کن.";\n      show("setup-screen");
     } catch(err) {
       $("error-message").textContent=err.message || "خطا در دریافت داده‌ها.";
       show("error-screen");

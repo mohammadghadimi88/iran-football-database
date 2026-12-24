@@ -1,0 +1,394 @@
+{
+  "season_id": "S1404",
+  "club_id": "CL017",
+  "club_name_fa": "تراکتور",
+  "club_name_en": "Tractor",
+  "competition_name": "Persian Gulf Pro League",
+  "roster_basis": "2025-26 season squad list; includes players registered/listed during the season, not necessarily players with league appearances.",
+  "roster_status": "initial_compiled",
+  "player_count": 29,
+  "players": [
+    {
+      "player_id": "P00000027",
+      "name_fa": "علیرضا بیرانوند",
+      "name_en": "Alireza Beiranvand",
+      "position_group": "GK",
+      "shirt_number": 1,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000028",
+      "name_fa": "مارکو یوهانسون",
+      "name_en": "Marko Johansson",
+      "position_group": "GK",
+      "shirt_number": 30,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000029",
+      "name_fa": "ادیب زارعی",
+      "name_en": "Adib Zarei",
+      "position_group": "GK",
+      "shirt_number": 49,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000030",
+      "name_fa": "عرفان نجاری",
+      "name_en": "Erfan Najari",
+      "position_group": "GK",
+      "shirt_number": 70,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000031",
+      "name_fa": "مهدی شیری",
+      "name_en": "Mehdi Shiri",
+      "position_group": "DF",
+      "shirt_number": 2,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000032",
+      "name_fa": "شجاع خلیل‌زاده",
+      "name_en": "Shoja Khalilzadeh",
+      "position_group": "DF",
+      "shirt_number": 3,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000033",
+      "name_fa": "الکساندر سدلر",
+      "name_en": "Aleksandar Sedlar",
+      "position_group": "DF",
+      "shirt_number": 4,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000034",
+      "name_fa": "میلاد کر",
+      "name_en": "Milad Kor",
+      "position_group": "DF",
+      "shirt_number": 5,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000035",
+      "name_fa": "دانیال اسماعیلی‌فر",
+      "name_en": "Danial Esmaeilifar",
+      "position_group": "DF",
+      "shirt_number": 11,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000036",
+      "name_fa": "سعید کریم‌آذر",
+      "name_en": "Saeed Karimazar",
+      "position_group": "DF",
+      "shirt_number": 17,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000037",
+      "name_fa": "صادق محرمی",
+      "name_en": "Sadegh Moharrami",
+      "position_group": "DF",
+      "shirt_number": 18,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000038",
+      "name_fa": "محمد نادری",
+      "name_en": "Mohammad Naderi",
+      "position_group": "DF",
+      "shirt_number": 22,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000039",
+      "name_fa": "فرشاد فرجی",
+      "name_en": "Farshad Faraji",
+      "position_group": "DF",
+      "shirt_number": 33,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000040",
+      "name_fa": "عرفان درویشعالی",
+      "name_en": "Erfan Darvishaali",
+      "position_group": "DF",
+      "shirt_number": 44,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000041",
+      "name_fa": "سید مهدی حسینی",
+      "name_en": "Seyed Mehdi Hosseini",
+      "position_group": "MF",
+      "shirt_number": 6,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000042",
+      "name_fa": "ایگور پوستونسکی",
+      "name_en": "Igor Postonjski",
+      "position_group": "MF",
+      "shirt_number": 7,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000043",
+      "name_fa": "تیبور هالیلوویچ",
+      "name_en": "Tibor Halilović",
+      "position_group": "MF",
+      "shirt_number": 8,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000044",
+      "name_fa": "اودیلژون خامروبکوف",
+      "name_en": "Odildzhon Khamrobekov",
+      "position_group": "MF",
+      "shirt_number": 21,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000045",
+      "name_fa": "رگی لوژکا",
+      "name_en": "Regi Lushkja",
+      "position_group": "MF",
+      "shirt_number": 31,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000046",
+      "name_fa": "مهدی ترابی",
+      "name_en": "Mehdi Torabi",
+      "position_group": "FW",
+      "shirt_number": 9,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000047",
+      "name_fa": "تومیسلاو اشترکالی",
+      "name_en": "Tomislav Štrkalj",
+      "position_group": "FW",
+      "shirt_number": 19,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000048",
+      "name_fa": "مهدی هاشم‌نژاد",
+      "name_en": "Mehdi Hashemnejad",
+      "position_group": "FW",
+      "shirt_number": 20,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000049",
+      "name_fa": "دوماگوی دروژدک",
+      "name_en": "Domagoj Drožđek",
+      "position_group": "FW",
+      "shirt_number": 25,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000050",
+      "name_fa": "امیرعلی خرمی",
+      "name_en": "Amirali Khorrami",
+      "position_group": "FW",
+      "shirt_number": 27,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000051",
+      "name_fa": "مهرداد محمدی",
+      "name_en": "Mehrdad Mohammadi",
+      "position_group": "FW",
+      "shirt_number": 77,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000052",
+      "name_fa": "شاهین شجاعی",
+      "name_en": "Shahin Shojaei",
+      "position_group": "FW",
+      "shirt_number": 80,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000053",
+      "name_fa": "مسعود زائر کاظمین",
+      "name_en": "Masoud Zayer Kazemayn",
+      "position_group": "FW",
+      "shirt_number": 88,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000054",
+      "name_fa": "امیررضا جدی",
+      "name_en": "Amirreza Jeddi",
+      "position_group": "FW",
+      "shirt_number": 98,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    },
+    {
+      "player_id": "P00000055",
+      "name_fa": "امیرحسین حسین‌زاده",
+      "name_en": "Amirhossein Hosseinzadeh",
+      "position_group": "FW",
+      "shirt_number": 99,
+      "league_appearances": null,
+      "appearances_status": "not_yet_checked",
+      "source_ids": [
+        "SRC-WIKI-TRACTOR-SQUAD-2025-26",
+        "SRC-FBREF-TRACTOR-ROSTER-2025-26"
+      ]
+    }
+  ],
+  "notes": [
+    "A broad starting roster, not a finalized list of league appearances.",
+    "League appearances, minutes, goals and assists are left null until added from competition-specific player statistics.",
+    "Some players may have joined or left during the season; separate club spells should be represented as separate player-season records when confirmed."
+  ]
+}

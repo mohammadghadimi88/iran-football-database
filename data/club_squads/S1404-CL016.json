@@ -4,9 +4,9 @@
   "club_name_fa": "پیکان تهران",
   "club_name_en": "Paykan",
   "competition_name": "Persian Gulf Pro League",
-  "roster_basis": "Season-specific National-Football-Teams player listing; an unfiltered FotMob team overview was excluded because it may represent the current 2026-27 squad.",
+  "roster_basis": "Season-specific Fussball Europa 2025/26 squad page (29 players used; 23 league matches), supplemented by FBref. Player appearance and attacking totals entered where visible; missing fields remain null.",
   "roster_status": "initial_compiled_partial",
-  "player_count": 10,
+  "player_count": 30,
   "players": [
     {
       "player_id": "P00000152",
@@ -14,7 +14,7 @@
       "name_en": "Kasra Taheri",
       "position_group": "FW",
       "shirt_number": null,
-      "league_appearances": 7,
+      "league_appearances": 6,
       "starts": null,
       "minutes": null,
       "goals": 4,
@@ -24,9 +24,10 @@
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-NFT-PAYKAN-2025-26",
-        "SRC-FOTMOB-PAYKAN-2025-26"
+        "SRC-FOTMOB-PAYKAN-2025-26",
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
       ],
-      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
     },
     {
       "player_id": "P00000249",
@@ -34,7 +35,7 @@
       "name_en": "Ahmad Gohari",
       "position_group": "GK",
       "shirt_number": null,
-      "league_appearances": null,
+      "league_appearances": 10,
       "starts": null,
       "minutes": null,
       "goals": null,
@@ -43,9 +44,10 @@
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FBREF-PAYKAN-2025-26"
+        "SRC-FBREF-PAYKAN-2025-26",
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
       ],
-      "notes": "Season-specific squad entry; league appearance not established by the visible source data."
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
     },
     {
       "player_id": "P00000263",
@@ -55,73 +57,77 @@
       "shirt_number": null,
       "league_appearances": 21,
       "starts": 21,
-      "minutes": 1828,
+      "minutes": 1864,
       "goals": 1,
-      "assists": 2,
+      "assists": null,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FBREF-PAYKAN-STATS"
+        "SRC-FBREF-PAYKAN-STATS",
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
       ],
-      "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
     },
     {
       "player_id": "P00000264",
       "name_fa": "فرید امیری",
       "name_en": "Farid Amiri",
-      "position_group": "FW",
+      "position_group": "DF",
       "shirt_number": null,
-      "league_appearances": 22,
+      "league_appearances": 21,
       "starts": 21,
-      "minutes": 1773,
+      "minutes": 1705,
       "goals": 2,
-      "assists": 2,
+      "assists": 1,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FBREF-PAYKAN-STATS"
+        "SRC-FBREF-PAYKAN-STATS",
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
       ],
-      "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
     },
     {
       "player_id": "P00000265",
       "name_fa": "افشین صادقی",
       "name_en": "Afshin Sadeghi",
-      "position_group": "MF",
+      "position_group": "FW",
       "shirt_number": null,
-      "league_appearances": 22,
+      "league_appearances": 12,
       "starts": 20,
-      "minutes": 1595,
-      "goals": null,
-      "assists": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": 1,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FBREF-PAYKAN-STATS"
+        "SRC-FBREF-PAYKAN-STATS",
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
       ],
-      "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
     },
     {
       "player_id": "P00000266",
       "name_fa": "شاهین توکلی",
       "name_en": "Shahin Tavakoli",
-      "position_group": "MF",
+      "position_group": "DF",
       "shirt_number": null,
-      "league_appearances": 19,
+      "league_appearances": 18,
       "starts": 19,
-      "minutes": 1685,
-      "goals": null,
+      "minutes": 1608,
+      "goals": 1,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FBREF-PAYKAN-STATS"
+        "SRC-FBREF-PAYKAN-STATS",
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
       ],
-      "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
     },
     {
       "player_id": "P00000267",
@@ -129,18 +135,19 @@
       "name_en": "Sajjad Jafari",
       "position_group": "MF",
       "shirt_number": null,
-      "league_appearances": 19,
+      "league_appearances": 16,
       "starts": 16,
-      "minutes": 1338,
-      "goals": null,
+      "minutes": null,
+      "goals": 1,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FBREF-PAYKAN-STATS"
+        "SRC-FBREF-PAYKAN-STATS",
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
       ],
-      "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
     },
     {
       "player_id": "P00000268",
@@ -148,18 +155,19 @@
       "name_en": "Milad Bagheri",
       "position_group": "DF",
       "shirt_number": null,
-      "league_appearances": 16,
+      "league_appearances": 13,
       "starts": 13,
-      "minutes": 1075,
+      "minutes": null,
       "goals": null,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FBREF-PAYKAN-STATS"
+        "SRC-FBREF-PAYKAN-STATS",
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
       ],
-      "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
     },
     {
       "player_id": "P00000269",
@@ -167,18 +175,19 @@
       "name_en": "Mohsen Azarbad",
       "position_group": "MF",
       "shirt_number": null,
-      "league_appearances": 17,
+      "league_appearances": 14,
       "starts": 13,
-      "minutes": 1036,
+      "minutes": null,
       "goals": null,
-      "assists": null,
+      "assists": 2,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FBREF-PAYKAN-STATS"
+        "SRC-FBREF-PAYKAN-STATS",
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
       ],
-      "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
     },
     {
       "player_id": "P00000270",
@@ -198,6 +207,386 @@
         "SRC-FBREF-PAYKAN-STATS"
       ],
       "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+    },
+    {
+      "player_id": "P00000276",
+      "name_fa": "آرمین عباسی",
+      "name_en": "Armin Abbasi",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": 6,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000277",
+      "name_fa": "میثم تیموری",
+      "name_en": "Meysam Teymouri",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 12,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000278",
+      "name_fa": "محمدعلی فرامرزی",
+      "name_en": "Mohammad Ali Faramarzi",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 11,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000209",
+      "name_fa": "علی آزادمنش",
+      "name_en": "Ali Azadmanesh",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 6,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000279",
+      "name_fa": "فریبرز گرامی",
+      "name_en": "Fariborz Gerami",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 5,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000280",
+      "name_fa": "بهزاد سلامی",
+      "name_en": "Behzad Salami",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 3,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000281",
+      "name_fa": "امیرحسین غلامی",
+      "name_en": "Amirhossein Gholami",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 2,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000282",
+      "name_fa": "نیما احمدی",
+      "name_en": "Nima Ahmadi",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 1,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000283",
+      "name_fa": "صابر حردانی",
+      "name_en": "Saber Hardani",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 1,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000284",
+      "name_fa": "منصور باقری",
+      "name_en": "Mansour Bagheri",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 14,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000285",
+      "name_fa": "نیما انتظاری",
+      "name_en": "Nima Entezari",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 10,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000286",
+      "name_fa": "مهدی نجفی",
+      "name_en": "Mehdi Najafi",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 14,
+      "starts": null,
+      "minutes": null,
+      "goals": 2,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000287",
+      "name_fa": "علی‌اصغر صادقی",
+      "name_en": "Ali Asghar Sadeghi",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 6,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000288",
+      "name_fa": "فرشید باقری",
+      "name_en": "Farshid Bagheri",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 4,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000289",
+      "name_fa": "امید فهیمی",
+      "name_en": "Omid Fahimi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 13,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000290",
+      "name_fa": "علی‌اصغر عرابی",
+      "name_en": "Aliasghar Aarabi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 5,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000291",
+      "name_fa": "عرفان جمشیدی",
+      "name_en": "Erfan Jamshidi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 12,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000292",
+      "name_fa": "علیرضا خدادادی",
+      "name_en": "Alireza Khodadadi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 4,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000293",
+      "name_fa": "مرتضی تبریزی",
+      "name_en": "Morteza Tabrizi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 8,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    },
+    {
+      "player_id": "P00000256",
+      "name_fa": "حجت احمدی",
+      "name_en": "Hojjat Ahmadi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 1,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      ],
+      "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
     }
   ],
   "notes": [

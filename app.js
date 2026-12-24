@@ -107,17 +107,32 @@ function renderTable(final){
  const rows=state.table.map((t,i)=>'<tr class="'+(t.id==="USER"?'you':'')+'"><td>'+fa(i+1)+'</td><td>'+esc(t.name)+'</td><td>'+fa(t.p)+'</td><td>'+fa(t.w)+'</td><td>'+fa(t.d)+'</td><td>'+fa(t.l)+'</td><td>'+fa(t.gf-t.ga)+'</td></tr>').join("");
  $("table-body").innerHTML=rows;$("rank").textContent=final?"رتبه نهایی تو: "+fa(state.table.findIndex(t=>t.id==="USER")+1)+" از "+fa(state.table.length):"جدول موقت";
 }
+function finishSeason(){
+ renderTable(true);
+ $("rank").textContent="رتبه نهایی تو: "+fa(state.table.findIndex(t=>t.id==="USER")+1)+" از "+fa(state.table.length);
+ $("next-match").hidden=true;
+ $("skip-season").hidden=true;
+}
 function reveal(){
  if(state.revealed>=state.matches.length)return;
  const m=state.matches[state.revealed++];
  $("match").textContent=m.home+"  "+fa(m.hg)+" - "+fa(m.ag)+"  "+m.away;
  $("match-count").textContent=fa(state.revealed)+" از "+fa(state.matches.length)+" مسابقه";
- if(state.revealed===state.matches.length){$("next-match").textContent="مشاهده نتیجه نهایی";$("next-match").onclick=()=>{renderTable(true);$("rank").textContent="رتبه نهایی تو: "+fa(state.table.findIndex(t=>t.id==="USER")+1)+" از "+fa(state.table.length);$("next-match").hidden=true;};}
+ if(state.revealed===state.matches.length){$("next-match").textContent="مشاهده نتیجه نهایی";$("skip-season").hidden=true;}
  else $("next-match").textContent="مسابقه بعدی";
+}
+function skipSeason(){
+ if(!state.matches.length)return;
+ state.revealed=state.matches.length;
+ const last=state.matches[state.matches.length-1];
+ $("match").textContent="تمام مسابقات فصل شبیه‌سازی شدند.";
+ $("match-count").textContent=fa(state.revealed)+" از "+fa(state.matches.length)+" مسابقه";
+ finishSeason();
 }
 $("start").addEventListener("click",start);
 $("players").addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(b)choose(b.dataset.id);});
-$("next-match").addEventListener("click",reveal);
+$("next-match").addEventListener("click",()=>{if(state.revealed>=state.matches.length)finishSeason();else reveal();});
+$("skip-season").addEventListener("click",skipSeason);
 $("again").addEventListener("click",()=>show("setup"));
 $("retry").addEventListener("click",init);
 init();

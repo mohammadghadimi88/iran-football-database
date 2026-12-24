@@ -1754,11 +1754,11 @@
     "season_id": "S1404",
     "club_id": "CL043",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 12,
-    "starts": null,
-    "minutes": null,
+    "appearances": 11,
+    "starts": 9,
+    "minutes": 743,
     "goals": 2,
-    "assists": null,
+    "assists": 0,
     "primary_position": "FW",
     "secondary_positions": [],
     "rating": null,
@@ -1767,9 +1767,10 @@
     "source_ids": [
       "SRC-NFT-MES-2025-26",
       "SRC-TRIBUNA-MES-2025-26",
-      "SRC-FUSSBALLEUROPA-CL043-2025-26"
+      "SRC-FUSSBALLEUROPA-CL043-2025-26",
+      "SRC-FBREF-MES-STATS-2025-26"
     ],
-    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    "notes": "FBref 2025-26 Persian Gulf Pro League team/player statistics; league-only values. Unknown fields remain null."
   },
   {
     "record_id": "PSR-S1404-CL041-P00000246",
@@ -7891,9 +7892,9 @@
     "season_id": "S1404",
     "club_id": "CL006",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 17,
-    "starts": null,
-    "minutes": null,
+    "appearances": 18,
+    "starts": 18,
+    "minutes": 1620,
     "goals": null,
     "assists": null,
     "primary_position": "GK",
@@ -7902,9 +7903,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26"
+      "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26",
+      "SRC-FBREF-ESTKHZ-STATS-2025-26"
     ],
-    "notes": "Fussball Europa 2025/26 page; one competition and 16 players used. Unknown fields remain null."
+    "notes": "FBref 2025-26 Persian Gulf Pro League team/player statistics; league-only values. Unknown fields remain null."
   },
   {
     "record_id": "PSR-S1404-CL006-P00000467",
@@ -7912,20 +7914,21 @@
     "season_id": "S1404",
     "club_id": "CL006",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 20,
-    "starts": null,
-    "minutes": 1800,
-    "goals": null,
-    "assists": null,
+    "appearances": 21,
+    "starts": 21,
+    "minutes": 1871,
+    "goals": 0,
+    "assists": 0,
     "primary_position": "DF",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26"
+      "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26",
+      "SRC-FBREF-ESTKHZ-STATS-2025-26"
     ],
-    "notes": "Fussball Europa 2025/26 page; one competition and 16 players used. Unknown fields remain null."
+    "notes": "FBref 2025-26 Persian Gulf Pro League team/player statistics; league-only values. Unknown fields remain null."
   },
   {
     "record_id": "PSR-S1404-CL006-P00000227",
@@ -7933,20 +7936,21 @@
     "season_id": "S1404",
     "club_id": "CL006",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 20,
-    "starts": null,
-    "minutes": 1800,
+    "appearances": 21,
+    "starts": 21,
+    "minutes": 1890,
     "goals": 1,
-    "assists": null,
+    "assists": 0,
     "primary_position": "DF",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26"
+      "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26",
+      "SRC-FBREF-ESTKHZ-STATS-2025-26"
     ],
-    "notes": "Fussball Europa 2025/26 page; one competition and 16 players used. Unknown fields remain null."
+    "notes": "FBref 2025-26 Persian Gulf Pro League team/player statistics; league-only values. Unknown fields remain null."
   },
   {
     "record_id": "PSR-S1404-CL006-P00000225",
@@ -7954,20 +7958,21 @@
     "season_id": "S1404",
     "club_id": "CL006",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 17,
-    "starts": null,
-    "minutes": null,
+    "appearances": 20,
+    "starts": 16,
+    "minutes": 1267,
     "goals": null,
-    "assists": 1,
+    "assists": null,
     "primary_position": "DF",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26"
+      "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26",
+      "SRC-FBREF-ESTKHZ-STATS-2025-26"
     ],
-    "notes": "Fussball Europa 2025/26 page; one competition and 16 players used. Unknown fields remain null."
+    "notes": "FBref 2025-26 Persian Gulf Pro League team/player statistics; league-only values. Unknown fields remain null."
   },
   {
     "record_id": "PSR-S1404-CL006-P00000468",
@@ -8080,10 +8085,10 @@
     "season_id": "S1404",
     "club_id": "CL006",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 16,
-    "starts": null,
-    "minutes": null,
-    "goals": 1,
+    "appearances": 21,
+    "starts": 18,
+    "minutes": 1610,
+    "goals": null,
     "assists": null,
     "primary_position": "MF",
     "secondary_positions": [],
@@ -8091,9 +8096,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26"
+      "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26",
+      "SRC-FBREF-ESTKHZ-STATS-2025-26"
     ],
-    "notes": "Fussball Europa 2025/26 page; one competition and 16 players used. Unknown fields remain null."
+    "notes": "FBref 2025-26 Persian Gulf Pro League team/player statistics; league-only values. Unknown fields remain null."
   },
   {
     "record_id": "PSR-S1404-CL006-P00000234",

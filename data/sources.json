@@ -1714,5 +1714,35 @@
       "assists"
     ],
     "notes": "Accessible preview lists player appearances, starts, goals and assists; minutes not displayed. Covers lineups for 15 matches through 2026-12-23."
+  },
+  {
+    "source_id": "SRC-ALLFOOTBALL-FOOLAD-SQUAD-2026-27",
+    "publisher": "All Football (Dongqiudi)",
+    "title": "Foolad squad statistics 2026/27",
+    "url": "https://m.dongqiudi.com/en/squad/50000975-27947",
+    "source_type": "club_squad_player_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "appearances",
+      "starts",
+      "goals",
+      "assists"
+    ],
+    "notes": "Accessible squad table provides player appearances, starts, goals and assists; minutes are not exposed in the retrieved table."
+  },
+  {
+    "source_id": "SRC-ALLFOOTBALL-MALAVAN-SQUAD-2026-27",
+    "publisher": "All Football (Dongqiudi)",
+    "title": "Malavan squad statistics 2026/27",
+    "url": "https://m.dongqiudi.com/en/squad/50002766-27947",
+    "source_type": "club_squad_player_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "appearances",
+      "starts",
+      "goals",
+      "assists"
+    ],
+    "notes": "Accessible squad table provides player appearances, starts, goals and assists; minutes are not exposed in the retrieved table."
   }
 ]

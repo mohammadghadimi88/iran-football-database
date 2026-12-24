@@ -2164,10 +2164,12 @@
   {
     "player_id": "P00000290",
     "name_fa": "علی‌اصغر عرابی",
-    "name_en": "Aliasghar Aarabi",
-    "aliases": [],
+    "name_en": "Ali Aarabi",
+    "aliases": [
+      "Aliasghar Aarabi"
+    ],
     "status": "partially_verified",
-    "notes": "2025-26 Paykan season squad entry from Fussball Europa; normalized transliteration."
+    "notes": "2025-26 Paykan season squad entry from Fussball Europa; normalized transliteration. FBref profile labels the player Ali Aarabi; Fussball Europa lists Aliasghar Aarabi. Treated as same identity based on matching 2025-26 Sepahan-to-Paykan transfer and season club spell."
   },
   {
     "player_id": "P00000291",

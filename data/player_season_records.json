@@ -9018,10 +9018,10 @@
     "season_id": "S1405",
     "club_id": "CL006",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
+    "appearances": 2,
+    "starts": 2,
+    "minutes": 180,
+    "goals": 0,
     "assists": null,
     "primary_position": "GK",
     "secondary_positions": [],
@@ -9029,9 +9029,15 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-PL-IPL-2026-27-ROSTERS"
+      "SRC-PL-IPL-2026-27-ROSTERS",
+      "SRC-FBREF-ESTKHZ-GK-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "FBref league goalkeeping table retrieved 2026-12-25: 2 appearances, 2 starts, 180 minutes, 6 goals conceded, 0 clean sheets; team record while playing 0 wins, 0 draws, 2 losses. Goalkeeping stats are stored separately; outfield goals/assists remain not applicable or unavailable.",
+    "goals_conceded": 6,
+    "clean_sheets": 0,
+    "wins": 0,
+    "draws": 0,
+    "losses": 2
   },
   {
     "record_id": "PSR-S1405-CL006-P00000470",
@@ -10607,10 +10613,10 @@
     "season_id": "S1405",
     "club_id": "CL025",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
+    "appearances": 15,
+    "starts": 15,
+    "minutes": 1350,
+    "goals": 0,
     "assists": null,
     "primary_position": "GK",
     "secondary_positions": [],
@@ -10618,9 +10624,15 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-PL-IPL-2026-27-ROSTERS"
+      "SRC-PL-IPL-2026-27-ROSTERS",
+      "SRC-FBREF-SEPAHAN-GK-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "FBref league goalkeeping table retrieved 2026-12-25: 15 appearances, 15 starts, 1,350 minutes, 13 goals conceded, 7 clean sheets; team record while playing 8 wins, 3 draws, 4 losses. Goalkeeping stats are stored separately; outfield goals/assists remain not applicable or unavailable.",
+    "goals_conceded": 13,
+    "clean_sheets": 7,
+    "wins": 8,
+    "draws": 3,
+    "losses": 4
   },
   {
     "record_id": "PSR-S1405-CL025-P00000059",
@@ -10946,10 +10958,10 @@
     "season_id": "S1405",
     "club_id": "CL033",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
+    "appearances": 15,
+    "starts": 15,
+    "minutes": 1350,
+    "goals": 0,
     "assists": null,
     "primary_position": "GK",
     "secondary_positions": [],
@@ -10957,9 +10969,15 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-PL-IPL-2026-27-ROSTERS"
+      "SRC-PL-IPL-2026-27-ROSTERS",
+      "SRC-FBREF-FAJR-GK-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "FBref league goalkeeping table retrieved 2026-12-25: 15 appearances, 15 starts, 1,350 minutes, 11 goals conceded, 6 clean sheets; team record while playing 4 wins, 10 draws, 1 loss. Goalkeeping stats are stored separately; outfield goals/assists remain not applicable or unavailable.",
+    "goals_conceded": 11,
+    "clean_sheets": 6,
+    "wins": 4,
+    "draws": 10,
+    "losses": 1
   },
   {
     "record_id": "PSR-S1405-CL033-P00000242",
@@ -13172,10 +13190,10 @@
     "season_id": "S1405",
     "club_id": "EXT003",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
+    "appearances": 11,
+    "starts": 11,
+    "minutes": 990,
+    "goals": 0,
     "assists": null,
     "primary_position": "GK",
     "secondary_positions": [],
@@ -13183,9 +13201,15 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-FOTMOB-MES-2026-27"
+      "SRC-FOTMOB-MES-2026-27",
+      "SRC-FBREF-MESBABAK-GK-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "FBref league goalkeeping table retrieved 2026-12-25: 11 appearances, 11 starts, 990 minutes, 22 goals conceded, 1 clean sheet; team record while playing 0 wins, 5 draws, 6 losses. Goalkeeping stats are stored separately; outfield goals/assists remain not applicable or unavailable.",
+    "goals_conceded": 22,
+    "clean_sheets": 1,
+    "wins": 0,
+    "draws": 5,
+    "losses": 6
   },
   {
     "record_id": "PSR-S1405-EXT003-P00000588",
@@ -13193,10 +13217,10 @@
     "season_id": "S1405",
     "club_id": "EXT003",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": null,
-    "starts": null,
-    "minutes": null,
-    "goals": null,
+    "appearances": 3,
+    "starts": 3,
+    "minutes": 270,
+    "goals": 0,
     "assists": null,
     "primary_position": "GK",
     "secondary_positions": [],
@@ -13204,9 +13228,15 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-FOTMOB-MES-2026-27"
+      "SRC-FOTMOB-MES-2026-27",
+      "SRC-FBREF-MESBABAK-GK-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "FBref league goalkeeping table retrieved 2026-12-25: 3 appearances, 3 starts, 270 minutes, 3 goals conceded, 0 clean sheets; team record while playing 0 wins, 3 draws, 0 losses. Goalkeeping stats are stored separately; outfield goals/assists remain not applicable or unavailable.",
+    "goals_conceded": 3,
+    "clean_sheets": 0,
+    "wins": 0,
+    "draws": 3,
+    "losses": 0
   },
   {
     "record_id": "PSR-S1405-EXT003-P00000589",

@@ -320,14 +320,6 @@
     "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
   },
   {
-    "player_id": "P00000041",
-    "name_fa": "سید مهدی حسینی",
-    "name_en": "Seyed Mehdi Hosseini",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
-  },
-  {
     "player_id": "P00000042",
     "name_fa": "ایگور پوستونسکی",
     "name_en": "Igor Postonjski",
@@ -1280,14 +1272,6 @@
     "notes": "Initial 2025-26 Aluminium Arak season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
   },
   {
-    "player_id": "P00000161",
-    "name_fa": "مهرشاد اسدی",
-    "name_en": "Mehrshad Asadi",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
     "player_id": "P00000162",
     "name_fa": "محمدرضا خالدآبادی",
     "name_en": "Mohammadreza Khaledabadi",
@@ -1296,153 +1280,9 @@
     "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
   },
   {
-    "player_id": "P00000163",
-    "name_fa": "ابراهیم مرادی",
-    "name_en": "Ebrahim Moradi",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
     "player_id": "P00000164",
     "name_fa": "محمد نژاد مهدی",
     "name_en": "Mohammad Nejadmahdi",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000165",
-    "name_fa": "محمدرضا رضایی",
-    "name_en": "Mohammadreza Rezaei",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000166",
-    "name_fa": "امیر طاهر",
-    "name_en": "Amir Taher",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000167",
-    "name_fa": "امیرمحمد محکم‌کار",
-    "name_en": "Amirmohammad Mohkamkar",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000168",
-    "name_fa": "محمدماهان کیانی",
-    "name_en": "Mohammad Mahan Kiani",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000169",
-    "name_fa": "مهرداد آقامحمدی",
-    "name_en": "Mehrdad Aghamohammadi",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000170",
-    "name_fa": "علی جلوخانی نیارکی",
-    "name_en": "Ali Jelokhani Niaraki",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000171",
-    "name_fa": "امیررضا کرمی",
-    "name_en": "Amirreza Karami",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000172",
-    "name_fa": "صابر حردانی",
-    "name_en": "Saber Hardani",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000173",
-    "name_fa": "سینا معزمی‌تبار",
-    "name_en": "Sina Moazemitabar",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000174",
-    "name_fa": "احمد نصیری",
-    "name_en": "Ahmad Nasiri",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000175",
-    "name_fa": "رضا فزونی",
-    "name_en": "Reza Fazooni",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000176",
-    "name_fa": "کیانوش معظمی‌گودرزی",
-    "name_en": "Kianoush Moazami Goudarzi",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000177",
-    "name_fa": "مهدی ممیزاده",
-    "name_en": "Mehdi Mamizadeh",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000178",
-    "name_fa": "محمدمهدی منصوری",
-    "name_en": "Mohammadmehdi Mansouri",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000179",
-    "name_fa": "محمد میلاد سورگی",
-    "name_en": "Mohammad Milad Sourgi",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000180",
-    "name_fa": "آرمین ابراهیمی",
-    "name_en": "Armin Ebrahimi",
-    "aliases": [],
-    "status": "partially_verified",
-    "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
-  },
-  {
-    "player_id": "P00000181",
-    "name_fa": "آهورا زند",
-    "name_en": "Ahoora Zand",
     "aliases": [],
     "status": "partially_verified",
     "notes": "Initial 2025-26 Shams Azar season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
@@ -1574,5 +1414,37 @@
     "aliases": [],
     "status": "partially_verified",
     "notes": "Initial 2025-26 Mes Rafsanjan season roster/player entry. Persian spelling normalized; exact season participation and other details may be refined."
+  },
+  {
+    "player_id": "P00000198",
+    "name_fa": "محمدرضا محمدی",
+    "name_en": "Mohammadreza Mohammadi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Shams Azar squad entry based on Tribuna's season-specific roster page; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000199",
+    "name_fa": "محمدحسین خدابخشی",
+    "name_en": "Mohammadhossein Khodabakhshi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Shams Azar squad entry based on Tribuna's season-specific roster page; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000200",
+    "name_fa": "علیرضا جعفرپور",
+    "name_en": "Alireza Jafarpour",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Shams Azar squad entry based on Tribuna's season-specific roster page; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000201",
+    "name_fa": "بهنام برزای",
+    "name_en": "Behnam Barzay",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Shams Azar squad entry based on Tribuna's season-specific roster page; Persian spelling normalized."
   }
 ]

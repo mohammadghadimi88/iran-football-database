@@ -206,5 +206,237 @@
     "aliases": [],
     "status": "partially_verified",
     "notes": "Persian-script name normalized; confirm against a primary Persian-language club/Federation source. Player-season inclusion and statistics transcribed from the FBref player profile for the 2025-26 Persian Gulf Pro League."
+  },
+  {
+    "player_id": "P00000027",
+    "name_fa": "علیرضا بیرانوند",
+    "name_en": "Alireza Beiranvand",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000028",
+    "name_fa": "مارکو یوهانسون",
+    "name_en": "Marko Johansson",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000029",
+    "name_fa": "ادیب زارعی",
+    "name_en": "Adib Zarei",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000030",
+    "name_fa": "عرفان نجاری",
+    "name_en": "Erfan Najari",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000031",
+    "name_fa": "مهدی شیری",
+    "name_en": "Mehdi Shiri",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000032",
+    "name_fa": "شجاع خلیل‌زاده",
+    "name_en": "Shoja Khalilzadeh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000033",
+    "name_fa": "الکساندر سدلر",
+    "name_en": "Aleksandar Sedlar",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000034",
+    "name_fa": "میلاد کر",
+    "name_en": "Milad Kor",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000035",
+    "name_fa": "دانیال اسماعیلی‌فر",
+    "name_en": "Danial Esmaeilifar",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000036",
+    "name_fa": "سعید کریم‌آذر",
+    "name_en": "Saeed Karimazar",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000037",
+    "name_fa": "صادق محرمی",
+    "name_en": "Sadegh Moharrami",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000038",
+    "name_fa": "محمد نادری",
+    "name_en": "Mohammad Naderi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000039",
+    "name_fa": "فرشاد فرجی",
+    "name_en": "Farshad Faraji",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000040",
+    "name_fa": "عرفان درویشعالی",
+    "name_en": "Erfan Darvishaali",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000041",
+    "name_fa": "سید مهدی حسینی",
+    "name_en": "Seyed Mehdi Hosseini",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000042",
+    "name_fa": "ایگور پوستونسکی",
+    "name_en": "Igor Postonjski",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000043",
+    "name_fa": "تیبور هالیلوویچ",
+    "name_en": "Tibor Halilović",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000044",
+    "name_fa": "اودیلژون خامروبکوف",
+    "name_en": "Odildzhon Khamrobekov",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000045",
+    "name_fa": "رگی لوژکا",
+    "name_en": "Regi Lushkja",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000046",
+    "name_fa": "مهدی ترابی",
+    "name_en": "Mehdi Torabi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000047",
+    "name_fa": "تومیسلاو اشترکالی",
+    "name_en": "Tomislav Štrkalj",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000048",
+    "name_fa": "مهدی هاشم‌نژاد",
+    "name_en": "Mehdi Hashemnejad",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000049",
+    "name_fa": "دوماگوی دروژدک",
+    "name_en": "Domagoj Drožđek",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000050",
+    "name_fa": "امیرعلی خرمی",
+    "name_en": "Amirali Khorrami",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000051",
+    "name_fa": "مهرداد محمدی",
+    "name_en": "Mehrdad Mohammadi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000052",
+    "name_fa": "شاهین شجاعی",
+    "name_en": "Shahin Shojaei",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000053",
+    "name_fa": "مسعود زائر کاظمین",
+    "name_en": "Masoud Zayer Kazemayn",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000054",
+    "name_fa": "امیررضا جدی",
+    "name_en": "Amirreza Jeddi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
+  },
+  {
+    "player_id": "P00000055",
+    "name_fa": "امیرحسین حسین‌زاده",
+    "name_en": "Amirhossein Hosseinzadeh",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Name and broad position transcribed from the 2025-26 Tractor season squad list; Persian spelling is a normalized transliteration and may be refined later."
   }
 ]

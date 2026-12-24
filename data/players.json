@@ -1808,5 +1808,125 @@
     "aliases": [],
     "status": "partially_verified",
     "notes": "Initial 2025-26 Fajr Sepasi season roster entry; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000246",
+    "name_fa": "دانیال ایری",
+    "name_en": "Danial Eiri",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Malavan player identity from season-specific roster source; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000247",
+    "name_fa": "محمد پاپی",
+    "name_en": "Mohammad Papi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Malavan player identity from season-specific roster source; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000248",
+    "name_fa": "حسین صادقی",
+    "name_en": "Hossein Sadeghi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Malavan player identity from season-specific roster source; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000249",
+    "name_fa": "احمد گوهری",
+    "name_en": "Ahmad Gohari",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Paykan player identity from season-specific roster source; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000250",
+    "name_fa": "محمدرضا فلاحیان",
+    "name_en": "Mohammad Reza Fallahian",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan player identity from season-specific roster source; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000251",
+    "name_fa": "میثم دراغی",
+    "name_en": "Meysam Doraghi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan player identity from season-specific roster source; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000252",
+    "name_fa": "حمید بوحمدان",
+    "name_en": "Hamid Bouhamdan",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan player identity from season-specific roster source; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000253",
+    "name_fa": "امین حیدری",
+    "name_en": "Amin Heydari",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan player identity from season-specific roster source; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000254",
+    "name_fa": "امیرعلی صادقی",
+    "name_en": "Amir Ali Sadeghi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan player identity from season-specific roster source; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000255",
+    "name_fa": "جواد زرگانی",
+    "name_en": "Javad Zergani",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan player identity from season-specific roster source; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000256",
+    "name_fa": "حجت احمدی",
+    "name_en": "Hojjat Ahmadi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan player identity from season-specific roster source; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000257",
+    "name_fa": "پوریا بالی‌لاشک",
+    "name_en": "Pouria Bali Lashak",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan player identity from season-specific roster source; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000258",
+    "name_fa": "امیرمحمد سیمانپور شیجانی",
+    "name_en": "Amirmohamad Simanpour Sheyjani",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan player identity from season-specific roster source; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000259",
+    "name_fa": "حسین درویشی",
+    "name_en": "Hossein Darvishi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan player identity from season-specific roster source; Persian spelling normalized."
+  },
+  {
+    "player_id": "P00000260",
+    "name_fa": "محمدمهدی قنبری",
+    "name_en": "Mohammad Mehdi Ghanbari",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Initial 2025-26 Esteghlal Khuzestan player identity from season-specific roster source; Persian spelling normalized."
   }
 ]

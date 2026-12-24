@@ -6,7 +6,7 @@
   "competition_name": "Persian Gulf Pro League",
   "roster_basis": "Initial season-specific roster/player list compiled from the sources listed per player. Coverage is partial where source previews expose only part of the squad.",
   "roster_status": "initial_compiled_partial",
-  "player_count": 5,
+  "player_count": 7,
   "players": [
     {
       "player_id": "P00000146",
@@ -33,18 +33,19 @@
       "name_en": "Alireza Rezaei",
       "position_group": "GK",
       "shirt_number": null,
-      "league_appearances": null,
-      "starts": null,
-      "minutes": null,
+      "league_appearances": 5,
+      "starts": 5,
+      "minutes": 450,
       "goals": null,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FBREF-FAJR-2025-26"
+        "SRC-FBREF-FAJR-2025-26",
+        "SRC-FBREF-FAJR-STATS"
       ],
-      "notes": "Listed in season-specific squad source; league appearance not established by the available source preview."
+      "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
     },
     {
       "player_id": "P00000243",
@@ -102,6 +103,44 @@
         "SRC-FBREF-FAJR-2025-26"
       ],
       "notes": "Competition-specific statistics transcribed from the 2025-26 FBref season page."
+    },
+    {
+      "player_id": "P00000271",
+      "name_fa": "محمود مطلق‌زاده",
+      "name_en": "Mahmoud Motlaghzadeh",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 21,
+      "starts": 20,
+      "minutes": 1762,
+      "goals": 1,
+      "assists": 0,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-FAJR-STATS"
+      ],
+      "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
+    },
+    {
+      "player_id": "P00000272",
+      "name_fa": "مسعود ریگی",
+      "name_en": "Masoud Rigi",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 23,
+      "starts": 20,
+      "minutes": 1756,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-FAJR-STATS"
+      ],
+      "notes": "Competition-specific FBref 2025-26 table. Fields not visible in the retrieved excerpt remain null."
     }
   ],
   "notes": [

@@ -1684,5 +1684,20 @@
       "team_record"
     ],
     "notes": "FBref reports Ahmad Gohari 14 MP, 14 starts, 1,260 minutes, 17 goals conceded, 5 clean sheets; 3 W, 5 D, 6 L."
+  },
+  {
+    "source_id": "SRC-ALLFOOTBALL-SEPAHAN-SQUAD-2026-27",
+    "publisher": "All Football (Dongqiudi)",
+    "title": "Sepahan squad statistics 2026/27",
+    "url": "https://m.dongqiudi.com/en/squad/50000978-27947",
+    "source_type": "club_squad_player_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "appearances",
+      "starts",
+      "goals",
+      "assists"
+    ],
+    "notes": "Squad table gives appearance, start, substitute, goal and assist counts; minutes are not displayed in the accessible table."
   }
 ]

@@ -74,7 +74,7 @@
     <section id="draft-screen" class="hidden">
       <div class="section-head draft-heading">
         <div><div class="eyebrow"><span></span> مرحله انتخاب بازیکنان</div><h2>یازده نفر را انتخاب کن</h2><p id="draft-subtitle">از بازیکنان ثبت‌شده در ترکیب تاریخی تیم قرعه انتخاب کن.</p></div>
-        <button class="btn btn-ghost btn-small" id="quit-draft">خروج</button>
+        <div class="draft-controls"><button class="btn btn-ghost btn-small" id="undo-pick">بازگشت یک انتخاب</button><button class="btn btn-ghost btn-small" id="quit-draft">بازگشت به قرعه</button></div>
       </div>
       <div class="draft-layout">
         <div class="pitch-panel">
@@ -93,7 +93,7 @@
             <button class="filter" data-filter="all">همه بازیکنان</button>
           </div>
           <div class="roster-list" id="roster-list"></div>
-          <div class="roster-foot">بازیکن انتخاب‌شده دیگر قابل انتخاب مجدد نیست.</div>
+          <div class="roster-foot">هر بازیکن فقط یک‌بار انتخاب می‌شود. برای تعویض، جایگاه پرشده را لمس کن؛ برای لغو آخرین انتخاب از دکمه بازگشت استفاده کن.</div>
         </div>
       </div>
     </section>

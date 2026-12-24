@@ -101,7 +101,8 @@
       const apps=p.league_appearances;
       const stats=apps===null||apps===undefined?"آمار حضور ثبت نشده":faDigits(apps)+" بازی";
       const goalText=p.goals===null||p.goals===undefined?"": " · "+faDigits(p.goals)+" گل";
-      return '<button class="player-card" data-player="'+escapeHtml(p.player_id)+'"><span class="player-avatar">'+escapeHtml(initials(p.name_fa))+'</span><span class="player-info"><strong>'+escapeHtml(p.name_fa)+'</strong><small>'+posName(p.position_group)+' · '+stats+goalText+'</small></span><span class="player-stat">انتخاب <b>＋</b></span></button>';
+      const eligible=slot&&isEligible(p,slot);
+      return '<button class="player-card" data-player="'+escapeHtml(p.player_id)+'" '+(eligible?'':'disabled title="این بازیکن برای پست فعلی مناسب نیست"')+'><span class="player-avatar">'+escapeHtml(initials(p.name_fa))+'</span><span class="player-info"><strong>'+escapeHtml(p.name_fa)+'</strong><small>'+posName(p.position_group)+' · '+stats+goalText+'</small></span><span class="player-stat">انتخاب <b>＋</b></span></button>';
     }).join(""):'<div class="empty-roster">'+(state.filter==="required"?"بازیکن واجد شرایط دیگری برای این پست در فهرست موجود نیست.":"بازیکن انتخاب‌نشده‌ای باقی نمانده است.")+'</div>';
     $("position-filters").querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.dataset.filter===state.filter));
   }

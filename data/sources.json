@@ -865,5 +865,81 @@
       "transfers"
     ],
     "notes": "Season page states 29 players used in 23 league matches; player list includes appearances, goals and assists. Some displayed minutes/goal/assist values are all-competition totals, but this season page lists one competition. Use as provisional season statistics."
+  },
+  {
+    "source_id": "SRC-FUSSBALLEUROPA-FAJR-2025-26",
+    "publisher": "Fussball Europa",
+    "title": "Fajr Sepasi 2025/26 squad and player appearances",
+    "url": "https://www.fussballeuropa.com/team/fajr-sepasi/2025-26",
+    "source_type": "season_squad_and_player_stats",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_roster",
+      "player_identity",
+      "positions",
+      "appearances",
+      "goals",
+      "assists",
+      "minutes",
+      "transfers"
+    ],
+    "notes": "Season-specific page states one competition and gives players used, appearances and available goals/assists. Stats are provisional and source-specific."
+  },
+  {
+    "source_id": "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26",
+    "publisher": "Fussball Europa",
+    "title": "Zob Ahan 2025/26 squad and player appearances",
+    "url": "https://www.fussballeuropa.com/team/zob-ahan/2025-26",
+    "source_type": "season_squad_and_player_stats",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_roster",
+      "player_identity",
+      "positions",
+      "appearances",
+      "goals",
+      "assists",
+      "minutes",
+      "transfers"
+    ],
+    "notes": "Season-specific page states one competition and gives players used, appearances and available goals/assists. Stats are provisional and source-specific."
+  },
+  {
+    "source_id": "SRC-FUSSBALLEUROPA-MALAVAN-2025-26",
+    "publisher": "Fussball Europa",
+    "title": "Malavan 2025/26 squad and player appearances",
+    "url": "https://www.fussballeuropa.com/team/malavan/2025-26",
+    "source_type": "season_squad_and_player_stats",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_roster",
+      "player_identity",
+      "positions",
+      "appearances",
+      "goals",
+      "assists",
+      "minutes",
+      "transfers"
+    ],
+    "notes": "Season-specific page states one competition and gives players used, appearances and available goals/assists. Stats are provisional and source-specific."
+  },
+  {
+    "source_id": "SRC-FUSSBALLEUROPA-CHADOR-2025-26",
+    "publisher": "Fussball Europa",
+    "title": "Chadormalou Ardakan 2025/26 squad and player appearances",
+    "url": "https://www.fussballeuropa.com/team/chadormalu/2025-26",
+    "source_type": "season_squad_and_player_stats",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_roster",
+      "player_identity",
+      "positions",
+      "appearances",
+      "goals",
+      "assists",
+      "minutes",
+      "transfers"
+    ],
+    "notes": "Season-specific page states one competition and gives players used, appearances and available goals/assists. Stats are provisional and source-specific."
   }
 ]

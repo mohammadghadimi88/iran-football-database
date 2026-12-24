@@ -2305,8 +2305,8 @@
     "club_id": "CL025",
     "competition_name": "Persian Gulf Pro League",
     "appearances": 21,
-    "starts": null,
-    "minutes": null,
+    "starts": 21,
+    "minutes": 1822,
     "goals": 3,
     "assists": null,
     "primary_position": "DF",
@@ -2315,9 +2315,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-NFT-SEPAHAN-2025-26"
+      "SRC-NFT-SEPAHAN-2025-26",
+      "SRC-FBREF-SEPAHAN-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 21 appearances, 3 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League: 21 apps, 21 starts, 1822 minutes."
   },
   {
     "record_id": "PSR-S1404-CL025-P00000063",
@@ -2326,8 +2327,8 @@
     "club_id": "CL025",
     "competition_name": "Persian Gulf Pro League",
     "appearances": 21,
-    "starts": null,
-    "minutes": null,
+    "starts": 21,
+    "minutes": 1844,
     "goals": 1,
     "assists": null,
     "primary_position": "DF",
@@ -2336,9 +2337,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-NFT-SEPAHAN-2025-26"
+      "SRC-NFT-SEPAHAN-2025-26",
+      "SRC-FBREF-SEPAHAN-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 21 appearances, 1 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League: 21 apps, 21 starts, 1844 minutes."
   },
   {
     "record_id": "PSR-S1404-CL025-P00000064",
@@ -2347,19 +2349,20 @@
     "club_id": "CL025",
     "competition_name": "Persian Gulf Pro League",
     "appearances": 20,
-    "starts": null,
-    "minutes": null,
+    "starts": 20,
+    "minutes": 1791,
     "goals": 1,
-    "assists": null,
+    "assists": 1,
     "primary_position": "DF",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-NFT-SEPAHAN-2025-26"
+      "SRC-NFT-SEPAHAN-2025-26",
+      "SRC-FBREF-PLAYER-ARIAYOUSEFI-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 20 appearances, 1 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League: 20 apps, 20 starts, 1791 minutes, 1 goals, 1 assists."
   },
   {
     "record_id": "PSR-S1404-CL025-P00000065",
@@ -2371,7 +2374,7 @@
     "starts": 13,
     "minutes": 1183,
     "goals": 2,
-    "assists": null,
+    "assists": 0,
     "primary_position": "DF",
     "secondary_positions": [],
     "rating": null,
@@ -2381,7 +2384,7 @@
       "SRC-NFT-SEPAHAN-2025-26",
       "SRC-FBREF-PLAYER-HAZBAVI-2025-26"
     ],
-    "notes": "FBref individual 2025-26 Persian Gulf Pro League row: 17 apps, 13 starts, 1183 minutes; league-only."
+    "notes": "FBref 2025-26 Persian Gulf Pro League: 17 apps, 13 starts, 1183 minutes, 2 goals, 0 assists."
   },
   {
     "record_id": "PSR-S1404-CL025-P00000067",
@@ -2411,8 +2414,8 @@
     "club_id": "CL025",
     "competition_name": "Persian Gulf Pro League",
     "appearances": 4,
-    "starts": null,
-    "minutes": null,
+    "starts": 3,
+    "minutes": 214,
     "goals": 0,
     "assists": null,
     "primary_position": "DF",
@@ -2421,9 +2424,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-NFT-SEPAHAN-2025-26"
+      "SRC-NFT-SEPAHAN-2025-26",
+      "SRC-FBREF-PLAYER-VAHDAT-KHANONOV-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 4 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League: 4 apps, 3 starts, 214 minutes."
   },
   {
     "record_id": "PSR-S1404-CL025-P00000069",

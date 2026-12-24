@@ -33,3 +33,35 @@ Do not silently merge these totals. The previous league table is retained provis
 - Verify Persian-script names.
 - Add position detail and any registered-but-no-appearance players only with season-specific evidence.
 - Do not assign player ratings until a defensible position-aware method is established.
+
+
+## Audit update — additional players found (24 December 2026)
+
+A comparison of the existing 21-player database batch against FBref player-specific season profiles and the competition-split squad statistics identifies five additional Esteghlal players with reported Persian Gulf Pro League appearances:
+
+| Player | Apps | Starts | Minutes | Goals | Assists |
+|---|---:|---:|---:|---:|---:|
+| Armin Sohrabian | 5 | 4 | 348 | 0 | 0 |
+| Mohammadreza Azadi | 15 | 4 | 443 | 0 | 0 |
+| Duckens Nazon | 10 | 4 | 429 | 1 | 1 |
+| Aref Aghasi | 5 | 4 | 327 | 0 | 0 |
+| Ramin Rezaeian (Esteghlal spell only) | 7 | 4 | 401 | 1 | 1 |
+
+Each has a dedicated FBref player-profile source record in `data/sources.json`. Ramin Rezaeian's 2025-26 season also includes a separate Foolad spell; only his Esteghlal spell is recorded in this CL004 record.
+
+The five player records are marked `partially_verified`, not fully verified. Their Persian spellings still need primary Persian-language corroboration, and player-level figures should be checked against match reports where possible.
+
+## Reconciliation status
+
+- Database roster now contains 26 players with reported league appearances (21 previous + 5 newly identified).
+- FBref's season roster/statistics output shows 26 players with positive league appearances and additional players with zero appearances.
+- All Football states 28 players appeared in the league. The public page preview is incomplete, and its two-player difference from FBref has not been resolved.
+- Abolfazl Zoleikhaei is a concrete discrepancy: All Football's visible preview lists one appearance, while FBref's 2025-26 roster/profile output shows zero; FootyStats reports one appearance. He is therefore not added as an appearance record pending match-level verification.
+- The club-level record discrepancy (FBref 10W-9D-3L, 27-17 vs All Football/PersianLeague 11W-8D-3L, 29-16) remains unresolved.
+
+## Next verification tasks
+
+1. Reconcile all 22 Esteghlal league fixtures against match sheets and player appearances.
+2. Resolve the 28 (All Football) versus 26 (FBref) player count, starting with Zoleikhaei and any other players shown in the full All Football line-up data.
+3. Verify Persian spellings from club, league, federation, or reputable Persian-language reporting.
+4. Do not mark the club roster complete or team totals verified until these checks are finished.

@@ -45,3 +45,6 @@ The repository is initialized. The club list is a user-provided starting registr
 ## License
 
 To be decided before public redistribution of collected data. Source facts, compilations, and third-party content may have different rights.
+
+
+Latest 2025–26 working coverage: 476 club-roster entries, 453 master player identities, 391 player-season records and 84 registered sources. See `research/S1404-05/remaining-clubs-initial-rosters.md` for club-level counts and validation.

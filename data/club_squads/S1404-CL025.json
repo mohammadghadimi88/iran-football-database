@@ -204,8 +204,8 @@
       "position_group": "DF",
       "shirt_number": 55,
       "league_appearances": 17,
-      "starts": null,
-      "minutes": null,
+      "starts": 13,
+      "minutes": 1183,
       "goals": 2,
       "assists": null,
       "rating": null,
@@ -214,9 +214,10 @@
       "source_ids": [
         "SRC-NFT-SEPAHAN-2025-26",
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
-        "SRC-ZEROZERO-SEPAHAN-2025-26"
+        "SRC-ZEROZERO-SEPAHAN-2025-26",
+        "SRC-FBREF-PLAYER-HAZBAVI-2025-26"
       ],
-      "notes": "2025-26 competition-specific player statistics: 17 appearances, 2 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref individual 2025-26 Persian Gulf Pro League row: 17 apps, 13 starts, 1183 minutes; league-only."
     },
     {
       "player_id": "P00000066",
@@ -413,9 +414,9 @@
       "name_en": "Mohammad Askari",
       "position_group": "MF",
       "shirt_number": 17,
-      "league_appearances": null,
-      "starts": null,
-      "minutes": null,
+      "league_appearances": 10,
+      "starts": 7,
+      "minutes": 572,
       "goals": null,
       "assists": null,
       "rating": null,
@@ -424,9 +425,10 @@
       "source_ids": [
         "SRC-NFT-SEPAHAN-2025-26",
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
-        "SRC-ZEROZERO-SEPAHAN-2025-26"
+        "SRC-ZEROZERO-SEPAHAN-2025-26",
+        "SRC-FBREF-PLAYER-ASKARI-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "FBref individual 2025-26 Persian Gulf Pro League row: 10 apps, 7 starts, 572 minutes; league-only."
     },
     {
       "player_id": "P00000076",
@@ -477,8 +479,8 @@
       "position_group": "MF",
       "shirt_number": 19,
       "league_appearances": 19,
-      "starts": null,
-      "minutes": null,
+      "starts": 9,
+      "minutes": 958,
       "goals": 0,
       "assists": null,
       "rating": null,
@@ -487,9 +489,10 @@
       "source_ids": [
         "SRC-NFT-SEPAHAN-2025-26",
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
-        "SRC-ZEROZERO-SEPAHAN-2025-26"
+        "SRC-ZEROZERO-SEPAHAN-2025-26",
+        "SRC-FBREF-PLAYER-NOORAFKAN-2025-26"
       ],
-      "notes": "2025-26 competition-specific player statistics: 19 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref individual 2025-26 Persian Gulf Pro League row: 19 apps, 9 starts, 958 minutes; league-only."
     },
     {
       "player_id": "P00000079",
@@ -645,19 +648,20 @@
       "position_group": "FW",
       "shirt_number": 9,
       "league_appearances": 16,
-      "starts": null,
-      "minutes": null,
+      "starts": 8,
+      "minutes": 707,
       "goals": 2,
-      "assists": null,
+      "assists": 2,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-NFT-SEPAHAN-2025-26",
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
-        "SRC-ZEROZERO-SEPAHAN-2025-26"
+        "SRC-ZEROZERO-SEPAHAN-2025-26",
+        "SRC-FBREF-PLAYER-KAVEH-REZAEI-2025-26"
       ],
-      "notes": "2025-26 competition-specific player statistics: 16 appearances, 2 goals. Starts, minutes and assists are not available in this source excerpt."
+      "notes": "FBref individual 2025-26 Persian Gulf Pro League row: 16 apps, 8 starts, 707 minutes, 2 goals, 2 assists; league-only."
     },
     {
       "player_id": "P00000087",
@@ -728,20 +732,21 @@
       "name_en": "Mohammadmehdi Lotfi",
       "position_group": "FW",
       "shirt_number": 79,
-      "league_appearances": null,
-      "starts": null,
-      "minutes": null,
-      "goals": null,
-      "assists": null,
+      "league_appearances": 21,
+      "starts": 20,
+      "minutes": 1546,
+      "goals": 1,
+      "assists": 2,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-NFT-SEPAHAN-2025-26",
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
-        "SRC-ZEROZERO-SEPAHAN-2025-26"
+        "SRC-ZEROZERO-SEPAHAN-2025-26",
+        "SRC-FBREF-PLAYER-LOTFI-2025-26"
       ],
-      "notes": "Roster inclusion only; do not infer Persian Gulf Pro League appearances from registration. Some entries may be registered squad members without a league appearance."
+      "notes": "FBref individual 2025-26 Persian Gulf Pro League row: 21 apps, 20 starts, 1546 minutes, 1 goals, 2 assists; league-only."
     },
     {
       "player_id": "P00000091",

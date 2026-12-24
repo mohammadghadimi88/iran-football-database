@@ -9168,17 +9168,18 @@
     "appearances": null,
     "starts": null,
     "minutes": null,
-    "goals": null,
-    "assists": null,
+    "goals": 6,
+    "assists": 1,
     "primary_position": "FW",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-PL-IPL-2026-27-ROSTERS"
+      "SRC-PL-IPL-2026-27-ROSTERS",
+      "SRC-XGOALSPRO-IPL-2026-27-PLAYER-STATS"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "xGoalsPro player table updated 2026-12-22 reports 9 league appearances, 6 goals and 1 assist for Aref Rostami (Esteghlal Khuzestan). Appearances not copied because other feeds may count matches differently; goals/assists remain source-attributed."
   },
   {
     "record_id": "PSR-S1405-CL006-P00000490",
@@ -9428,7 +9429,7 @@
     "starts": null,
     "minutes": 990,
     "goals": 6,
-    "assists": null,
+    "assists": 3,
     "primary_position": "FW",
     "secondary_positions": [],
     "rating": null,
@@ -9437,9 +9438,10 @@
     "source_ids": [
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-FBREF-ALI-ALIPOUR-2026-27",
-      "SRC-FOOTBALLTRANSFERS-IPL-2026-27-PLAYER-LEADERBOARD"
+      "SRC-FOOTBALLTRANSFERS-IPL-2026-27-PLAYER-LEADERBOARD",
+      "SRC-XGOALSPRO-IPL-2026-27-PLAYER-STATS"
     ],
-    "notes": "FootballTransfers league leaderboard updated after matchday 16 (2026-12-19) lists Ali Alipour with 6 goals. FBref player profile had a conflicting earlier snapshot (3 goals); current leaderboard value is stored with explicit source and conflict note. Assists not reported in this leaderboard row."
+    "notes": "Goals: 6 from FootballTransfers leaderboard updated after matchday 16 (2026-12-19). Assists: 3 and 9 matches shown by xGoalsPro updated 2026-12-22. Playing-time conflict remains: FBref earlier snapshot 11 apps/990 min, while NoFluffPicks reports 14 apps/972 min; retained FBref playing time pending reconciliation. Do not treat sources as one synchronized snapshot."
   },
   {
     "record_id": "PSR-S1405-CL014-P00000494",
@@ -9502,9 +9504,10 @@
     "source_ids": [
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-FBREF-PERSEPOLIS-2026-27",
-      "SRC-FOOTBALLTRANSFERS-IPL-2026-27-PLAYER-LEADERBOARD"
+      "SRC-FOOTBALLTRANSFERS-IPL-2026-27-PLAYER-LEADERBOARD",
+      "SRC-XGOALSPRO-IPL-2026-27-PLAYER-STATS"
     ],
-    "notes": "FootballTransfers league leaderboard updated after matchday 16 (2026-12-19) lists Mohammadmehdi Mohebi with 4 goals and 4 assists. Values are season-to-date totals; appearances/minutes remain unfilled."
+    "notes": "FootballTransfers leaderboard updated after matchday 16 (2026-12-19) lists 4 goals and 4 assists. xGoalsPro updated 2026-12-22 independently reports 9 appearances, 4 goals and 4 assists. Retained existing FBref playing time (16 apps, 16 starts, 1,440 min) as a separate source snapshot; do not assume snapshots are synchronized."
   },
   {
     "record_id": "PSR-S1405-CL016-P00000249",
@@ -10650,7 +10653,7 @@
     "starts": null,
     "minutes": null,
     "goals": 5,
-    "assists": null,
+    "assists": 3,
     "primary_position": "DF",
     "secondary_positions": [],
     "rating": null,
@@ -10658,9 +10661,10 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-PL-IPL-2026-27-ROSTERS",
-      "SRC-FOOTBALLTRANSFERS-IPL-2026-27-PLAYER-LEADERBOARD"
+      "SRC-FOOTBALLTRANSFERS-IPL-2026-27-PLAYER-LEADERBOARD",
+      "SRC-XGOALSPRO-IPL-2026-27-PLAYER-STATS"
     ],
-    "notes": "FootballTransfers league leaderboard updated after matchday 16 (2026-12-19) lists Ehsan Hajsafi with 5 goals. Assists not provided in the leaderboard row."
+    "notes": "FootballTransfers leaderboard updated after matchday 16 (2026-12-19) lists 5 goals. xGoalsPro updated 2026-12-22 reports 10 league appearances, 5 goals and 3 assists. A prior FBref snapshot showed 3 goals; goals remain attributed to the later leaderboard. Starts/minutes not imported."
   },
   {
     "record_id": "PSR-S1405-CL025-P00000516",

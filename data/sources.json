@@ -694,5 +694,23 @@
       "positions"
     ],
     "notes": "Wider squad preview."
+  },
+  {
+    "source_id": "SRC-FBREF-SHAMSAZAR-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Shams Azar Qazvin Stats",
+    "url": "https://fbref.com/en/squads/0a2f5c93/2025-2026/Shams-Azar-Qazvin-Stats",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "Search preview exposes Houman Rabizadeh (23 MP, 23 starts, 2,070 minutes, 7 goals) and Ali Reza Jafarpour (23 MP, 23 starts, 2,070 minutes)."
   }
 ]

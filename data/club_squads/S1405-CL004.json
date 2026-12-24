@@ -1,0 +1,525 @@
+{
+  "season_id": "S1405",
+  "club_id": "CL004",
+  "club_name_fa": "استقلال",
+  "club_name_en": "Esteghlal",
+  "competition_name": "Persian Gulf Pro League",
+  "roster_basis": "Partial current-season squad list from PersianLeague 2026-27 club/player pages. Only positions explicitly exposed by the source are populated; stats and ratings remain null.",
+  "roster_status": "initial_compiled_partial",
+  "player_count": 27,
+  "players": [
+    {
+      "player_id": "P00000019",
+      "name_fa": "ابوالفضل زمانی",
+      "name_en": "Abolfazl Zamani",
+      "position_group": "MF",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000491",
+      "name_fa": "Alireza Kooshki",
+      "name_en": "Alireza Kooshki",
+      "position_group": null,
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list confirms player association; position and statistics not exposed in captured source preview."
+    },
+    {
+      "player_id": "P00000492",
+      "name_fa": "Amir Mohammad Razaghinia",
+      "name_en": "Amir Mohammad Razaghinia",
+      "position_group": "MF",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000493",
+      "name_fa": "Antonio Adán Garrido",
+      "name_en": "Antonio Adán Garrido",
+      "position_group": "GK",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000025",
+      "name_fa": "عارف آقاسی",
+      "name_en": "Aref Aghasi",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000018",
+      "name_fa": "عارف غلامی",
+      "name_en": "Aref Gholami",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000022",
+      "name_fa": "آرمین سهرابیان",
+      "name_en": "Armin Sohrabian",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000494",
+      "name_fa": "Arya Hosseini Fard",
+      "name_en": "Arya Hosseini Fard",
+      "position_group": null,
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list confirms player association; position and statistics not exposed in captured source preview."
+    },
+    {
+      "player_id": "P00000015",
+      "name_fa": "دیدیه اندونگ",
+      "name_en": "Didier Ibrahim Ndong",
+      "position_group": "MF",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000495",
+      "name_fa": "Duckens Moïse Nazon",
+      "name_en": "Duckens Moïse Nazon",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000017",
+      "name_fa": "اسماعیل قلی‌زاده",
+      "name_en": "Esmaeil Gholizadeh",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000496",
+      "name_fa": "Habib Far Abbasi",
+      "name_en": "Habib Far Abbasi",
+      "position_group": "GK",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000497",
+      "name_fa": "Hossein Godarzi",
+      "name_en": "Hossein Godarzi",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000498",
+      "name_fa": "Jasir Fadil Asani",
+      "name_en": "Jasir Fadil Asani",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000014",
+      "name_fa": "مهران احمدی",
+      "name_en": "Mehran Ahmadi",
+      "position_group": null,
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list confirms player association; position and statistics not exposed in captured source preview."
+    },
+    {
+      "player_id": "P00000499",
+      "name_fa": "Mohammad Hossein Eslami",
+      "name_en": "Mohammad Hossein Eslami",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000023",
+      "name_fa": "محمدرضا آزادی",
+      "name_en": "Mohammadreza Azadi",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000020",
+      "name_fa": "موسی جنپو",
+      "name_en": "Moussa Djenepo",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000006",
+      "name_fa": "منیر الحدادی",
+      "name_en": "Munir El Haddadi",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000026",
+      "name_fa": "رامین رضاییان",
+      "name_en": "Ramin Rezaeian",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000500",
+      "name_fa": "Roozbeh Cheshmi",
+      "name_en": "Roozbeh Cheshmi",
+      "position_group": "MF",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000501",
+      "name_fa": "Rustamjon Ashurmatov",
+      "name_en": "Rustamjon Ashurmatov",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000502",
+      "name_fa": "Saeed Saharkhizan",
+      "name_en": "Saeed Saharkhizan",
+      "position_group": "FW",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000002",
+      "name_fa": "صالح حردانی",
+      "name_en": "Saleh Hardani",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000503",
+      "name_fa": "Saman Fallah Varnami",
+      "name_en": "Saman Fallah Varnami",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000504",
+      "name_fa": "Seyed Abolfazl Jalali Borani",
+      "name_en": "Seyed Abolfazl Jalali Borani",
+      "position_group": "DF",
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list; position as shown by source. Statistics not yet imported."
+    },
+    {
+      "player_id": "P00000505",
+      "name_fa": "Zargham Saadavi",
+      "name_en": "Zargham Saadavi",
+      "position_group": null,
+      "secondary_positions": [],
+      "league_appearances": null,
+      "starts": null,
+      "minutes": null,
+      "goals": null,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-PL-IPL-2026-27-ROSTERS"
+      ],
+      "notes": "Club squad list confirms player association; position and statistics not exposed in captured source preview."
+    }
+  ]
+}

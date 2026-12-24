@@ -8723,8 +8723,8 @@
     "season_id": "S1405",
     "club_id": "CL004",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 6,
-    "starts": 6,
+    "appearances": null,
+    "starts": null,
     "minutes": null,
     "goals": 0,
     "assists": 1,
@@ -8734,10 +8734,9 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-PL-IPL-2026-27-ROSTERS",
-      "SRC-ALLFOOTBALL-SEPAHAN-SQUAD-2026-27"
+      "SRC-PL-IPL-2026-27-ROSTERS"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported. All Football squad statistics retrieved 2026-12-25: Armin Sohrabian 6 appearances, 6 starts; reported goals 0, assists 1. Minutes not supplied in the accessible squad table; existing goals/assists retained where another source already records a different value."
+    "notes": "Current-season squad membership recorded; match statistics not yet imported. A third-party Sepahan squad page lists Armin Sohrabian, while the current roster associates this player ID with Esteghlal; club attribution is unresolved, so no statistics are imported."
   },
   {
     "record_id": "PSR-S1405-CL004-P00000482",

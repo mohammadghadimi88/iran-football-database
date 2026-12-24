@@ -691,5 +691,110 @@
       "SRC-FBREF-SHAMSAZAR-2025-26"
     ],
     "notes": "FBref 2025-26 standard statistics lists Ali Reza Jafarpour with 23 appearances, 23 starts and 2,070 minutes."
+  },
+  {
+    "record_id": "PSR-S1404-CL033-P00000146",
+    "player_id": "P00000146",
+    "season_id": "S1404",
+    "club_id": "CL033",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 18,
+    "starts": null,
+    "minutes": 1620,
+    "goals": null,
+    "assists": null,
+    "primary_position": "GK",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-FAJR-2025-26"
+    ],
+    "notes": "Competition-specific statistics transcribed from the 2025-26 FBref season page."
+  },
+  {
+    "record_id": "PSR-S1404-CL033-P00000244",
+    "player_id": "P00000244",
+    "season_id": "S1404",
+    "club_id": "CL033",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 21,
+    "starts": null,
+    "minutes": 1845,
+    "goals": 1,
+    "assists": 0,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-FAJR-2025-26"
+    ],
+    "notes": "Competition-specific statistics transcribed from the 2025-26 FBref season page."
+  },
+  {
+    "record_id": "PSR-S1404-CL033-P00000245",
+    "player_id": "P00000245",
+    "season_id": "S1404",
+    "club_id": "CL033",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 20,
+    "starts": null,
+    "minutes": 1634,
+    "goals": 3,
+    "assists": 1,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-FAJR-2025-26"
+    ],
+    "notes": "Competition-specific statistics transcribed from the 2025-26 FBref season page."
+  },
+  {
+    "record_id": "PSR-S1404-EXT002-P00000237",
+    "player_id": "P00000237",
+    "season_id": "S1404",
+    "club_id": "EXT002",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 21,
+    "starts": null,
+    "minutes": 1809,
+    "goals": 0,
+    "assists": 2,
+    "primary_position": "DF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-CHADOR-2025-26"
+    ],
+    "notes": "Competition-specific statistics transcribed from the 2025-26 FBref season page."
+  },
+  {
+    "record_id": "PSR-S1404-EXT002-P00000238",
+    "player_id": "P00000238",
+    "season_id": "S1404",
+    "club_id": "EXT002",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 19,
+    "starts": null,
+    "minutes": 1101,
+    "goals": 2,
+    "assists": 1,
+    "primary_position": "MF",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-CHADOR-2025-26"
+    ],
+    "notes": "Competition-specific statistics transcribed from the 2025-26 FBref season page."
   }
 ]

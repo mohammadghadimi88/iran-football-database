@@ -846,5 +846,24 @@
       "assists"
     ],
     "notes": "Competition-specific FBref standard/playing-time statistics. Only values visible in the retrieved table excerpt are populated."
+  },
+  {
+    "source_id": "SRC-FUSSBALLEUROPA-PAYKAN-2025-26",
+    "publisher": "Fussball Europa",
+    "title": "Paykan 2025/26 squad, player appearances, goals and assists",
+    "url": "https://www.fussballeuropa.com/team/paykan/2025-26",
+    "source_type": "season_squad_and_player_stats",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_roster",
+      "player_identity",
+      "positions",
+      "appearances",
+      "goals",
+      "assists",
+      "minutes",
+      "transfers"
+    ],
+    "notes": "Season page states 29 players used in 23 league matches; player list includes appearances, goals and assists. Some displayed minutes/goal/assist values are all-competition totals, but this season page lists one competition. Use as provisional season statistics."
   }
 ]

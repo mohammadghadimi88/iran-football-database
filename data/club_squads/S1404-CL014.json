@@ -1,0 +1,358 @@
+{
+  "season_id": "S1404",
+  "club_id": "CL014",
+  "club_name_fa": "پرسپولیس",
+  "club_name_en": "Persepolis",
+  "competition_name": "Persian Gulf Pro League",
+  "roster_basis": "Initial season-specific roster/player list compiled from the sources listed per player. Coverage is partial where source previews expose only part of the squad.",
+  "roster_status": "initial_compiled_partial",
+  "player_count": 17,
+  "players": [
+    {
+      "player_id": "P00000115",
+      "name_fa": "پیام نیازمند",
+      "name_en": "Payam Niazmand",
+      "position_group": "GK",
+      "shirt_number": null,
+      "league_appearances": 21,
+      "starts": null,
+      "minutes": null,
+      "goals": 0,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000116",
+      "name_fa": "میلاد محمدی",
+      "name_en": "Milad Mohammadi",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 20,
+      "starts": null,
+      "minutes": null,
+      "goals": 0,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000117",
+      "name_fa": "حسین کنعانی‌زادگان",
+      "name_en": "Hossein Kanaani",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 18,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000118",
+      "name_fa": "حسین ابرقویی",
+      "name_en": "Hossein Abarghouei",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 18,
+      "starts": null,
+      "minutes": null,
+      "goals": 0,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000119",
+      "name_fa": "مرتضی پورعلی‌گنجی",
+      "name_en": "Morteza Pouraliganji",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 13,
+      "starts": null,
+      "minutes": null,
+      "goals": 0,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000120",
+      "name_fa": "سرژ اوریه",
+      "name_en": "Serge Aurier",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 5,
+      "starts": null,
+      "minutes": null,
+      "goals": 0,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000121",
+      "name_fa": "دانیل گرا",
+      "name_en": "Daniel Gera",
+      "position_group": "DF",
+      "shirt_number": null,
+      "league_appearances": 5,
+      "starts": null,
+      "minutes": null,
+      "goals": 0,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000122",
+      "name_fa": "سروش رفیعی",
+      "name_en": "Soroush Rafiei",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 21,
+      "starts": null,
+      "minutes": null,
+      "goals": 3,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000123",
+      "name_fa": "اوستون اورونوف",
+      "name_en": "Oston Urunov",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 20,
+      "starts": null,
+      "minutes": null,
+      "goals": 3,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000124",
+      "name_fa": "محمد خدابنده‌لو",
+      "name_en": "Mohammad Khodabandelou",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 17,
+      "starts": null,
+      "minutes": null,
+      "goals": 0,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000125",
+      "name_fa": "مارکو باکیچ",
+      "name_en": "Marko Bakic",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 16,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000126",
+      "name_fa": "میلاد سرلک",
+      "name_en": "Milad Sarlak",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 14,
+      "starts": null,
+      "minutes": null,
+      "goals": 0,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000127",
+      "name_fa": "علی علیپور",
+      "name_en": "Ali Alipour",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 22,
+      "starts": null,
+      "minutes": null,
+      "goals": 6,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000128",
+      "name_fa": "امید عالیشاه",
+      "name_en": "Omid Alishah",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 15,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000129",
+      "name_fa": "تیوی بیفوما",
+      "name_en": "Thievy Bifouma",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 12,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000130",
+      "name_fa": "ایگور سرگیف",
+      "name_en": "Igor Sergeyev",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 6,
+      "starts": null,
+      "minutes": null,
+      "goals": 3,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    },
+    {
+      "player_id": "P00000131",
+      "name_fa": "امیرحسین محمودی",
+      "name_en": "Amirhossein Mahmoudi",
+      "position_group": "FW",
+      "shirt_number": null,
+      "league_appearances": 5,
+      "starts": null,
+      "minutes": null,
+      "goals": 1,
+      "assists": null,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-NFT-PERSEPOLIS-2025-26",
+        "SRC-FBREF-PERSEPOLIS-2025-26"
+      ],
+      "notes": "Competition-specific match and goal totals transcribed from National-Football-Teams/FBref search result; other statistics remain unfilled."
+    }
+  ],
+  "notes": [
+    "This is an initial partial roster, not a complete list of all registered players or all league appearances.",
+    "Where competition statistics were explicitly visible, appearances and goals were transcribed; unknown fields remain null.",
+    "Players listed only in a squad roster are not assumed to have appeared in the league.",
+    "Expand and correct these lists in later passes; do not block coverage of the remaining clubs."
+  ]
+}

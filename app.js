@@ -1,7 +1,7 @@
 (() => {
 "use strict";
 const $=id=>document.getElementById(id);
-const state={clubs:[],rows:[],squads:[],season:"S1405",club:null,formation:null,slots:[],lineup:[],pickClub:null,used:new Set(),matches:[],revealed:0,table:[]};
+const state={clubs:[],rows:[],squads:[],records:[],season:"S1405",club:null,formation:null,slots:[],lineup:[],pickClub:null,used:new Set(),matches:[],revealed:0,table:[]};
 const formations={"4-3-3":["GK","DF","DF","DF","DF","MF","MF","MF","FW","FW","FW"],"4-4-2":["GK","DF","DF","DF","DF","MF","MF","MF","MF","FW","FW"],"3-5-2":["GK","DF","DF","DF","MF","MF","MF","MF","MF","FW","FW"],"4-2-3-1":["GK","DF","DF","DF","DF","MF","MF","MF","MF","MF","FW"]};
 const fa=n=>String(n).replace(/\d/g,d=>"۰۱۲۳۴۵۶۷۸۹"[d]);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -9,18 +9,28 @@ const pos=p=>({GK:"دروازه‌بان",DF:"مدافع",MF:"هافبک",FW:"م
 const rand=a=>a[Math.floor(Math.random()*a.length)];
 const club=id=>state.clubs.find(c=>c.club_id===id);
 const squadFor=id=>state.squads.find(s=>s.club_id===id);
-const score=p=>{
- const apps=Number(p.league_appearances)||0, starts=Number(p.starts)||0, mins=Number(p.minutes)||apps*55, goals=Number(p.goals)||0, assists=Number(p.assists)||0;
- const attacking=p.position_group==="FW"?goals*2.1+assists*1.1:p.position_group==="MF"?goals*1.5+assists*1.3:goals*.5+assists*.4;
- return 42+Math.min(22,apps*.65)+Math.min(9,starts*.25)+Math.min(10,mins/180)+Math.min(14,attacking);
+const ratingInfo=p=>{
+ const prior=state.records.filter(r=>r.season_id==="S1404"&&r.player_id===p.player_id);
+ if(!prior.length)return {value:56,status:"provisional_no_previous_stats"};
+ const apps=prior.reduce((n,r)=>n+(Number(r.appearances)||0),0);
+ const starts=prior.reduce((n,r)=>n+(Number(r.starts)||0),0);
+ const mins=prior.reduce((n,r)=>n+(Number(r.minutes)||0),0);
+ const goals=prior.reduce((n,r)=>n+(Number(r.goals)||0),0);
+ const assists=prior.reduce((n,r)=>n+(Number(r.assists)||0),0);
+ if(!mins)return {value:56,status:"provisional_no_minutes"};
+ const role=p.position_group||prior[0].primary_position||"MF";
+ const base=52+Math.min(12,mins/1800*12)+Math.min(4,apps?starts/apps*4:0);
+ const contribution=role==="FW"?(goals+assists)*90/mins*5.5:role==="MF"?(goals+assists)*90/mins*4:role==="DF"?(goals+assists)*90/mins*2:0;
+ return {value:Math.round(Math.max(50,Math.min(82,base+Math.min(10,contribution)))),status:"estimated_from_S1404"};
 };
+const score=p=>ratingInfo(p).value;
 const show=id=>document.querySelectorAll(".screen").forEach(x=>x.hidden=x.id!==id);
 async function get(path){const r=await fetch("./"+path,{cache:"no-store"});if(!r.ok)throw Error(path+" دریافت نشد");return r.json();}
 async function init(){
  try{
  $("status").textContent="در حال بارگذاری داده‌ها…";
- const [clubs,rows,squads]=await Promise.all([get("data/clubs.json"),get("data/club_seasons.json"),get("data/season_squads_S1405.json")]);
- state.clubs=clubs;state.rows=rows.filter(x=>x.season_id==="S1405"&&x.participation_status==="confirmed");
+ const [clubs,rows,squads,records]=await Promise.all([get("data/clubs.json"),get("data/club_seasons.json"),get("data/season_squads_S1405.json"),get("data/player_season_records.json")]);
+ state.clubs=clubs;state.records=records;state.rows=rows.filter(x=>x.season_id==="S1405"&&x.participation_status==="confirmed");
  const allowed=new Set(state.rows.map(x=>x.club_id));
  state.squads=squads.filter(s=>allowed.has(s.club_id)&&s.players&&s.players.length);
  const options=state.squads.map(s=>({id:s.club_id,name:club(s.club_id)?.name_fa||s.club_name_fa})).sort((a,b)=>a.name.localeCompare(b.name,"fa"));
@@ -46,7 +56,7 @@ function nextPick(){
  $("pick-title").textContent="قرعه این نوبت: "+(club(s.club_id)?.name_fa||s.club_name_fa);
  $("pick-sub").textContent="یک "+pos(need)+" انتخاب کن · انتخاب "+fa(state.lineup.length+1)+" از ۱۱";
  const players=s.players.filter(p=>(p.position_group===need||!p.position_group)&&!state.used.has(p.player_id));
- $("players").innerHTML=players.map(p=>'<button class="player" data-id="'+esc(p.player_id)+'"><b>'+esc(p.name_fa)+'</b><small>'+(p.position_group?pos(p.position_group):'پست ثبت نشده · جایگاه بازی: '+pos(need))+' · '+(p.league_appearances==null?"آمار حضور ثبت نشده":fa(p.league_appearances)+" بازی")+'</small></button>').join("");
+ $("players").innerHTML=players.map(p=>'<button class="player" data-id="'+esc(p.player_id)+'"><b>'+esc(p.name_fa)+'</b><small>'+(p.position_group?pos(p.position_group):'پست ثبت نشده · جایگاه بازی: '+pos(need))+' · '+(ratingInfo(p).status==="estimated_from_S1404"?"ریتینگ موقت "+fa(ratingInfo(p).value):"امتیاز پایه "+fa(ratingInfo(p).value))+'</small></button>').join("");
  $("progress").textContent=fa(state.lineup.length)+" / ۱۱";
  $("picked").innerHTML=state.lineup.map((x,i)=>'<span>'+fa(i+1)+'. '+esc(x.player.name_fa)+' <small>('+esc(x.clubName)+')</small></span>').join("");
  show("draft");

@@ -76,9 +76,9 @@
       "name_en": "Parsa Jafari",
       "position_group": "GK",
       "shirt_number": null,
-      "league_appearances": 10,
-      "starts": null,
-      "minutes": null,
+      "league_appearances": 11,
+      "starts": 10,
+      "minutes": 922,
       "goals": null,
       "assists": null,
       "rating": null,
@@ -87,9 +87,10 @@
       "source_ids": [
         "SRC-FBREF-ZOBAHAN-2025-26",
         "SRC-TRIBUNA-ZOBAHAN-2025-26",
-        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26",
+        "SRC-FBREF-ZOBAHAN-GK-STATS-2025-26"
       ],
-      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+      "notes": "FBref 2025-26 Persian Gulf Pro League goalkeeping table; league-only appearances, starts and minutes. A previous roster-source appearance count differed; FBref league table used for this record."
     },
     {
       "player_id": "P00000186",
@@ -117,18 +118,19 @@
       "name_en": "Davoud Noushi Soufiani",
       "position_group": "GK",
       "shirt_number": null,
-      "league_appearances": 10,
-      "starts": null,
-      "minutes": null,
+      "league_appearances": 11,
+      "starts": 11,
+      "minutes": 964,
       "goals": null,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+        "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26",
+        "SRC-FBREF-ZOBAHAN-GK-STATS-2025-26"
       ],
-      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+      "notes": "FBref 2025-26 Persian Gulf Pro League goalkeeping table; league-only appearances, starts and minutes. A previous roster-source appearance count differed; FBref league table used for this record."
     },
     {
       "player_id": "P00000311",

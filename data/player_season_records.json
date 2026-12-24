@@ -588,26 +588,6 @@
     "notes": "Competition-specific statistics transcribed from FBref 2025-26 Persian Gulf Pro League table."
   },
   {
-    "record_id": "PSR-S1404-EXT001-undefined",
-    "season_id": "S1404",
-    "club_id": "EXT001",
-    "competition_name": "Persian Gulf Pro League",
-    "appearances": 23,
-    "starts": 23,
-    "minutes": 2070,
-    "goals": 0,
-    "assists": 0,
-    "primary_position": "GK",
-    "secondary_positions": [],
-    "rating": null,
-    "rating_status": "not_rated",
-    "evidence_status": "partially_verified",
-    "source_ids": [
-      "SRC-FBREF-SHAMSAZAR-2025-26"
-    ],
-    "notes": "Competition-specific statistics transcribed from FBref 2025-26 Persian Gulf Pro League table."
-  },
-  {
     "record_id": "PSR-S1404-CL020-P00000148",
     "player_id": "P00000148",
     "season_id": "S1404",
@@ -690,5 +670,26 @@
       "SRC-FBREF-ZOBAHAN-2025-26"
     ],
     "notes": "Competition-specific statistics transcribed from FBref 2025-26 Persian Gulf Pro League table."
+  },
+  {
+    "record_id": "PSR-S1404-EXT001-P00000200",
+    "player_id": "P00000200",
+    "season_id": "S1404",
+    "club_id": "EXT001",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 23,
+    "starts": 23,
+    "minutes": 2070,
+    "goals": 0,
+    "assists": 0,
+    "primary_position": "GK",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-SHAMSAZAR-2025-26"
+    ],
+    "notes": "FBref 2025-26 standard statistics lists Ali Reza Jafarpour with 23 appearances, 23 starts and 2,070 minutes."
   }
 ]

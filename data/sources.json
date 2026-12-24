@@ -1667,5 +1667,22 @@
       "team_record"
     ],
     "notes": "FBref league goalkeeper table: Mohammadreza Ghavidel 11 MP, 990 minutes, 22 goals conceded, 1 clean sheet; Mohammad Sadegh Naderpour 3 MP, 270 minutes, 3 goals conceded, 0 clean sheets. Individual team records while playing also captured."
+  },
+  {
+    "source_id": "SRC-FBREF-SANAT-GK-2026-27",
+    "publisher": "FBref",
+    "title": "Sanat Naft 2026-27 goalkeeping statistics — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/squads/9fc3b195/2026-2027/c64/Sanat-Naft-Stats-Persian-Gulf-Pro-League",
+    "source_type": "goalkeeping_season_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "goalkeeper_appearances",
+      "starts",
+      "minutes",
+      "goals_conceded",
+      "clean_sheets",
+      "team_record"
+    ],
+    "notes": "FBref reports Ahmad Gohari 14 MP, 14 starts, 1,260 minutes, 17 goals conceded, 5 clean sheets; 3 W, 5 D, 6 L."
   }
 ]

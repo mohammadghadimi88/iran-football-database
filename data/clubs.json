@@ -418,5 +418,16 @@
     ],
     "status": "verified",
     "notes": "Confirmed participant in Persian Gulf Pro League 2025-26; source records in data/sources.json."
+  },
+  {
+    "club_id": "EXT003",
+    "name_fa": "مس شهربابک",
+    "name_en": "Mes Shahr-e Babak",
+    "aliases": [
+      "Mes Shahr-e Babak",
+      "Mes Shahr Babak"
+    ],
+    "status": "partially_verified",
+    "notes": "Newly listed 2026-27 Persian Gulf Pro League participant; current-season identity and roster tracked separately from Mes Rafsanjan."
   }
 ]

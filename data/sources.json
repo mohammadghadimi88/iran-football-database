@@ -105,5 +105,95 @@
       "goals"
     ],
     "notes": "Independent player-season listing; useful cross-check for player identity, position, appearances and goals."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-SOHRABIAN-2025-26",
+    "publisher": "FBref",
+    "title": "Armin Sohrabian — 2025-2026 season statistics",
+    "url": "https://fbref.com/en/players/f963077c/Armin-Sohrabian",
+    "source_type": "player_season_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "2025_2026_persian_gulf_pro_league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists",
+      "listed_position"
+    ],
+    "notes": "Individual FBref player profile. Statistics are specific to Esteghlal in the 2025-26 Persian Gulf Pro League; the player's other clubs/competitions are not included in this club-season record."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-AZADI-2025-26",
+    "publisher": "FBref",
+    "title": "Mohammadreza Azadi — 2025-2026 season statistics",
+    "url": "https://fbref.com/en/players/72b4a84e/Mohammadreza-Azadi",
+    "source_type": "player_season_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "2025_2026_persian_gulf_pro_league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists",
+      "listed_position"
+    ],
+    "notes": "Individual FBref player profile. Statistics are specific to Esteghlal in the 2025-26 Persian Gulf Pro League; the player's other clubs/competitions are not included in this club-season record."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-NAZON-2025-26",
+    "publisher": "FBref",
+    "title": "Duckens Nazon — 2025-2026 season statistics",
+    "url": "https://fbref.com/en/players/20e87a42/Duckens-Nazon",
+    "source_type": "player_season_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "2025_2026_persian_gulf_pro_league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists",
+      "listed_position"
+    ],
+    "notes": "Individual FBref player profile. Statistics are specific to Esteghlal in the 2025-26 Persian Gulf Pro League; the player's other clubs/competitions are not included in this club-season record."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-AGHASI-2025-26",
+    "publisher": "FBref",
+    "title": "Aref Aghasi — 2025-2026 season statistics",
+    "url": "https://fbref.com/en/players/3c1c4bc2/Aref-Aghasi",
+    "source_type": "player_season_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "2025_2026_persian_gulf_pro_league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists",
+      "listed_position"
+    ],
+    "notes": "Individual FBref player profile. Statistics are specific to Esteghlal in the 2025-26 Persian Gulf Pro League; the player's other clubs/competitions are not included in this club-season record."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-REZAEIAN-2025-26",
+    "publisher": "FBref",
+    "title": "Ramin Rezaeian — 2025-2026 season statistics",
+    "url": "https://fbref.com/en/players/c0ae3446/Ramin-Rezaeian",
+    "source_type": "player_season_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "2025_2026_persian_gulf_pro_league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists",
+      "listed_position"
+    ],
+    "notes": "Individual FBref player profile. Statistics are specific to Esteghlal in the 2025-26 Persian Gulf Pro League; the player's other clubs/competitions are not included in this club-season record."
   }
 ]

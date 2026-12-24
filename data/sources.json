@@ -1055,5 +1055,24 @@
       "transfers"
     ],
     "notes": "Season-specific page states one competition and provides used-player list, appearances and some goals/assists. Values are provisional and source-specific."
+  },
+  {
+    "source_id": "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26",
+    "publisher": "Fussball Europa",
+    "title": "Esteghlal Khuzestan 2025/26 squad and player appearances",
+    "url": "https://www.fussballeuropa.com/team/esteghlal-khuzestan/2025-26",
+    "source_type": "season_squad_and_player_stats",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_roster",
+      "player_identity",
+      "positions",
+      "appearances",
+      "goals",
+      "assists",
+      "minutes",
+      "transfers"
+    ],
+    "notes": "Season page states one competition and 16 players used; player appearance totals and selected goals/assists are transcribed. Starts remain unknown."
   }
 ]

@@ -712,5 +712,35 @@
       "assists"
     ],
     "notes": "Search preview exposes Houman Rabizadeh (23 MP, 23 starts, 2,070 minutes, 7 goals) and Ali Reza Jafarpour (23 MP, 23 starts, 2,070 minutes)."
+  },
+  {
+    "source_id": "SRC-TRIBUNA-KHEYBAR-2025-26",
+    "publisher": "Tribuna.com",
+    "title": "Kheybar Khorramabad Squad 2025/2026",
+    "url": "https://tribuna.com/en/clubs/kheybar-khorramabad/squad/2025-2026/",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_squad_list",
+      "player_identity",
+      "positions",
+      "shirt_numbers"
+    ],
+    "notes": "Season-specific roster page; search preview exposes goalkeepers, defenders and midfielders."
+  },
+  {
+    "source_id": "SRC-TRIBUNA-ESTKHZ-2025-26",
+    "publisher": "Tribuna.com",
+    "title": "Esteghlal Khuzestan Squad 2025/2026",
+    "url": "https://tribuna.com/en/clubs/esteghlal-khuzestan/squad/2025-2026/",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_squad_list",
+      "player_identity",
+      "positions",
+      "shirt_numbers"
+    ],
+    "notes": "Season-specific roster page; search preview exposes goalkeepers, defenders and midfielders."
   }
 ]

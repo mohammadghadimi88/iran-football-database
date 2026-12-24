@@ -356,5 +356,343 @@
       "shirt_numbers"
     ],
     "notes": "Independent season squad cross-check; roster page reports a squad of 33."
+  },
+  {
+    "source_id": "SRC-NFT-GOLGOHAR-2025-26",
+    "publisher": "National-Football-Teams.com",
+    "title": "Gol Gohar Sirjan 2025/26",
+    "url": "https://www.national-football-teams.com/app.php/club/12913/2025/Gol_Gohar_Sirjan.html",
+    "source_type": "season_player_roster_and_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "league_appearances",
+      "league_goals"
+    ],
+    "notes": "Provides 8 listed players with position, appearances and goals."
+  },
+  {
+    "source_id": "SRC-TRIBUNA-GOLGOHAR-2025-26",
+    "publisher": "Tribuna.com",
+    "title": "Gol Gohar Squad 2025/2026",
+    "url": "https://tribuna.com/en/clubs/gol-gohar/squad/2025-2026/",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_squad_list",
+      "player_identity",
+      "positions"
+    ],
+    "notes": "Wider season roster; registration does not imply league appearance."
+  },
+  {
+    "source_id": "SRC-NFT-PERSEPOLIS-2025-26",
+    "publisher": "National-Football-Teams.com",
+    "title": "Persepolis Tehran 2025/26",
+    "url": "https://www.national-football-teams.com/club/1235/2025_1/Persepolis_Tehran.html",
+    "source_type": "season_player_roster_and_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "league_appearances",
+      "league_goals"
+    ],
+    "notes": "Competition-specific season player list with appearances and goals."
+  },
+  {
+    "source_id": "SRC-FBREF-PERSEPOLIS-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Persepolis Roster Details",
+    "url": "https://fbref.com/en/squads/95f42e44/2025-2026/roster/Persepolis-Roster-Details",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_roster",
+      "player_identity",
+      "positions"
+    ],
+    "notes": "Season roster cross-check."
+  },
+  {
+    "source_id": "SRC-NFT-FOOLAD-2025-26",
+    "publisher": "National-Football-Teams.com",
+    "title": "Foolad Khuzestan 2025/26",
+    "url": "https://www.national-football-teams.com/club/1232/2025/Foolad_Khuzestan.html",
+    "source_type": "season_player_roster_and_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "league_appearances",
+      "league_goals"
+    ],
+    "notes": "Lists league players with match and goal totals."
+  },
+  {
+    "source_id": "SRC-TRIBUNA-FOOLAD-2025-26",
+    "publisher": "Tribuna.com",
+    "title": "Foolad Squad 2025/2026",
+    "url": "https://tribuna.com/en/clubs/foolad/squad/2025-2026/",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_squad_list",
+      "player_identity",
+      "positions"
+    ],
+    "notes": "Wider squad list."
+  },
+  {
+    "source_id": "SRC-FBREF-CHADOR-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Chadormalu SC Roster Details",
+    "url": "https://fbref.com/en/squads/2cd76900/2025-2026/roster/Chadormalu-SC-Roster-Details",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_roster",
+      "player_identity",
+      "positions"
+    ],
+    "notes": "Season roster page; search preview confirms goalkeeper Edson Mardden."
+  },
+  {
+    "source_id": "SRC-NFT-CHADOR-2025-26",
+    "publisher": "National-Football-Teams.com",
+    "title": "Chadormalou Ardakan 2025/26",
+    "url": "https://www.national-football-teams.com/club/33705/2025_1/Chadormalou_Ardakan.html",
+    "source_type": "season_player_roster_and_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "league_appearances",
+      "league_goals"
+    ],
+    "notes": "Lists Hadi Habibinejad with 17 appearances and 6 goals in the accessible preview."
+  },
+  {
+    "source_id": "SRC-FBREF-FAJR-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Fajr Sepasi Roster Details",
+    "url": "https://fbref.com/en/squads/70fc9d60/2025-2026/roster/Fajr-Sepasi-Roster-Details",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_roster",
+      "player_identity",
+      "positions"
+    ],
+    "notes": "Search preview confirms goalkeeper Ali Gholamzadeh."
+  },
+  {
+    "source_id": "SRC-NFT-KHEYBAR-2025-26",
+    "publisher": "National-Football-Teams.com",
+    "title": "Kheybar Khorramabad 2025/26",
+    "url": "https://www.national-football-teams.com/club/21370/2025_1/Kheybar_Khorramabad.html",
+    "source_type": "season_player_roster_and_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "league_appearances",
+      "league_goals"
+    ],
+    "notes": "Lists Hossein Pourhamidi with 11 league appearances."
+  },
+  {
+    "source_id": "SRC-FBREF-KHEYBAR-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Kheybar Khorramabad Stats",
+    "url": "https://fbref.com/en/squads/35d37617/2025-2026/Kheybar-Khorramabad-Stats",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "Search preview confirms Esmaeil Babaei and Mohammad Masoumi league statistics."
+  },
+  {
+    "source_id": "SRC-FBREF-MALAVAN-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Malavan Roster Details",
+    "url": "https://fbref.com/en/squads/e4ec7ab0/2025-2026/roster/Malavan-Roster-Details",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_roster",
+      "player_identity",
+      "positions"
+    ],
+    "notes": "Search preview confirms Farzad Tayebipour and Afshar Sedaghat in the goalkeeper section."
+  },
+  {
+    "source_id": "SRC-NFT-PAYKAN-2025-26",
+    "publisher": "National-Football-Teams.com",
+    "title": "Paykan Tehran 2025/26",
+    "url": "https://www.national-football-teams.com/club/1234/2025_1/Paykan_Tehran.html",
+    "source_type": "season_player_roster_and_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "league_appearances",
+      "league_goals"
+    ],
+    "notes": "Lists Kasra Taheri with 7 appearances and 4 goals."
+  },
+  {
+    "source_id": "SRC-FOTMOB-PAYKAN-2025-26",
+    "publisher": "FotMob",
+    "title": "Paykan team overview and squad",
+    "url": "https://www.fotmob.com/teams/101619/overview/paykan",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_squad_list",
+      "player_identity",
+      "positions"
+    ],
+    "notes": "Squad page currently exposes a 28-player list; used cautiously for broad roster context."
+  },
+  {
+    "source_id": "SRC-FBREF-ESTKHZ-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Esteghlal Khuzestan Roster Details",
+    "url": "https://fbref.com/en/squads/dbad5f2c/2025-2026/roster/Esteghlal-Khuzestan-Roster-Details",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_roster",
+      "player_identity",
+      "positions"
+    ],
+    "notes": "Search preview confirms goalkeeper Mohammad Javad Kia."
+  },
+  {
+    "source_id": "SRC-NFT-ALUMINIUM-2025-26",
+    "publisher": "National-Football-Teams.com",
+    "title": "Aluminium Arak 2025/26",
+    "url": "https://www.national-football-teams.com/club/21369/2025_1/Aluminium_Arak.html",
+    "source_type": "season_player_roster_and_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "league_appearances",
+      "league_goals"
+    ],
+    "notes": "Lists Mehdi Mehdipour, Javad Aghaeipour and Amirali Sadeghi with match and goal totals."
+  },
+  {
+    "source_id": "SRC-TRIBUNA-ALUMINIUM-2025-26",
+    "publisher": "Tribuna.com",
+    "title": "Aluminium Arak Squad 2025/2026",
+    "url": "https://tribuna.com/en/clubs/aluminium-arak/squad/2025-2026/",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_squad_list",
+      "player_identity",
+      "positions"
+    ],
+    "notes": "Wider roster preview includes five goalkeepers."
+  },
+  {
+    "source_id": "SRC-FOTMOB-SHAMSAZAR-2025-26",
+    "publisher": "FotMob",
+    "title": "Shams Azar Qazvin team overview and squad",
+    "url": "https://www.fotmob.com/teams/1303998/overview/shams-azar-qazvin",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_squad_list",
+      "player_identity",
+      "positions"
+    ],
+    "notes": "Search preview exposes a 24-player roster with positions."
+  },
+  {
+    "source_id": "SRC-TRIBUNA-SHAMSAZAR-2025-26",
+    "publisher": "Tribuna.com",
+    "title": "Shams Azar Squad 2025/2026",
+    "url": "https://tribuna.com/en/clubs/shams-azar-qazvin/squad/2025-2026/",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_squad_list",
+      "player_identity",
+      "positions"
+    ],
+    "notes": "Season squad cross-check; only part of roster visible in search preview."
+  },
+  {
+    "source_id": "SRC-FBREF-ZOBAHAN-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Zob Ahan Stats",
+    "url": "https://fbref.com/en/squads/f8106fc0/2025-2026/Zob-Ahan-Stats",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "Search preview confirms Arash Ghaderi and Omid Latifi with league statistics."
+  },
+  {
+    "source_id": "SRC-TRIBUNA-ZOBAHAN-2025-26",
+    "publisher": "Tribuna.com",
+    "title": "Zob Ahan Squad 2025/2026",
+    "url": "https://tribuna.com/en/clubs/zob-ahan/squad/2025-2026/",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_squad_list",
+      "player_identity",
+      "positions"
+    ],
+    "notes": "Season roster preview includes three goalkeepers."
+  },
+  {
+    "source_id": "SRC-NFT-MES-2025-26",
+    "publisher": "National-Football-Teams.com",
+    "title": "Mes Rafsanjan 2025/26",
+    "url": "https://national-football-teams.com/app.php/club/12106/2025/Mes_Rafsanjan.html",
+    "source_type": "season_player_roster_and_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "league_appearances",
+      "league_goals"
+    ],
+    "notes": "Lists six league players with appearances and goals."
+  },
+  {
+    "source_id": "SRC-TRIBUNA-MES-2025-26",
+    "publisher": "Tribuna.com",
+    "title": "Mes Rafsanjan Squad 2025/2026",
+    "url": "https://tribuna.com/en/clubs/mes-rafsanjan/squad/2025-2026/",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_squad_list",
+      "player_identity",
+      "positions"
+    ],
+    "notes": "Wider squad preview."
   }
 ]

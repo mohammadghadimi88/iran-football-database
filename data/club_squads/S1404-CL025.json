@@ -146,8 +146,8 @@
       "position_group": "DF",
       "shirt_number": 28,
       "league_appearances": 21,
-      "starts": null,
-      "minutes": null,
+      "starts": 21,
+      "minutes": 1822,
       "goals": 3,
       "assists": null,
       "rating": null,
@@ -157,9 +157,10 @@
         "SRC-NFT-SEPAHAN-2025-26",
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26",
-        "SRC-FUSSBALLEUROPA-SEPAHAN-2025-26"
+        "SRC-FUSSBALLEUROPA-SEPAHAN-2025-26",
+        "SRC-FBREF-SEPAHAN-PLAYINGTIME-2025-26"
       ],
-      "notes": "2025-26 competition-specific player statistics: 21 appearances, 3 goals. Starts, minutes and assists are not available in this source excerpt. Fussball Europa 2025/26 confirms season-used squad membership and position context; its player totals span three competitions and are not used as league appearances."
+      "notes": "FBref 2025-26 Persian Gulf Pro League: 21 apps, 21 starts, 1822 minutes."
     },
     {
       "player_id": "P00000063",
@@ -168,8 +169,8 @@
       "position_group": "DF",
       "shirt_number": 58,
       "league_appearances": 21,
-      "starts": null,
-      "minutes": null,
+      "starts": 21,
+      "minutes": 1844,
       "goals": 1,
       "assists": null,
       "rating": null,
@@ -179,9 +180,10 @@
         "SRC-NFT-SEPAHAN-2025-26",
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26",
-        "SRC-FUSSBALLEUROPA-SEPAHAN-2025-26"
+        "SRC-FUSSBALLEUROPA-SEPAHAN-2025-26",
+        "SRC-FBREF-SEPAHAN-PLAYINGTIME-2025-26"
       ],
-      "notes": "2025-26 competition-specific player statistics: 21 appearances, 1 goals. Starts, minutes and assists are not available in this source excerpt. Fussball Europa 2025/26 confirms season-used squad membership and position context; its player totals span three competitions and are not used as league appearances."
+      "notes": "FBref 2025-26 Persian Gulf Pro League: 21 apps, 21 starts, 1844 minutes."
     },
     {
       "player_id": "P00000064",
@@ -190,10 +192,10 @@
       "position_group": "DF",
       "shirt_number": 14,
       "league_appearances": 20,
-      "starts": null,
-      "minutes": null,
+      "starts": 20,
+      "minutes": 1791,
       "goals": 1,
-      "assists": null,
+      "assists": 1,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
@@ -201,9 +203,10 @@
         "SRC-NFT-SEPAHAN-2025-26",
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26",
-        "SRC-FUSSBALLEUROPA-SEPAHAN-2025-26"
+        "SRC-FUSSBALLEUROPA-SEPAHAN-2025-26",
+        "SRC-FBREF-PLAYER-ARIAYOUSEFI-2025-26"
       ],
-      "notes": "2025-26 competition-specific player statistics: 20 appearances, 1 goals. Starts, minutes and assists are not available in this source excerpt. Fussball Europa 2025/26 confirms season-used squad membership and position context; its player totals span three competitions and are not used as league appearances."
+      "notes": "FBref 2025-26 Persian Gulf Pro League: 20 apps, 20 starts, 1791 minutes, 1 goals, 1 assists."
     },
     {
       "player_id": "P00000065",
@@ -215,7 +218,7 @@
       "starts": 13,
       "minutes": 1183,
       "goals": 2,
-      "assists": null,
+      "assists": 0,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
@@ -226,7 +229,7 @@
         "SRC-FBREF-PLAYER-HAZBAVI-2025-26",
         "SRC-FUSSBALLEUROPA-SEPAHAN-2025-26"
       ],
-      "notes": "FBref individual 2025-26 Persian Gulf Pro League row: 17 apps, 13 starts, 1183 minutes; league-only. Fussball Europa 2025/26 confirms season-used squad membership and position context; its player totals span three competitions and are not used as league appearances."
+      "notes": "FBref 2025-26 Persian Gulf Pro League: 17 apps, 13 starts, 1183 minutes, 2 goals, 0 assists."
     },
     {
       "player_id": "P00000066",
@@ -279,8 +282,8 @@
       "position_group": "DF",
       "shirt_number": 66,
       "league_appearances": 4,
-      "starts": null,
-      "minutes": null,
+      "starts": 3,
+      "minutes": 214,
       "goals": 0,
       "assists": null,
       "rating": null,
@@ -290,9 +293,10 @@
         "SRC-NFT-SEPAHAN-2025-26",
         "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
         "SRC-ZEROZERO-SEPAHAN-2025-26",
-        "SRC-FUSSBALLEUROPA-SEPAHAN-2025-26"
+        "SRC-FUSSBALLEUROPA-SEPAHAN-2025-26",
+        "SRC-FBREF-PLAYER-VAHDAT-KHANONOV-2025-26"
       ],
-      "notes": "2025-26 competition-specific player statistics: 4 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt. Fussball Europa 2025/26 confirms season-used squad membership and position context; its player totals span three competitions and are not used as league appearances."
+      "notes": "FBref 2025-26 Persian Gulf Pro League: 4 apps, 3 starts, 214 minutes."
     },
     {
       "player_id": "P00000069",

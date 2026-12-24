@@ -1595,8 +1595,8 @@
     "club_id": "CL001",
     "competition_name": "Persian Gulf Pro League",
     "appearances": 5,
-    "starts": null,
-    "minutes": null,
+    "starts": 5,
+    "minutes": 424,
     "goals": 1,
     "assists": 1,
     "primary_position": "FW",
@@ -1607,9 +1607,10 @@
     "source_ids": [
       "SRC-NFT-ALUMINIUM-2025-26",
       "SRC-TRIBUNA-ALUMINIUM-2025-26",
-      "SRC-FUSSBALLEUROPA-CL001-2025-26"
+      "SRC-FUSSBALLEUROPA-CL001-2025-26",
+      "SRC-FBREF-PLAYER-P00000083-2025-26"
     ],
-    "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    "notes": "FBref 2025-26 domestic league player summary: 5 apps, 5 starts, 424 minutes, 1 goals, 1 assists. Separate club spell."
   },
   {
     "record_id": "PSR-S1404-CL001-P00000155",
@@ -2578,19 +2579,20 @@
     "club_id": "CL025",
     "competition_name": "Persian Gulf Pro League",
     "appearances": 8,
-    "starts": null,
-    "minutes": null,
+    "starts": 1,
+    "minutes": 131,
     "goals": 0,
-    "assists": null,
+    "assists": 0,
     "primary_position": "FW",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-NFT-SEPAHAN-2025-26"
+      "SRC-NFT-SEPAHAN-2025-26",
+      "SRC-FBREF-PLAYER-P00000083-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 8 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 domestic league player summary: 8 apps, 1 starts, 131 minutes, 0 goals, 0 assists. Separate club spell."
   },
   {
     "record_id": "PSR-S1404-CL025-P00000085",
@@ -3302,20 +3304,21 @@
     "season_id": "S1404",
     "club_id": "CL016",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 5,
+    "appearances": 6,
     "starts": null,
-    "minutes": null,
-    "goals": null,
-    "assists": null,
+    "minutes": 482,
+    "goals": 0,
+    "assists": 0,
     "primary_position": "FW",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-FUSSBALLEUROPA-PAYKAN-2025-26"
+      "SRC-FUSSBALLEUROPA-PAYKAN-2025-26",
+      "SRC-FBREF-PLAYER-P00000290-2025-26"
     ],
-    "notes": "Fussball Europa 2025/26 season page. Starts are not supplied; minutes/goals/assists are populated only when visible."
+    "notes": "FBref 2025-26 domestic league player summary: 6 apps, starts not exposed, 482 minutes, 0 goals, 0 assists. Separate club spell."
   },
   {
     "record_id": "PSR-S1404-CL016-P00000291",
@@ -5066,20 +5069,21 @@
     "season_id": "S1404",
     "club_id": "EXT002",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 13,
-    "starts": null,
-    "minutes": null,
+    "appearances": 15,
+    "starts": 8,
+    "minutes": 778,
     "goals": 1,
-    "assists": null,
+    "assists": 1,
     "primary_position": "FW",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+      "SRC-FUSSBALLEUROPA-CHADOR-2025-26",
+      "SRC-FBREF-PLAYER-P00000089-2025-26"
     ],
-    "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    "notes": "FBref 2025-26 domestic league player summary: 15 apps, 8 starts, 778 minutes, 1 goals, 1 assists. Separate club spell."
   },
   {
     "record_id": "PSR-S1404-EXT002-P00000365",
@@ -8230,5 +8234,47 @@
       "SRC-FBREF-PLAYER-ASKARI-2025-26"
     ],
     "notes": "FBref individual 2025-26 Persian Gulf Pro League row: 10 apps, 7 starts, 572 minutes; league-only."
+  },
+  {
+    "record_id": "PSR-S1404-CL025-P00000089",
+    "player_id": "P00000089",
+    "season_id": "S1404",
+    "club_id": "CL025",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 3,
+    "starts": 2,
+    "minutes": 151,
+    "goals": 0,
+    "assists": 0,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-PLAYER-P00000089-2025-26"
+    ],
+    "notes": "FBref 2025-26 domestic league player summary: 3 apps, 2 starts, 151 minutes, 0 goals, 0 assists. Separate club spell."
+  },
+  {
+    "record_id": "PSR-S1404-CL025-P00000290",
+    "player_id": "P00000290",
+    "season_id": "S1404",
+    "club_id": "CL025",
+    "competition_name": "Persian Gulf Pro League",
+    "appearances": 2,
+    "starts": null,
+    "minutes": 78,
+    "goals": 0,
+    "assists": 0,
+    "primary_position": "FW",
+    "secondary_positions": [],
+    "rating": null,
+    "rating_status": "not_rated",
+    "evidence_status": "partially_verified",
+    "source_ids": [
+      "SRC-FBREF-PLAYER-P00000290-2025-26"
+    ],
+    "notes": "FBref 2025-26 domestic league player summary: 2 apps, starts not exposed, 78 minutes, 0 goals, 0 assists. Separate club spell."
   }
 ]

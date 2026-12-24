@@ -6,7 +6,7 @@
   "competition_name": "Persian Gulf Pro League",
   "roster_basis": "Season-specific Fussball Europa 2025/26 used-player list; 26 named entries captured. Partial fields retained, unknowns null.",
   "roster_status": "initial_compiled_partial",
-  "player_count": 34,
+  "player_count": 35,
   "players": [
     {
       "player_id": "P00000136",
@@ -280,18 +280,19 @@
       "name_en": "Milad Fakhreddini",
       "position_group": "DF",
       "shirt_number": null,
-      "league_appearances": 18,
-      "starts": null,
-      "minutes": null,
-      "goals": null,
-      "assists": null,
+      "league_appearances": 21,
+      "starts": 19,
+      "minutes": 1622,
+      "goals": 0,
+      "assists": 2,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FUSSBALLEUROPA-CL043-2025-26"
+        "SRC-FUSSBALLEUROPA-CL043-2025-26",
+        "SRC-FBREF-MES-PLAYER-STATS-2025-26"
       ],
-      "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+      "notes": "FBref 2025-26 Persian Gulf Pro League standard statistics; league-only. Secondary position follows FBref's listed DF,MF or MF,DF order."
     },
     {
       "player_id": "P00000451",
@@ -672,6 +673,25 @@
         "SRC-FUSSBALLEUROPA-CL043-2025-26"
       ],
       "notes": "Fussball Europa 2025/26 season page lists this player as used; starts and unreported values remain null."
+    },
+    {
+      "player_id": "P00000473",
+      "name_fa": "احمدرضا زنده‌روح",
+      "name_en": "Ahmadreza Zendehrouh",
+      "position_group": "MF",
+      "shirt_number": null,
+      "league_appearances": 21,
+      "starts": 21,
+      "minutes": 1710,
+      "goals": 0,
+      "assists": 2,
+      "rating": null,
+      "rating_status": "not_rated",
+      "evidence_status": "partially_verified",
+      "source_ids": [
+        "SRC-FBREF-MES-PLAYER-STATS-2025-26"
+      ],
+      "notes": "FBref 2025-26 Persian Gulf Pro League standard statistics; league-only. Secondary position follows FBref's listed DF,MF or MF,DF order."
     }
   ],
   "notes": [

@@ -10688,20 +10688,21 @@
     "season_id": "S1405",
     "club_id": "CL025",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": null,
-    "starts": null,
+    "appearances": 13,
+    "starts": 13,
     "minutes": null,
-    "goals": null,
-    "assists": null,
+    "goals": 2,
+    "assists": 3,
     "primary_position": "DF",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-PL-IPL-2026-27-ROSTERS"
+      "SRC-PL-IPL-2026-27-ROSTERS",
+      "SRC-ALLFOOTBALL-SEPAHAN-SQUAD-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "Current-season squad membership recorded; match statistics not yet imported. All Football Sepahan 2026/27 squad table accessed 2026-12-25: Arya Yoosefi, 13 appearances, 13 starts, 2 goals, 3 assists. Minutes were not supplied in the accessible table."
   },
   {
     "record_id": "PSR-S1405-CL025-P00000066",
@@ -10795,8 +10796,8 @@
     "season_id": "S1405",
     "club_id": "CL025",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": null,
-    "starts": null,
+    "appearances": 13,
+    "starts": 11,
     "minutes": null,
     "goals": 2,
     "assists": 6,
@@ -10807,9 +10808,10 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-PL-IPL-2026-27-ROSTERS",
-      "SRC-FOOTBALLTRANSFERS-IPL-2026-27-PLAYER-LEADERBOARD"
+      "SRC-FOOTBALLTRANSFERS-IPL-2026-27-PLAYER-LEADERBOARD",
+      "SRC-ALLFOOTBALL-SEPAHAN-SQUAD-2026-27"
     ],
-    "notes": "FootballTransfers league leaderboard updated after matchday 16 (2026-12-19) lists Omid Noorafkan with 2 goals and 6 assists. A second feed reports a different assist total; this value follows FootballTransfers and remains source-attributed."
+    "notes": "FootballTransfers league leaderboard updated after matchday 16 (2026-12-19) lists Omid Noorafkan with 2 goals and 6 assists. A second feed reports a different assist total; this value follows FootballTransfers and remains source-attributed. All Football Sepahan 2026/27 squad table accessed 2026-12-25: Omid Noorafkan, 13 appearances, 11 starts, 2 goals, 5 assists. Minutes were not supplied in the accessible table. Source reports 5 assists; existing 6-assist figure retained from the previously recorded FootballTransfers feed due to source disagreement."
   },
   {
     "record_id": "PSR-S1405-CL025-P00000091",
@@ -10859,20 +10861,21 @@
     "season_id": "S1405",
     "club_id": "CL025",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": null,
-    "starts": null,
+    "appearances": 13,
+    "starts": 13,
     "minutes": null,
-    "goals": null,
-    "assists": null,
+    "goals": 1,
+    "assists": 2,
     "primary_position": "MF",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-PL-IPL-2026-27-ROSTERS"
+      "SRC-PL-IPL-2026-27-ROSTERS",
+      "SRC-ALLFOOTBALL-SEPAHAN-SQUAD-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "Current-season squad membership recorded; match statistics not yet imported. All Football Sepahan 2026/27 squad table accessed 2026-12-25: Arash Rezavand, 13 appearances, 13 starts, 1 goals, 2 assists. Minutes were not supplied in the accessible table."
   },
   {
     "record_id": "PSR-S1405-CL025-P00000086",
@@ -10880,20 +10883,21 @@
     "season_id": "S1405",
     "club_id": "CL025",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": null,
-    "starts": null,
+    "appearances": 7,
+    "starts": 2,
     "minutes": null,
-    "goals": null,
-    "assists": null,
+    "goals": 1,
+    "assists": 0,
     "primary_position": "FW",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-PL-IPL-2026-27-ROSTERS"
+      "SRC-PL-IPL-2026-27-ROSTERS",
+      "SRC-ALLFOOTBALL-SEPAHAN-SQUAD-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "Current-season squad membership recorded; match statistics not yet imported. All Football Sepahan 2026/27 squad table accessed 2026-12-25: Kaveh Rezaei, 7 appearances, 2 starts, 1 goals, 0 assists. Minutes were not supplied in the accessible table."
   },
   {
     "record_id": "PSR-S1405-CL025-P00000475",

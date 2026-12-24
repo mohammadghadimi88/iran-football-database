@@ -3796,9 +3796,9 @@
     "season_id": "S1404",
     "club_id": "CL022",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 10,
-    "starts": null,
-    "minutes": null,
+    "appearances": 11,
+    "starts": 11,
+    "minutes": 964,
     "goals": null,
     "assists": null,
     "primary_position": "GK",
@@ -3807,9 +3807,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26",
+      "SRC-FBREF-ZOBAHAN-GK-STATS-2025-26"
     ],
-    "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    "notes": "FBref 2025-26 Persian Gulf Pro League goalkeeping table; league-only appearances, starts and minutes. A previous roster-source appearance count differed; FBref league table used for this record."
   },
   {
     "record_id": "PSR-S1404-CL022-P00000185",
@@ -3817,9 +3818,9 @@
     "season_id": "S1404",
     "club_id": "CL022",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 10,
-    "starts": null,
-    "minutes": null,
+    "appearances": 11,
+    "starts": 10,
+    "minutes": 922,
     "goals": null,
     "assists": null,
     "primary_position": "GK",
@@ -3828,9 +3829,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26"
+      "SRC-FUSSBALLEUROPA-ZOBAHAN-2025-26",
+      "SRC-FBREF-ZOBAHAN-GK-STATS-2025-26"
     ],
-    "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+    "notes": "FBref 2025-26 Persian Gulf Pro League goalkeeping table; league-only appearances, starts and minutes. A previous roster-source appearance count differed; FBref league table used for this record."
   },
   {
     "record_id": "PSR-S1404-CL022-P00000311",

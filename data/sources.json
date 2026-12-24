@@ -1744,5 +1744,20 @@
       "assists"
     ],
     "notes": "Accessible squad table provides player appearances, starts, goals and assists; minutes are not exposed in the retrieved table."
+  },
+  {
+    "source_id": "SRC-ALLFOOTBALL-TRACTOR-SQUAD-2026-27",
+    "publisher": "All Football (Dongqiudi)",
+    "title": "Tractor S.C. squad 2026/27: Persian Gulf Pro League players and stats",
+    "url": "https://m.dongqiudi.com/en/squad/50005934-27947",
+    "source_type": "club_player_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "league_appearances",
+      "league_starts",
+      "league_goals",
+      "league_assists"
+    ],
+    "notes": "Line-up-derived club statistics. Minutes are not exposed in the accessible table. Only exact player ID/name matches with the local Tractor roster were updated; conflicting player-level records were excluded."
   }
 ]

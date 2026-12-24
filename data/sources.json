@@ -1503,5 +1503,37 @@
       "listed position where shown"
     ],
     "notes": "Used for the partial 2026-27 roster update; player ratings and match statistics are not inferred."
+  },
+  {
+    "source_id": "SRC-FBREF-PERSEPOLIS-2026-27",
+    "publisher": "FBref",
+    "title": "2026-2027 Persepolis — Persian Gulf Pro League player and goalkeeping statistics",
+    "url": "https://fbref.com/en/squads/95f42e44/2026-2027/c64/Persepolis-Stats-Persian-Gulf-Pro-League",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists_where_reported",
+      "goalkeeping_statistics"
+    ],
+    "notes": "Competition-specific FBref page. Retrieved rows include Mohammadmehdi Mohebi (16 apps, 16 starts, 1,440 min, 4 goals; assists 0 in roster summary) and Payam Niazmand (16 apps, 16 starts, 1,440 min, 9 goals conceded, 8 clean sheets). Only values explicitly exposed are transcribed; blanks remain null."
+  },
+  {
+    "source_id": "SRC-FBREF-ALI-ALIPOUR-2026-27",
+    "publisher": "FBref",
+    "title": "Ali Alipour — 2026-2027 Persian Gulf Pro League statistics",
+    "url": "https://fbref.com/en/players/488ee64c/Ali-Alipour",
+    "source_type": "player_season_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "player_identity",
+      "league_appearances",
+      "minutes",
+      "goals"
+    ],
+    "notes": "FBref player profile reports 11 league appearances, 990 minutes and 3 goals. Starts and assists are not exposed in the retrieved league summary; not inferred."
   }
 ]

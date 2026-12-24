@@ -40,7 +40,7 @@ Target seasons: 1991–92 through 2026–27 (Persian seasons 1370–71 through 1
 
 ## Status
 
-The repository is initialized. The club list is a user-provided starting registry, not a verified list of every historical top-flight club. For season 1404–05 (2025–26), roster files exist for all 16 participating clubs. Current working coverage is 362 club-roster entries, 350 master player identities and 242 player-season records. These are not fully audited squads; source conflicts and identity reconciliation remain ongoing. Player-season statistics are recorded only where a source exposes them, and ratings remain null.
+The repository is initialized. The club list is a user-provided starting registry, not a verified list of every historical top-flight club. For season 1404–05 (2025–26), roster files exist for all 16 participating clubs. Current working coverage is 468 club-roster entries, 447 master player identities and 369 player-season records. These are not fully audited squads; source conflicts and identity reconciliation remain ongoing. Player-season statistics are recorded only where a source exposes them, and ratings remain null.
 
 ## License
 

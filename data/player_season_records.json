@@ -1808,7 +1808,8 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-TRIBUNA-TRACTOR-2025-26",
-      "SRC-FBREF-TRACTOR-2025-26"
+      "SRC-FBREF-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
     "notes": "FBref 2025-26 Persian Gulf Pro League table: 22 apps, 22 starts, 1975 minutes, 10 goals, 4 assists."
   },
@@ -1830,7 +1831,8 @@
     "evidence_status": "partially_verified",
     "source_ids": [
       "SRC-TRIBUNA-TRACTOR-2025-26",
-      "SRC-FBREF-TRACTOR-2025-26"
+      "SRC-FBREF-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
     "notes": "FBref 2025-26 Persian Gulf Pro League table: 22 apps, 21 starts, 1896 minutes, 2 goals, 3 assists."
   },
@@ -1840,9 +1842,9 @@
     "season_id": "S1404",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 20,
-    "starts": null,
-    "minutes": null,
+    "appearances": 21,
+    "starts": 21,
+    "minutes": 1881,
     "goals": 0,
     "assists": null,
     "primary_position": "DF",
@@ -1851,9 +1853,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-TRIBUNA-TRACTOR-2025-26"
+      "SRC-TRIBUNA-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 20 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League table: 21 apps, 21 starts, 1881 minutes, 0 goals."
   },
   {
     "record_id": "PSR-S1404-CL017-P00000048",
@@ -1861,9 +1864,9 @@
     "season_id": "S1404",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 19,
-    "starts": null,
-    "minutes": null,
+    "appearances": 22,
+    "starts": 19,
+    "minutes": 1665,
     "goals": 3,
     "assists": null,
     "primary_position": "FW",
@@ -1872,9 +1875,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-TRIBUNA-TRACTOR-2025-26"
+      "SRC-TRIBUNA-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 19 appearances, 3 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League table: 22 apps, 19 starts, 1665 minutes, 3 goals."
   },
   {
     "record_id": "PSR-S1404-CL017-P00000033",
@@ -1882,9 +1886,9 @@
     "season_id": "S1404",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 19,
-    "starts": null,
-    "minutes": null,
+    "appearances": 20,
+    "starts": 20,
+    "minutes": 1800,
     "goals": 0,
     "assists": null,
     "primary_position": "DF",
@@ -1893,9 +1897,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-TRIBUNA-TRACTOR-2025-26"
+      "SRC-TRIBUNA-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 19 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League table: 20 apps, 20 starts, 1800 minutes, 0 goals."
   },
   {
     "record_id": "PSR-S1404-CL017-P00000038",
@@ -1903,9 +1908,9 @@
     "season_id": "S1404",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 18,
-    "starts": null,
-    "minutes": null,
+    "appearances": 21,
+    "starts": 19,
+    "minutes": 1625,
     "goals": 0,
     "assists": null,
     "primary_position": "DF",
@@ -1914,9 +1919,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-TRIBUNA-TRACTOR-2025-26"
+      "SRC-TRIBUNA-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 18 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League table: 21 apps, 19 starts, 1625 minutes, 0 goals."
   },
   {
     "record_id": "PSR-S1404-CL017-P00000049",
@@ -1924,20 +1930,21 @@
     "season_id": "S1404",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 15,
-    "starts": null,
-    "minutes": null,
+    "appearances": 20,
+    "starts": 16,
+    "minutes": 1457,
     "goals": 6,
-    "assists": null,
+    "assists": 1,
     "primary_position": "FW",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-TRIBUNA-TRACTOR-2025-26"
+      "SRC-TRIBUNA-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 15 appearances, 6 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League table: 20 apps, 16 starts, 1457 minutes, 6 goals, 1 assists."
   },
   {
     "record_id": "PSR-S1404-CL017-P00000046",
@@ -1945,20 +1952,21 @@
     "season_id": "S1404",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 15,
-    "starts": null,
-    "minutes": null,
+    "appearances": 18,
+    "starts": 16,
+    "minutes": 1197,
     "goals": 0,
-    "assists": null,
+    "assists": 4,
     "primary_position": "MF",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-TRIBUNA-TRACTOR-2025-26"
+      "SRC-TRIBUNA-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 15 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League table: 18 apps, 16 starts, 1197 minutes, 0 goals, 4 assists."
   },
   {
     "record_id": "PSR-S1404-CL017-P00000044",
@@ -1966,20 +1974,21 @@
     "season_id": "S1404",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 15,
-    "starts": null,
-    "minutes": null,
+    "appearances": 19,
+    "starts": 14,
+    "minutes": 1127,
     "goals": 0,
-    "assists": null,
+    "assists": 2,
     "primary_position": "MF",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-TRIBUNA-TRACTOR-2025-26"
+      "SRC-TRIBUNA-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 15 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League table: 19 apps, 14 starts, 1127 minutes, 0 goals, 2 assists."
   },
   {
     "record_id": "PSR-S1404-CL017-P00000043",
@@ -1987,20 +1996,21 @@
     "season_id": "S1404",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 15,
-    "starts": null,
-    "minutes": null,
+    "appearances": 21,
+    "starts": 15,
+    "minutes": 1466,
     "goals": 0,
-    "assists": null,
+    "assists": 2,
     "primary_position": "MF",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-TRIBUNA-TRACTOR-2025-26"
+      "SRC-TRIBUNA-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 15 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League table: 21 apps, 15 starts, 1466 minutes, 0 goals, 2 assists."
   },
   {
     "record_id": "PSR-S1404-CL017-P00000031",
@@ -2008,20 +2018,21 @@
     "season_id": "S1404",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 10,
-    "starts": null,
-    "minutes": null,
+    "appearances": 20,
+    "starts": 10,
+    "minutes": 872,
     "goals": 0,
-    "assists": null,
+    "assists": 0,
     "primary_position": "DF",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-TRIBUNA-TRACTOR-2025-26"
+      "SRC-TRIBUNA-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 10 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League table: 20 apps, 10 starts, 872 minutes, 0 goals, 0 assists."
   },
   {
     "record_id": "PSR-S1404-CL017-P00000045",
@@ -2029,9 +2040,9 @@
     "season_id": "S1404",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 10,
-    "starts": null,
-    "minutes": null,
+    "appearances": 18,
+    "starts": 6,
+    "minutes": 613,
     "goals": 3,
     "assists": null,
     "primary_position": "MF",
@@ -2040,9 +2051,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-TRIBUNA-TRACTOR-2025-26"
+      "SRC-TRIBUNA-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 10 appearances, 3 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League table: 18 apps, 6 starts, 613 minutes, 3 goals."
   },
   {
     "record_id": "PSR-S1404-CL017-P00000047",
@@ -2050,9 +2062,9 @@
     "season_id": "S1404",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 8,
-    "starts": null,
-    "minutes": null,
+    "appearances": 19,
+    "starts": 6,
+    "minutes": 637,
     "goals": 1,
     "assists": null,
     "primary_position": "FW",
@@ -2061,9 +2073,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-TRIBUNA-TRACTOR-2025-26"
+      "SRC-TRIBUNA-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 8 appearances, 1 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League table: 19 apps, 6 starts, 637 minutes, 1 goals."
   },
   {
     "record_id": "PSR-S1404-CL017-P00000042",
@@ -2071,9 +2084,9 @@
     "season_id": "S1404",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 6,
-    "starts": null,
-    "minutes": null,
+    "appearances": 8,
+    "starts": 7,
+    "minutes": 594,
     "goals": 0,
     "assists": null,
     "primary_position": "MF",
@@ -2082,9 +2095,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-TRIBUNA-TRACTOR-2025-26"
+      "SRC-TRIBUNA-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 6 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League table: 8 apps, 7 starts, 594 minutes, 0 goals."
   },
   {
     "record_id": "PSR-S1404-CL017-P00000037",
@@ -2092,9 +2106,9 @@
     "season_id": "S1404",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 6,
-    "starts": null,
-    "minutes": null,
+    "appearances": 13,
+    "starts": 4,
+    "minutes": 427,
     "goals": 0,
     "assists": null,
     "primary_position": "DF",
@@ -2103,9 +2117,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-TRIBUNA-TRACTOR-2025-26"
+      "SRC-TRIBUNA-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 6 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League table: 13 apps, 4 starts, 427 minutes, 0 goals."
   },
   {
     "record_id": "PSR-S1404-CL017-P00000053",
@@ -2134,9 +2149,9 @@
     "season_id": "S1404",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 2,
-    "starts": null,
-    "minutes": null,
+    "appearances": 3,
+    "starts": 2,
+    "minutes": 189,
     "goals": 0,
     "assists": null,
     "primary_position": "DF",
@@ -2145,9 +2160,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-TRIBUNA-TRACTOR-2025-26"
+      "SRC-TRIBUNA-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 2 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League table: 3 apps, 2 starts, 189 minutes, 0 goals."
   },
   {
     "record_id": "PSR-S1404-CL017-P00000034",
@@ -2197,9 +2213,9 @@
     "season_id": "S1404",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 18,
-    "starts": null,
-    "minutes": null,
+    "appearances": 19,
+    "starts": 19,
+    "minutes": 1710,
     "goals": 0,
     "assists": null,
     "primary_position": "GK",
@@ -2208,9 +2224,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-TRIBUNA-TRACTOR-2025-26"
+      "SRC-TRIBUNA-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 18 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League table: 19 apps, 19 starts, 1710 minutes, 0 goals."
   },
   {
     "record_id": "PSR-S1404-CL017-P00000029",
@@ -2219,8 +2236,8 @@
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
     "appearances": 2,
-    "starts": null,
-    "minutes": null,
+    "starts": 2,
+    "minutes": 180,
     "goals": 0,
     "assists": null,
     "primary_position": "GK",
@@ -2229,9 +2246,10 @@
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-TRIBUNA-TRACTOR-2025-26"
+      "SRC-TRIBUNA-TRACTOR-2025-26",
+      "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26"
     ],
-    "notes": "2025-26 competition-specific player statistics: 2 appearances, 0 goals. Starts, minutes and assists are not available in this source excerpt."
+    "notes": "FBref 2025-26 Persian Gulf Pro League table: 2 apps, 2 starts, 180 minutes, 0 goals."
   },
   {
     "record_id": "PSR-S1404-CL017-P00000028",

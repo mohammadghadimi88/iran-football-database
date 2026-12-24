@@ -1443,7 +1443,9 @@
     "player_id": "P00000200",
     "name_fa": "علیرضا جعفرپور",
     "name_en": "Alireza Jafarpour",
-    "aliases": [],
+    "aliases": [
+      "Ali Reza Jafarpour"
+    ],
     "status": "partially_verified",
     "notes": "Initial 2025-26 Shams Azar squad entry based on Tribuna's season-specific roster page; Persian spelling normalized."
   },

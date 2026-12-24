@@ -1331,5 +1331,22 @@
       "assists"
     ],
     "notes": "FBref player profile lists 4 apps, 3 starts and 214 minutes for Sepahan."
+  },
+  {
+    "source_id": "SRC-FBREF-TRACTOR-PLAYINGTIME-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Tractor playing time and standard statistics — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/squads/0230c3aa/2025-2026/Tractor-Sazi-Stats",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists",
+      "listed_positions"
+    ],
+    "notes": "FBref page explicitly separates Persian Gulf Pro League tables. Player playing-time values and the visible standard-stat rows are transcribed from the league-only tables, not all competitions."
   }
 ]

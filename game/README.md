@@ -38,3 +38,13 @@ No match result, player rating, season simulation, championship table, account, 
 ## GitHub Pages
 
 Publish from the `main` branch and repository root in GitHub Settings → Pages. The app is static and needs no server or paid hosting. During local testing, serve the repository through a local HTTP server; browsers may block `fetch()` when opening `index.html` directly as a `file://` URL.
+
+
+## Updated MVP interaction rules
+
+- A lineup always has 11 unique players in a 4-3-3: 1 GK, 4 DF, 3 MF, 3 FW.
+- A player is eligible only for their recorded primary or secondary position group.
+- Tapping an occupied pitch slot selects that slot for replacement; the current player remains available as the slot occupant until replaced.
+- “Undo one pick” removes the most recently added player and reopens that position.
+- The user may inspect all players, but ineligible players cannot be placed in the active position.
+- Completing all 11 positions ends the round and saves the lineup locally.

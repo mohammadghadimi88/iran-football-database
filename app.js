@@ -102,10 +102,10 @@
     const squad=state.squads.get(state.draw.season_id+"-"+state.draw.club_id);
     $("roster-title").textContent=squad.club_name_fa;
     $("player-count").textContent=faDigits(squad.players.length)+" بازیکن";
-    $("draft-subtitle").textContent="تیم قرعه: "+squad.club_name_fa+" · فصل "+seasonLabel(state.draw.season_id);
+    $("draft-subtitle").textContent="تیم قرعه: "+squad.club_name_fa+" · فصل "+seasonLabel(state.draw.season_id)+" | ۱۱ بازیکن بدون تکرار؛ فقط پست‌های ثبت‌شده مجازند.";
     renderDraft();show("draft-screen");
   }
-  function currentSlot(){const target=state.targetSlotId&&slotPlan.find(s=>s.id===state.targetSlotId&&!state.lineup.some(x=>x.slot.id===s.id));return target||slotPlan.find(s=>!state.lineup.some(x=>x.slot.id===s.id))||null;}
+  function currentSlot(){const target=state.targetSlotId&&slotPlan.find(s=>s.id===state.targetSlotId);return target||slotPlan.find(s=>!state.lineup.some(x=>x.slot.id===s.id))||null;}
   function isEligible(player,slot){const positions=[player.position_group,...(player.secondary_positions||[])].filter(Boolean);return positions.includes(slot.pos);}
   function selectedIds(){return new Set(state.lineup.map(x=>x.player.player_id));}
   function renderPitch(){
@@ -113,8 +113,8 @@
     const rows=[{key:"fwd",slots:slotPlan.filter(s=>s.row==="fwd")},{key:"mid",slots:slotPlan.filter(s=>s.row==="mid")},{key:"def",slots:slotPlan.filter(s=>s.row==="def")},{key:"gk",slots:slotPlan.filter(s=>s.row==="gk")}];
     layer.innerHTML=rows.map(row=>'<div class="slot-row">'+row.slots.map(slot=>{
       const chosen=state.lineup.find(x=>x.slot.id===slot.id);
-      const active=!chosen && currentSlot()?.id===slot.id;
-      return '<button class="slot '+(chosen?'filled ':'')+(active?'active':'')+'" data-slot="'+slot.id+'" '+(chosen?'disabled':'')+'><span class="slot-number">'+(chosen?escapeHtml(initials(chosen.player.name_fa)):active?'●':"＋")+'</span><span class="slot-name">'+(chosen?escapeHtml(chosen.player.name_fa):"خالی")+'</span><span class="slot-pos">'+posName(slot.pos)+'</span></button>';
+      const active=currentSlot()?.id===slot.id;
+      return '<button class="slot '+(chosen?'filled ':'')+(active?'active':'')+'" data-slot="'+slot.id+'"><span<span class="slot-number">'+(chosen?escapeHtml(initials(chosen.player.name_fa)):active?'●':"＋")+'</span><span class="slot-name">'+(chosen?escapeHtml(chosen.player.name_fa):"خالی")+'</span><span class="slot-pos">'+posName(slot.pos)+'</span></button>';
     }).join("")+'</div>').join("");
     const count=state.lineup.length;$("progress-label").textContent=faDigits(count)+" از ۱۱ بازیکن";
     $("progress-bar").style.width=(count/11*100)+"%";
@@ -123,7 +123,8 @@
   }
   function renderRoster(){
     const squad=state.squads.get(state.draw.season_id+"-"+state.draw.club_id),slot=currentSlot(),used=selectedIds();
-    const available=squad.players.filter(p=>!used.has(p.player_id));
+    const occupying=state.lineup.find(x=>slot&&x.slot.id===slot.id);
+    const available=squad.players.filter(p=>!used.has(p.player_id)||p.player_id===occupying?.player.player_id);
     const list=state.filter==="all"?available:available.filter(p=>slot&&isEligible(p,slot));
     $("roster-list").innerHTML=list.length?list.map(p=>{
       const apps=p.league_appearances;
@@ -137,11 +138,25 @@
   function renderDraft(){renderPitch();renderRoster();}
   function choosePlayer(id){
     const squad=state.squads.get(state.draw.season_id+"-"+state.draw.club_id),player=squad.players.find(p=>p.player_id===id),slot=currentSlot();
-    if(!player||!slot||selectedIds().has(id))return;
-    if(!isEligible(player,slot)){return;}
-    if(state.lineup.some(x=>x.slot.id===slot.id))return;
-    state.lineup.push({slot,player});state.targetSlotId=null;state.slotIndex=slotPlan.findIndex(s=>!state.lineup.some(x=>x.slot.id===s.id));
+    if(!player||!slot)return;
+    if(!isEligible(player,slot))return;
+    const existing=state.lineup.findIndex(x=>x.slot.id===slot.id);
+    if(existing>=0){
+      if(state.lineup[existing].player.player_id===id)return;
+      if(state.lineup.some((x,i)=>i!==existing&&x.player.player_id===id))return;
+      state.lineup.splice(existing,1);
+    }else if(selectedIds().has(id))return;
+    state.lineup.push({slot,player});
+    state.targetSlotId=null;
+    state.slotIndex=slotPlan.findIndex(s=>!state.lineup.some(x=>x.slot.id===s.id));
     if(state.lineup.length===11){renderPitch();finishGame();return;}
+    renderDraft();
+  }
+  function undoPick(){
+    if(!state.lineup.length)return;
+    const last=state.lineup.pop();
+    state.targetSlotId=last.slot.id;
+    state.filter="required";
     renderDraft();
   }
   function finishGame(){
@@ -164,6 +179,7 @@
   $("go-draft").addEventListener("click",startDraft);
   $("back-to-setup").addEventListener("click",resetToSetup);
   $("quit-draft").addEventListener("click",()=>show("draw-screen"));
+  $("undo-pick").addEventListener("click",undoPick);
   $("new-game").addEventListener("click",startDraw);
   $("change-club").addEventListener("click",resetToSetup);
   $("position-filters").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(!b)return;state.filter=b.dataset.filter;renderRoster();});

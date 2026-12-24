@@ -1,101 +1,59 @@
-# 2025–26 league club roster expansion — partial batch
+# 2025–26 league club roster expansion — initial coverage
 
-This batch adds initial, deliberately partial player lists for 12 additional clubs. The objective is broad database coverage; it is not a claim that the roster files are complete.
+Updated: 2026-12-24
 
-## گل‌گهر سیرجان (CL039)
-- Initial entries: 20
-- File: `data/club_squads/S1404-CL039.json`
-- Sources: SRC-NFT-GOLGOHAR-2025-26, SRC-TRIBUNA-GOLGOHAR-2025-26
+## Scope and status
 
-## پرسپولیس (CL014)
-- Initial entries: 17
-- File: `data/club_squads/S1404-CL014.json`
-- Sources: SRC-NFT-PERSEPOLIS-2025-26, SRC-FBREF-PERSEPOLIS-2025-26
+Initial season/club roster files now exist for all 16 clubs in the 2025–26 Persian Gulf Pro League. This is coverage of the database structure and available player evidence, **not complete squad coverage**. Several clubs have only a handful of names because the accessible season-specific sources expose partial lists.
 
-## فولاد خوزستان (CL034)
-- Initial entries: 13
-- File: `data/club_squads/S1404-CL034.json`
-- Sources: SRC-NFT-FOOLAD-2025-26, SRC-TRIBUNA-FOOLAD-2025-26
+## Club coverage
 
-## چادرملو اردکان (EXT002)
-- Initial entries: 2
-- File: `data/club_squads/S1404-EXT002.json`
-- Sources: SRC-FBREF-CHADOR-2025-26, SRC-NFT-CHADOR-2025-26
+| Club | ID | Initial entries | Entries with league stats |
+|---|---|---:|---:|
+| Esteghlal | CL004 | 26 | 26 |
+| Tractor | CL017 | 29 | 0 |
+| Sepahan | CL025 | 39 | 0 |
+| Gol Gohar | CL039 | 20 | 8 |
+| Chadormalu | EXT002 | 7 | 3 |
+| Persepolis | CL014 | 17 | 17 |
+| Foolad | CL034 | 13 | 5 |
+| Fajr Sepasi | CL033 | 5 | 3 |
+| Kheybar | CL020 | 23 | 3 |
+| Malavan | CL041 | 2 | 1 |
+| Paykan | CL016 | 1 | 1 |
+| Esteghlal Khuzestan | CL006 | 15 | 0 |
+| Aluminium Arak | CL001 | 8 | 3 |
+| Shams Azar | EXT001 | 7 | 2 |
+| Zob Ahan | CL022 | 5 | 2 |
+| Mes Rafsanjan | CL043 | 13 | 6 |
+| **Total** | **16 clubs** | **230** | **80 player-season records overall** |
 
-## فجر سپاسی شیراز (CL033)
-- Initial entries: 1
-- File: `data/club_squads/S1404-CL033.json`
-- Sources: SRC-FBREF-FAJR-2025-26
+The 230 roster entries reference 226 distinct player identities because some players have more than one club entry in the same season. The canonical player-season dataset currently contains 80 records, including the 26 initial Esteghlal records.
 
-## خیبر خرم‌آباد (CL020)
-- Initial entries: 3
-- File: `data/club_squads/S1404-CL020.json`
-- Sources: SRC-NFT-KHEYBAR-2025-26, SRC-FBREF-KHEYBAR-2025-26
+## Important data-quality decisions
 
-## ملوان بندرانزلی (CL041)
-- Initial entries: 2
-- File: `data/club_squads/S1404-CL041.json`
-- Sources: SRC-FBREF-MALAVAN-2025-26
+- A player appearing in a season squad list is not automatically treated as having made a league appearance.
+- Appearances, starts, minutes, goals and assists are populated only when the source explicitly exposes the value. Unknown values remain null.
+- Player IDs are shared across club files when the same identity is recognized; club-specific participation is stored in separate player-season records.
+- Ratings remain null.
+- Some roster previews are partial. Low counts for Chadormalu, Malavan, Paykan and others mean **not yet researched**, not that those clubs used only those players.
+- An unfiltered FotMob team overview was found for Shams Azar and Paykan, but it may reflect the current 2026–27 squad. It was explicitly excluded from the 2025–26 season assignment.
+- Shams Azar was corrected to use only season-specific roster evidence plus FBref competition statistics.
 
-## پیکان تهران (CL016)
-- Initial entries: 2
-- File: `data/club_squads/S1404-CL016.json`
-- Sources: SRC-NFT-PAYKAN-2025-26, SRC-FOTMOB-PAYKAN-2025-26
+## Club squad files
 
-## استقلال خوزستان (CL006)
-- Initial entries: 1
-- File: `data/club_squads/S1404-CL006.json`
-- Sources: SRC-FBREF-ESTKHZ-2025-26
+Each club has a file under `data/club_squads/` named `S1404-{club_id}.json`. The file is a convenient roster view. Canonical performance records are stored in `data/player_season_records.json`.
 
-## آلومینیوم اراک (CL001)
-- Initial entries: 8
-- File: `data/club_squads/S1404-CL001.json`
-- Sources: SRC-NFT-ALUMINIUM-2025-26, SRC-TRIBUNA-ALUMINIUM-2025-26
+## Main source families
 
-## شمس‌آذر قزوین (EXT001)
-- Initial entries: 24
-- File: `data/club_squads/S1404-EXT001.json`
-- Sources: SRC-FOTMOB-SHAMSAZAR-2025-26, SRC-TRIBUNA-SHAMSAZAR-2025-26
+- National-Football-Teams: season-specific player appearance and goal lists for Gol Gohar, Persepolis, Foolad, Chadormalu, Kheybar, Paykan, Aluminium Arak and Mes Rafsanjan.
+- FBref: season-specific roster and/or competition statistics for Persepolis, Fajr Sepasi, Chadormalu, Kheybar, Shams Azar, Zob Ahan and Malavan.
+- Tribuna: season-specific squad lists for Gol Gohar, Foolad, Kheybar, Malavan, Aluminium Arak, Shams Azar, Mes Rafsanjan, Zob Ahan and Esteghlal Khuzestan.
+- Other season-specific roster references are listed in `data/sources.json`.
 
-## ذوب‌آهن اصفهان (CL022)
-- Initial entries: 5
-- File: `data/club_squads/S1404-CL022.json`
-- Sources: SRC-FBREF-ZOBAHAN-2025-26, SRC-TRIBUNA-ZOBAHAN-2025-26
+## Next work
 
-## مس رفسنجان (CL043)
-- Initial entries: 13
-- File: `data/club_squads/S1404-CL043.json`
-- Sources: SRC-NFT-MES-2025-26, SRC-TRIBUNA-MES-2025-26
-
-## Data rules
-- Existing player identities are reused by exact English-name match where available.
-- New identities use stable IDs P00000197 and lower.
-- Competition appearances/goals are entered only where the retrieved source preview explicitly exposed them.
-- Unknown values remain null. Ratings remain null.
-- Squad-only entries do not imply a league appearance.
-- Several club lists are very incomplete and require a second pass.
-
-## Sources
-- Gol Gohar Sirjan 2025/26 — https://www.national-football-teams.com/app.php/club/12913/2025/Gol_Gohar_Sirjan.html
-- Gol Gohar Squad 2025/2026 — https://tribuna.com/en/clubs/gol-gohar/squad/2025-2026/
-- Persepolis Tehran 2025/26 — https://www.national-football-teams.com/club/1235/2025_1/Persepolis_Tehran.html
-- 2025-2026 Persepolis Roster Details — https://fbref.com/en/squads/95f42e44/2025-2026/roster/Persepolis-Roster-Details
-- Foolad Khuzestan 2025/26 — https://www.national-football-teams.com/club/1232/2025/Foolad_Khuzestan.html
-- Foolad Squad 2025/2026 — https://tribuna.com/en/clubs/foolad/squad/2025-2026/
-- 2025-2026 Chadormalu SC Roster Details — https://fbref.com/en/squads/2cd76900/2025-2026/roster/Chadormalu-SC-Roster-Details
-- Chadormalou Ardakan 2025/26 — https://www.national-football-teams.com/club/33705/2025_1/Chadormalou_Ardakan.html
-- 2025-2026 Fajr Sepasi Roster Details — https://fbref.com/en/squads/70fc9d60/2025-2026/roster/Fajr-Sepasi-Roster-Details
-- Kheybar Khorramabad 2025/26 — https://www.national-football-teams.com/club/21370/2025_1/Kheybar_Khorramabad.html
-- 2025-2026 Kheybar Khorramabad Stats — https://fbref.com/en/squads/35d37617/2025-2026/Kheybar-Khorramabad-Stats
-- 2025-2026 Malavan Roster Details — https://fbref.com/en/squads/e4ec7ab0/2025-2026/roster/Malavan-Roster-Details
-- Paykan Tehran 2025/26 — https://www.national-football-teams.com/club/1234/2025_1/Paykan_Tehran.html
-- Paykan team overview and squad — https://www.fotmob.com/teams/101619/overview/paykan
-- 2025-2026 Esteghlal Khuzestan Roster Details — https://fbref.com/en/squads/dbad5f2c/2025-2026/roster/Esteghlal-Khuzestan-Roster-Details
-- Aluminium Arak 2025/26 — https://www.national-football-teams.com/club/21369/2025_1/Aluminium_Arak.html
-- Aluminium Arak Squad 2025/2026 — https://tribuna.com/en/clubs/aluminium-arak/squad/2025-2026/
-- Shams Azar Qazvin team overview and squad — https://www.fotmob.com/teams/1303998/overview/shams-azar-qazvin
-- Shams Azar Squad 2025/2026 — https://tribuna.com/en/clubs/shams-azar-qazvin/squad/2025-2026/
-- 2025-2026 Zob Ahan Stats — https://fbref.com/en/squads/f8106fc0/2025-2026/Zob-Ahan-Stats
-- Zob Ahan Squad 2025/2026 — https://tribuna.com/en/clubs/zob-ahan/squad/2025-2026/
-- Mes Rafsanjan 2025/26 — https://national-football-teams.com/app.php/club/12106/2025/Mes_Rafsanjan.html
-- Mes Rafsanjan Squad 2025/2026 — https://tribuna.com/en/clubs/mes-rafsanjan/squad/2025-2026/
+1. Expand the thin rosters (especially Paykan, Malavan, Fajr, Chadormalu and Esteghlal Khuzestan).
+2. Populate player-level statistics for Tractor and Sepahan from their competition-specific pages.
+3. Review cross-club transfers and create separate player-season records for each confirmed club spell.
+4. Only after roster and statistics coverage improves, design the season-aware rating model.

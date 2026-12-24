@@ -14,9 +14,9 @@
       "name_en": "Mohammad Javad Kia",
       "position_group": "GK",
       "shirt_number": null,
-      "league_appearances": 17,
-      "starts": null,
-      "minutes": null,
+      "league_appearances": 18,
+      "starts": 18,
+      "minutes": 1620,
       "goals": null,
       "assists": null,
       "rating": null,
@@ -24,9 +24,10 @@
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-FBREF-ESTKHZ-2025-26",
-        "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26"
+        "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26",
+        "SRC-FBREF-ESTKHZ-STATS-2025-26"
       ],
-      "notes": "Fussball Europa 2025/26 page; one competition and 16 players used. Unknown fields remain null."
+      "notes": "FBref 2025-26 Persian Gulf Pro League team/player statistics; league-only values. Unknown fields remain null."
     },
     {
       "player_id": "P00000223",
@@ -72,19 +73,20 @@
       "name_en": "Sajjad Danaye Baghaki",
       "position_group": "DF",
       "shirt_number": 4,
-      "league_appearances": 17,
-      "starts": null,
-      "minutes": null,
+      "league_appearances": 20,
+      "starts": 16,
+      "minutes": 1267,
       "goals": null,
-      "assists": 1,
+      "assists": null,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-TRIBUNA-ESTKHZ-2025-26",
-        "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26"
+        "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26",
+        "SRC-FBREF-ESTKHZ-STATS-2025-26"
       ],
-      "notes": "Fussball Europa 2025/26 page; one competition and 16 players used. Unknown fields remain null."
+      "notes": "FBref 2025-26 Persian Gulf Pro League team/player statistics; league-only values. Unknown fields remain null."
     },
     {
       "player_id": "P00000226",
@@ -111,19 +113,20 @@
       "name_en": "Mohammadreza Mehdizadeh Kasani",
       "position_group": "DF",
       "shirt_number": 66,
-      "league_appearances": 20,
-      "starts": null,
-      "minutes": 1800,
+      "league_appearances": 21,
+      "starts": 21,
+      "minutes": 1890,
       "goals": 1,
-      "assists": null,
+      "assists": 0,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-TRIBUNA-ESTKHZ-2025-26",
-        "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26"
+        "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26",
+        "SRC-FBREF-ESTKHZ-STATS-2025-26"
       ],
-      "notes": "Fussball Europa 2025/26 page; one competition and 16 players used. Unknown fields remain null."
+      "notes": "FBref 2025-26 Persian Gulf Pro League team/player statistics; league-only values. Unknown fields remain null."
     },
     {
       "player_id": "P00000228",
@@ -150,19 +153,20 @@
       "name_en": "Ghasem Latifi",
       "position_group": "MF",
       "shirt_number": 29,
-      "league_appearances": 16,
-      "starts": null,
-      "minutes": null,
-      "goals": 1,
+      "league_appearances": 21,
+      "starts": 18,
+      "minutes": 1610,
+      "goals": null,
       "assists": null,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
         "SRC-TRIBUNA-ESTKHZ-2025-26",
-        "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26"
+        "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26",
+        "SRC-FBREF-ESTKHZ-STATS-2025-26"
       ],
-      "notes": "Fussball Europa 2025/26 page; one competition and 16 players used. Unknown fields remain null."
+      "notes": "FBref 2025-26 Persian Gulf Pro League team/player statistics; league-only values. Unknown fields remain null."
     },
     {
       "player_id": "P00000230",
@@ -574,18 +578,19 @@
       "name_en": "Mohammadmehdi Ahmadi",
       "position_group": "DF",
       "shirt_number": null,
-      "league_appearances": 20,
-      "starts": null,
-      "minutes": 1800,
-      "goals": null,
-      "assists": null,
+      "league_appearances": 21,
+      "starts": 21,
+      "minutes": 1871,
+      "goals": 0,
+      "assists": 0,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26"
+        "SRC-FUSSBALLEUROPA-ESTKHZ-2025-26",
+        "SRC-FBREF-ESTKHZ-STATS-2025-26"
       ],
-      "notes": "Fussball Europa 2025/26 page; one competition and 16 players used. Unknown fields remain null."
+      "notes": "FBref 2025-26 Persian Gulf Pro League team/player statistics; league-only values. Unknown fields remain null."
     },
     {
       "player_id": "P00000468",

@@ -1,6 +1,6 @@
 # 2025–26 league club roster expansion — working coverage
 
-Updated: 2026-12-24
+Updated: 2026-12-24 (Persepolis FBref statistics pass)
 
 ## Scope and status
 
@@ -36,6 +36,12 @@ The master player registry currently contains 453 unique player IDs. The canonic
 - Sepahan: further league-only playing time added for Mohammad Daneshgar (21 apps, 21 starts, 1,844 min), Ehsan Hajsafi (21, 21, 1,822), Aria Yousefi (20, 20, 1,791), Vakhdat Khanonov (4, 3, 214), and Amin Hazbavi (17, 13, 1,183, 2 goals, 0 assists).
 - Sepahan player data was also improved for Hossein Hosseini, Mohammad Reza Akhbari, Arash Rezavand, Ricardo Alves, Majid Aliyari, Omid Noorafkan, Mohammadmehdi Lotfi, Mohammad Askari and Kaveh Rezaei.
 - Cross-club spells: Ali Khodadadi is recorded separately for Chadormalu (15 apps, 778 min) and Sepahan (3 apps, 151 min); Javad Aghaeipour for Sepahan (8 apps, 131 min) and Aluminium Arak (5 apps, 424 min); Ali Aarabi/Aliasghar Aarabi for Sepahan (2 apps, 78 min) and Paykan (6 apps, 482 min). Each person reuses one player ID across the two club records.
+
+## Latest enrichment pass
+
+- Added league-only FBref playing-time and standard-stat values for Ali Alipour (22 apps, 22 starts, 1,942 minutes, 6 goals, 6 assists), Payam Niazmand (21 apps, 21 starts, 1,890 minutes, 0 goals, 0 assists), and Hossein Kanaanizadegan (18 apps, 17 starts, 1,482 minutes, 1 goal; assists remain unknown).
+- Source: [FBref Persepolis 2025-26 Persian Gulf Pro League stats](https://fbref.com/en/squads/95f42e44/2025-2026/c64/Persepolis-Stats-Persian-Gulf-Pro-League).
+- Roster coverage is still partial: FBref's team page reports 29 players used, while this working file contains 17. Further expansion is queued without blocking other clubs.
 
 ## Competition separation and uncertainty
 

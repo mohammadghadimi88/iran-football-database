@@ -1399,5 +1399,22 @@
       "player_identity"
     ],
     "notes": "FBref individual player page separates the two 2025-26 club spells: Mes Rafsanjan 11 apps, 9 starts, 743 minutes, 2 goals, 0 assists; Fajr Sepasi 8 apps, 6 starts, 444 minutes, 4 goals, 0 assists."
+  },
+  {
+    "source_id": "SRC-FBREF-MES-PLAYER-STATS-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Mes Rafsanjan standard statistics — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/squads/971f2157/2025-2026/Mes-Rafsanjan-Stats",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists",
+      "listed_positions"
+    ],
+    "notes": "Visible FBref league table rows include Ahmadreza Zendehrouh (21 apps, 21 starts, 1,710 minutes, 0 goals, 2 assists) and Milad Fakhreddini (21 apps, 19 starts, 1,622 minutes, 0 goals, 2 assists)."
   }
 ]

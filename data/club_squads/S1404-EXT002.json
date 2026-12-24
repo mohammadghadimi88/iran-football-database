@@ -421,18 +421,19 @@
       "name_en": "Ali Khodadadi",
       "position_group": "FW",
       "shirt_number": null,
-      "league_appearances": 13,
-      "starts": null,
-      "minutes": null,
+      "league_appearances": 15,
+      "starts": 8,
+      "minutes": 778,
       "goals": 1,
-      "assists": null,
+      "assists": 1,
       "rating": null,
       "rating_status": "not_rated",
       "evidence_status": "partially_verified",
       "source_ids": [
-        "SRC-FUSSBALLEUROPA-CHADOR-2025-26"
+        "SRC-FUSSBALLEUROPA-CHADOR-2025-26",
+        "SRC-FBREF-PLAYER-P00000089-2025-26"
       ],
-      "notes": "Fussball Europa 2025/26 season page. Source indicates one competition; starts and unreported values remain null."
+      "notes": "FBref 2025-26 domestic league player summary: 15 apps, 8 starts, 778 minutes, 1 goals, 1 assists. Separate club spell."
     },
     {
       "player_id": "P00000365",

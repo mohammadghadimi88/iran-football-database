@@ -281,5 +281,80 @@
       "broad_positions"
     ],
     "notes": "Season-specific squad table, updated 3 February 2026. Used to create a broad initial roster; registration does not imply a Persian Gulf Pro League appearance."
+  },
+  {
+    "source_id": "SRC-NFT-SEPAHAN-2025-26",
+    "publisher": "National-Football-Teams.com",
+    "title": "Sepahan Isfahan 2025/26",
+    "url": "https://www.national-football-teams.com/club/1237/2025/Sepahan_Isfahan.html",
+    "source_type": "season_player_roster_and_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "league_appearances",
+      "league_goals"
+    ],
+    "notes": "Competition-specific season player list. Search preview confirms Hossein Hosseini (15 apps), Mohammad Reza Akhbari (7), Ehsan Hajsafi (21), Mohammad Daneshgar (21), Aria Yousefi (20), Amin Hazbavi (17); use this as a source for later player record/stat population."
+  },
+  {
+    "source_id": "SRC-FBREF-SEPAHAN-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Sepahan Stats — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/squads/e39cf61a/2025-2026/c64/Sepahan-Stats-Persian-Gulf-Pro-League",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "player_identity",
+      "positions",
+      "appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "Competition-specific statistics; search preview confirms goalkeeper totals for Hossein Hosseini and Mohammad Reza Akhbari and team totals. Team record differs from other table sources; do not use team totals to overwrite the central league table without reconciliation."
+  },
+  {
+    "source_id": "SRC-FBREF-SEPAHAN-ROSTER-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Sepahan Roster Details",
+    "url": "https://fbref.com/en/squads/e39cf61a/2025-2026/roster/Sepahan-Roster-Details",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_roster",
+      "player_identity",
+      "positions"
+    ],
+    "notes": "Season-specific roster detail page, listing players by position and player profiles. Registration does not necessarily mean a league appearance."
+  },
+  {
+    "source_id": "SRC-ZEROZERO-SEPAHAN-2025-26",
+    "publisher": "Zerozero.pt",
+    "title": "Sepahan — Persian Gulf Pro League 2025/26 squad",
+    "url": "https://www.zerozero.pt/equipa/sepahan?epoca_id=155",
+    "source_type": "season_squad_list",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_squad_list",
+      "shirt_numbers",
+      "broad_positions"
+    ],
+    "notes": "Season-filtered roster list with players grouped by goalkeepers, defenders, midfielders and forwards; includes a wider registration list than players with league appearances."
+  },
+  {
+    "source_id": "SRC-TRANSFERMARKT-SEPAHAN-2025-26",
+    "publisher": "Transfermarkt",
+    "title": "Sepahan FC detailed squad 25/26",
+    "url": "https://www.transfermarkt.com/sepahan-fc/kader/verein/4947/saison_id/2025",
+    "source_type": "season_roster",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "season_squad_list",
+      "player_positions",
+      "shirt_numbers"
+    ],
+    "notes": "Independent season squad cross-check; roster page reports a squad of 33."
   }
 ]

@@ -48,3 +48,17 @@ To be decided before public redistribution of collected data. Source facts, comp
 
 
 Latest 2025–26 working coverage: 476 club-roster entries, 453 master player identities, 392 player-season records and 89 registered sources. See `research/S1404-05/remaining-clubs-initial-rosters.md` for club-level counts and validation.
+
+## Play the game
+
+A first playable Persian web-game prototype is available from the repository root:
+
+- Open `index.html` through GitHub Pages.
+- Choose your club.
+- The game randomly draws another available club-season from the database.
+- Draft an 11-player lineup from that historical roster in a fixed 4-3-3 formation. Players can only fill their primary or recorded secondary position, and each player can be selected once.
+- The current data coverage makes 2025–26 the only playable season for now. More club-season files automatically expand the draw pool when added.
+
+This first version deliberately stops at lineup creation. Match simulation, ratings, league progression and multiplayer are not enabled until their rules and data are ready. The interface is mobile-responsive and uses the existing JSON database directly; no paid backend is required. Future club logos can be added without changing player IDs or the game data model.
+
+Game implementation notes: [game/README.md](game/README.md).

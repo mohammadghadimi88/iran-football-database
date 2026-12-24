@@ -1223,5 +1223,65 @@
       "assists"
     ],
     "notes": "FBref player club summary explicitly separates 2025-26 domestic league statistics by club. Each club spell is recorded separately."
+  },
+  {
+    "source_id": "SRC-FBREF-SEPAHAN-STATS-2025-26",
+    "publisher": "FBref",
+    "title": "2025-2026 Sepahan Stats — Persian Gulf Pro League",
+    "url": "https://fbref.com/en/squads/e39cf61a/2025-2026/c64/Sepahan-Stats-Persian-Gulf-Pro-League",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "player_identity"
+    ],
+    "notes": "Team table exposes league-only goalkeeper rows for Hossein Hosseini (15 apps, 15 starts, 1,350 min) and Mohammad Reza Akhbari (7, 7, 630)."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-ARASH-REZAVAND-2025-26",
+    "publisher": "FBref",
+    "title": "Arash Rezavand — 2025-26 Persian Gulf Pro League statistics",
+    "url": "https://fbref.com/en/players/cfed2b5d/Arash-Rezavand",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "player_identity"
+    ],
+    "notes": "Individual FBref season row gives league playing time: 18 appearances, 12 starts, 1,065 minutes."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-RICARDO-ALVES-2025-26",
+    "publisher": "FBref",
+    "title": "Ricardo Alves — 2025-26 Persian Gulf Pro League statistics",
+    "url": "https://fbref.com/en/players/dbe8fa20/Ricardo-Alves-Coelho-Silva",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "player_identity"
+    ],
+    "notes": "Individual FBref season row gives league playing time: 16 appearances, 16 starts, 1,417 minutes."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-MAJID-ALIYARI-2025-26",
+    "publisher": "FBref",
+    "title": "Majid Aliyari — 2025-26 Persian Gulf Pro League statistics",
+    "url": "https://fbref.com/en/players/5eba03a3/Majid-Aliyari",
+    "source_type": "season_player_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "player_identity"
+    ],
+    "notes": "Individual FBref season row gives league playing time: 13 appearances, 5 starts, 619 minutes."
   }
 ]

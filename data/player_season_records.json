@@ -8681,7 +8681,7 @@
     "season_id": "S1405",
     "club_id": "CL004",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 15,
+    "appearances": 16,
     "starts": 15,
     "minutes": null,
     "goals": 0,
@@ -8695,7 +8695,7 @@
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-ALLFOOTBALL-ESTEghlal-SQUAD-2026-27"
     ],
-    "notes": "All Football 2026/27 squad table accessed 2026-12-25: Habib Far Abbasi, 15 appearances, 15 starts, 0 goals, 0 assists. Minutes not supplied in accessible preview. All Football 2026/27 squad table accessed 2026-12-25: Habib Farabbasi, 15 appearances, 15 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table."
+    "notes": "All Football 2026/27 squad table accessed 2026-12-25: Habib Far Abbasi, 15 appearances, 15 starts, 0 goals, 0 assists. Minutes not supplied in accessible preview. All Football 2026/27 squad table accessed 2026-12-25: Habib Farabbasi, 15 appearances, 15 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Habib Far Abbasi, 16 appearances, 15 starts, 0 goals, 0 assists. Minutes not supplied in accessible table; existing goal/assist values retained if previously recorded."
   },
   {
     "record_id": "PSR-S1405-CL004-P00000025",
@@ -8703,7 +8703,7 @@
     "season_id": "S1405",
     "club_id": "CL004",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 12,
+    "appearances": 13,
     "starts": 12,
     "minutes": null,
     "goals": 0,
@@ -8717,7 +8717,7 @@
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-ALLFOOTBALL-ESTEghlal-SQUAD-2026-27"
     ],
-    "notes": "All Football Esteghlal squad table retrieved 2026-12-25: Aref Aghasi 12 appearances, 12 starts; table reports 0 goals and 0 assists. Existing goal totals retained where a different leaderboard snapshot reports another figure. Minutes unavailable in accessible preview. All Football 2026/27 squad table accessed 2026-12-25: Aref Aghasi, 12 appearances, 12 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table."
+    "notes": "All Football Esteghlal squad table retrieved 2026-12-25: Aref Aghasi 12 appearances, 12 starts; table reports 0 goals and 0 assists. Existing goal totals retained where a different leaderboard snapshot reports another figure. Minutes unavailable in accessible preview. All Football 2026/27 squad table accessed 2026-12-25: Aref Aghasi, 12 appearances, 12 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Aref Aghasi, 13 appearances, 12 starts, 0 goals, 0 assists. Minutes not supplied in accessible table; existing goal/assist values retained if previously recorded."
   },
   {
     "record_id": "PSR-S1405-CL004-P00000022",
@@ -8789,7 +8789,7 @@
     "season_id": "S1405",
     "club_id": "CL004",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 11,
+    "appearances": 12,
     "starts": 11,
     "minutes": null,
     "goals": 1,
@@ -8803,7 +8803,7 @@
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-ALLFOOTBALL-ESTEghlal-SQUAD-2026-27"
     ],
-    "notes": "All Football Esteghlal squad table retrieved 2026-12-25: Saleh Hardani 11 appearances, 11 starts; table reports 1 goals and 1 assists. Existing goal totals retained where a different leaderboard snapshot reports another figure. Minutes unavailable in accessible preview. All Football 2026/27 squad table accessed 2026-12-25: Saleh Hardani, 11 appearances, 11 starts, 1 goals, 1 assists. Minutes not supplied in the accessible table."
+    "notes": "All Football Esteghlal squad table retrieved 2026-12-25: Saleh Hardani 11 appearances, 11 starts; table reports 1 goals and 1 assists. Existing goal totals retained where a different leaderboard snapshot reports another figure. Minutes unavailable in accessible preview. All Football 2026/27 squad table accessed 2026-12-25: Saleh Hardani, 11 appearances, 11 starts, 1 goals, 1 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Saleh Hardani, 12 appearances, 11 starts, 2 goals, 5 assists. Minutes not supplied in accessible table; existing goal/assist values retained if previously recorded."
   },
   {
     "record_id": "PSR-S1405-CL004-P00000483",
@@ -8876,8 +8876,8 @@
     "season_id": "S1405",
     "club_id": "CL004",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 14,
-    "starts": 13,
+    "appearances": 16,
+    "starts": 14,
     "minutes": null,
     "goals": 7,
     "assists": 1,
@@ -8891,7 +8891,7 @@
       "SRC-FOOTBALLTRANSFERS-IPL-2026-27-PLAYER-LEADERBOARD",
       "SRC-ALLFOOTBALL-ESTEghlal-SQUAD-2026-27"
     ],
-    "notes": "FootballTransfers league leaderboard updated after matchday 16 (2026-12-19) lists Saeed Saharkhizan with 7 goals. Assists not provided in the leaderboard row. All Football Esteghlal squad table retrieved 2026-12-25: Saeed Saharkhizan 14 appearances, 13 starts; table reports 6 goals and 1 assists. Existing goal totals retained where a different leaderboard snapshot reports another figure. Minutes unavailable in accessible preview. All Football 2026/27 squad table accessed 2026-12-25: Saeed Saharkhizan, 14 appearances, 13 starts, 6 goals, 1 assists. Minutes not supplied in the accessible table. Source disagreement: All Football reports 6 goals and 1 assists; previously recorded values retained where they differ."
+    "notes": "FootballTransfers league leaderboard updated after matchday 16 (2026-12-19) lists Saeed Saharkhizan with 7 goals. Assists not provided in the leaderboard row. All Football Esteghlal squad table retrieved 2026-12-25: Saeed Saharkhizan 14 appearances, 13 starts; table reports 6 goals and 1 assists. Existing goal totals retained where a different leaderboard snapshot reports another figure. Minutes unavailable in accessible preview. All Football 2026/27 squad table accessed 2026-12-25: Saeed Saharkhizan, 14 appearances, 13 starts, 6 goals, 1 assists. Minutes not supplied in the accessible table. Source disagreement: All Football reports 6 goals and 1 assists; previously recorded values retained where they differ. All Football 2026/27 squad table accessed 2026-12-25: Saeed Saharkhizan, 16 appearances, 14 starts, 7 goals, 1 assists. Minutes not supplied in accessible table; existing goal/assist values retained if previously recorded."
   },
   {
     "record_id": "PSR-S1405-CL004-P00000006",
@@ -8962,7 +8962,7 @@
     "season_id": "S1405",
     "club_id": "CL004",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 6,
+    "appearances": 7,
     "starts": 1,
     "minutes": null,
     "goals": 1,
@@ -8976,7 +8976,7 @@
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-ALLFOOTBALL-ESTEghlal-SQUAD-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported. All Football 2026/27 squad table accessed 2026-12-25: Mohammadreza Azadi, 6 appearances, 1 starts, 1 goals, 0 assists. Minutes not supplied in the accessible table."
+    "notes": "All Football 2026/27 squad table accessed 2026-12-25: Mohammadreza Azadi, 6 appearances, 1 starts, 1 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Mohammadreza Azadi, 7 appearances, 1 starts, 1 goals, 0 assists. Minutes not supplied in accessible table; existing goal/assist values retained if previously recorded."
   },
   {
     "record_id": "PSR-S1405-CL004-P00000019",
@@ -8984,8 +8984,8 @@
     "season_id": "S1405",
     "club_id": "CL004",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": 6,
-    "starts": 4,
+    "appearances": 8,
+    "starts": 5,
     "minutes": null,
     "goals": 0,
     "assists": 0,
@@ -8998,7 +8998,7 @@
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-ALLFOOTBALL-ESTEghlal-SQUAD-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported. All Football 2026/27 squad table accessed 2026-12-25: Abolfazl Zamani, 6 appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table."
+    "notes": "All Football 2026/27 squad table accessed 2026-12-25: Abolfazl Zamani, 6 appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Abolfazl Zamani, 8 appearances, 5 starts, 0 goals, 0 assists. Minutes not supplied in accessible table; existing goal/assist values retained if previously recorded."
   },
   {
     "record_id": "PSR-S1405-CL006-P00000487",
@@ -9851,20 +9851,21 @@
     "season_id": "S1405",
     "club_id": "CL017",
     "competition_name": "Persian Gulf Pro League",
-    "appearances": null,
-    "starts": null,
+    "appearances": 12,
+    "starts": 12,
     "minutes": null,
-    "goals": null,
-    "assists": null,
+    "goals": 1,
+    "assists": 0,
     "primary_position": "DF",
     "secondary_positions": [],
     "rating": null,
     "rating_status": "not_rated",
     "evidence_status": "partially_verified",
     "source_ids": [
-      "SRC-PL-IPL-2026-27-ROSTERS"
+      "SRC-PL-IPL-2026-27-ROSTERS",
+      "SRC-ALLFOOTBALL-TRACTOR-SQUAD-2026-27"
     ],
-    "notes": "Current-season squad membership recorded; match statistics not yet imported."
+    "notes": "Current-season squad membership recorded; match statistics not yet imported. All Football 2026/27 squad table accessed 2026-12-25: Erfan Darvish Aali, 12 appearances, 12 starts, 1 goals, 0 assists. Minutes not supplied in accessible table; existing goal/assist values retained if previously recorded."
   },
   {
     "record_id": "PSR-S1405-CL017-P00000039",
@@ -9886,7 +9887,7 @@
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-ALLFOOTBALL-TRACTOR-SQUAD-2026-27"
     ],
-    "notes": "All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Farshad Faraji, 8 league appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Farshad Faraji, 8 appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in accessible preview. All Football 2026/27 squad table accessed 2026-12-25: Farshad Faraji, 8 appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table."
+    "notes": "All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Farshad Faraji, 8 league appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Farshad Faraji, 8 appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in accessible preview. All Football 2026/27 squad table accessed 2026-12-25: Farshad Faraji, 8 appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Farshad Faraji, 8 appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in accessible table; existing goal/assist values retained if previously recorded."
   },
   {
     "record_id": "PSR-S1405-CL017-P00000031",
@@ -9908,7 +9909,7 @@
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-ALLFOOTBALL-TRACTOR-SQUAD-2026-27"
     ],
-    "notes": "All Football 2026/27 squad table accessed 2026-12-25: Mehdi Shiri, 10 appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in accessible preview. All Football 2026/27 squad table accessed 2026-12-25: Mehdi Shiri, 10 appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table."
+    "notes": "All Football 2026/27 squad table accessed 2026-12-25: Mehdi Shiri, 10 appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in accessible preview. All Football 2026/27 squad table accessed 2026-12-25: Mehdi Shiri, 10 appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Mehdi Shiri, 10 appearances, 4 starts, 0 goals, 0 assists. Minutes not supplied in accessible table; existing goal/assist values retained if previously recorded."
   },
   {
     "record_id": "PSR-S1405-CL017-P00000038",
@@ -9930,7 +9931,7 @@
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-ALLFOOTBALL-TRACTOR-SQUAD-2026-27"
     ],
-    "notes": "All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Mohammad Naderi, 10 league appearances, 10 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Mohammad Naderi, 10 appearances, 10 starts, 0 goals, 0 assists. Minutes not supplied in accessible preview. All Football 2026/27 squad table accessed 2026-12-25: Mohammad Naderi, 10 appearances, 10 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table."
+    "notes": "All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Mohammad Naderi, 10 league appearances, 10 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Mohammad Naderi, 10 appearances, 10 starts, 0 goals, 0 assists. Minutes not supplied in accessible preview. All Football 2026/27 squad table accessed 2026-12-25: Mohammad Naderi, 10 appearances, 10 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Mohammad Naderi, 10 appearances, 10 starts, 0 goals, 0 assists. Minutes not supplied in accessible table; existing goal/assist values retained if previously recorded."
   },
   {
     "record_id": "PSR-S1405-CL017-P00000498",
@@ -9974,7 +9975,7 @@
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-ALLFOOTBALL-TRACTOR-SQUAD-2026-27"
     ],
-    "notes": "All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Shoja Khalilzadeh, 11 league appearances, 11 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Shoja Khalilzadeh, 11 appearances, 11 starts, 0 goals, 0 assists. Minutes not supplied in accessible preview. All Football 2026/27 squad table accessed 2026-12-25: Shoja Khalilzadeh, 11 appearances, 11 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table."
+    "notes": "All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Shoja Khalilzadeh, 11 league appearances, 11 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Shoja Khalilzadeh, 11 appearances, 11 starts, 0 goals, 0 assists. Minutes not supplied in accessible preview. All Football 2026/27 squad table accessed 2026-12-25: Shoja Khalilzadeh, 11 appearances, 11 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Shoja Khalilzadeh, 11 appearances, 11 starts, 0 goals, 0 assists. Minutes not supplied in accessible table; existing goal/assist values retained if previously recorded."
   },
   {
     "record_id": "PSR-S1405-CL017-P00000042",
@@ -10017,7 +10018,7 @@
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-ALLFOOTBALL-TRACTOR-SQUAD-2026-27"
     ],
-    "notes": "All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Odildzhon Khamrobekov, 12 league appearances, 12 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Odildzhon Khamrobekov, 12 appearances, 12 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table."
+    "notes": "All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Odildzhon Khamrobekov, 12 league appearances, 12 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Odildzhon Khamrobekov, 12 appearances, 12 starts, 0 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Odildzhon Khamrobekov, 12 appearances, 12 starts, 0 goals, 0 assists. Minutes not supplied in accessible table; existing goal/assist values retained if previously recorded."
   },
   {
     "record_id": "PSR-S1405-CL017-P00000043",
@@ -10039,7 +10040,7 @@
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-ALLFOOTBALL-TRACTOR-SQUAD-2026-27"
     ],
-    "notes": "All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Tibor Halilovic, 10 league appearances, 9 starts, 0 goals, 2 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Tibor Halilovic, 10 appearances, 9 starts, 0 goals, 2 assists. Minutes not supplied in the accessible table. Source disagreement: All Football reports 0 goals and 2 assists; previously recorded values retained where they differ."
+    "notes": "All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Tibor Halilovic, 10 league appearances, 9 starts, 0 goals, 2 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Tibor Halilovic, 10 appearances, 9 starts, 0 goals, 2 assists. Minutes not supplied in the accessible table. Source disagreement: All Football reports 0 goals and 2 assists; previously recorded values retained where they differ. All Football 2026/27 squad table accessed 2026-12-25: Tibor Halilović, 10 appearances, 9 starts, 0 goals, 2 assists. Minutes not supplied in accessible table; existing goal/assist values retained if previously recorded."
   },
   {
     "record_id": "PSR-S1405-CL017-P00000046",
@@ -10125,7 +10126,7 @@
       "SRC-PL-IPL-2026-27-ROSTERS",
       "SRC-ALLFOOTBALL-TRACTOR-SQUAD-2026-27"
     ],
-    "notes": "All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Tomislav Strkalj, 11 league appearances, 4 starts, 1 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Tomislav Strkalj, 11 appearances, 4 starts, 1 goals, 0 assists. Minutes not supplied in the accessible table."
+    "notes": "All Football Tractor S.C. 2026/27 squad table accessed 2026-12-25: Tomislav Strkalj, 11 league appearances, 4 starts, 1 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Tomislav Strkalj, 11 appearances, 4 starts, 1 goals, 0 assists. Minutes not supplied in the accessible table. All Football 2026/27 squad table accessed 2026-12-25: Tomislav Štrkalj, 11 appearances, 4 starts, 1 goals, 0 assists. Minutes not supplied in accessible table; existing goal/assist values retained if previously recorded."
   },
   {
     "record_id": "PSR-S1405-CL020-P00000499",

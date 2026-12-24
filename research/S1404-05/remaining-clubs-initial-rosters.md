@@ -1,6 +1,6 @@
 # 2025–26 league club roster expansion — working coverage
 
-Updated: 2026-12-24 (FBref enrichment and validation pass)
+Updated: 2026-12-24 (continued FBref enrichment and validation pass)
 
 ## Scope and status
 
@@ -25,10 +25,10 @@ All 16 clubs in the 2025–26 Persian Gulf Pro League have season-specific roste
 | Aluminium Arak | CL001 | 29 | 24 |
 | Shams Azar | EXT001 | 27 | 24 |
 | Zob Ahan | CL022 | 26 | 24 |
-| Mes Rafsanjan | CL043 | 34 | 31 |
-| **Total** | **16 clubs** | **476** | **392** |
+| Mes Rafsanjan | CL043 | 35 | 33 |
+| **Total** | **16 clubs** | **477** | **393** |
 
-The master player registry currently contains 453 unique player IDs. The canonical player-season file contains 392 unique records. These figures are working counts; identity reconciliation may merge duplicate spellings and add further player-club spells.
+The master player registry currently contains 454 unique player IDs. The canonical player-season file contains 393 unique records. These figures are working counts; identity reconciliation may merge duplicate spellings and add further player-club spells.
 
 ## Latest FBref league-only updates
 
@@ -49,6 +49,11 @@ The master player registry currently contains 453 unique player IDs. The canonic
 - Mes Rafsanjan: added Mehdi Sharifi's separate Mes Rafsanjan spell (11 apps, 9 starts, 743 minutes, 2 goals, 0 assists). His 2025-26 Fajr Sepasi spell remains a separate club record.
 - Sources: [FBref Esteghlal Khuzestan](https://fbref.com/en/squads/dbad5f2c/2025-2026/Esteghlal-Khuzestan-Stats) and [FBref Mehdi Sharifi](https://fbref.com/en/players/29658655/Mehdi-Sharifi).
 
+## Latest additions
+
+- Mes Rafsanjan roster expanded with Ahmadreza Zendehrouh (21 apps, 21 starts, 1,710 minutes, 0 goals, 2 assists) and Milad Fakhreddini (21 apps, 19 starts, 1,622 minutes, 0 goals, 2 assists), using FBref league-only rows.
+- Canonical records, player registry and source registry were updated together. Mehdi Sharifi's Mes Rafsanjan spell remains separate from his Fajr Sepasi spell.
+
 ## Competition separation and uncertainty
 
 Fussball Europa's Sepahan season page says 30 players were used and 3 competitions were played. Its player appearances/goals/assists are across all official competitions; they are used only for roster/position/transfer context, not copied into league-only fields.
@@ -63,7 +68,7 @@ FBref's Tractor page reports a league team record of 9-10-3 and 27-12 goals, whi
 - Ratings remain null.
 - Conflicts between sources are not silently resolved. Source provenance and provisional notes are retained.
 - Some source spellings are abbreviated or transliterated; Persian spellings are working normalizations and can be improved later.
-- Current structural validation: 453 unique player IDs; 87 unique sources; 392 unique player-season records; all 476 club roster references resolve; all record and roster source IDs resolve; no duplicate player IDs within a club file; all 16 JSON squad files parse; all 392 entries with league appearance data have canonical records with matching apps/goals/assists.
+- Current structural validation: 453 unique player IDs; 88 unique sources; 392 unique player-season records; all 477 club roster references resolve; all record and roster source IDs resolve; no duplicate player IDs within a club file; all 16 JSON squad files parse; all 393 entries with league appearance data have canonical records with matching apps/goals/assists.
 
 ## Files
 

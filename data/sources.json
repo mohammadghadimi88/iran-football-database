@@ -1074,5 +1074,85 @@
       "transfers"
     ],
     "notes": "Season page states one competition and 16 players used; player appearance totals and selected goals/assists are transcribed. Starts remain unknown."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-NOORAFKAN-2025-26",
+    "publisher": "FBref",
+    "title": "Noorafkan — 2025-2026 Persian Gulf Pro League player statistics",
+    "url": "https://fbref.com/en/players/cc251607/",
+    "source_type": "player_season_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "Individual player profile; values taken from the 2025-2026 1. Pro League row only, not all competitions."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-HAZBAVI-2025-26",
+    "publisher": "FBref",
+    "title": "Hazbavi — 2025-2026 Persian Gulf Pro League player statistics",
+    "url": "https://fbref.com/en/players/dc876c0f/Amin-Hazbavi",
+    "source_type": "player_season_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "Individual player profile; values taken from the 2025-2026 1. Pro League row only, not all competitions."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-LOTFI-2025-26",
+    "publisher": "FBref",
+    "title": "Lotfi — 2025-2026 Persian Gulf Pro League player statistics",
+    "url": "https://fbref.com/en/players/eef2bffa/",
+    "source_type": "player_season_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "Individual player profile; values taken from the 2025-2026 1. Pro League row only, not all competitions."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-ASKARI-2025-26",
+    "publisher": "FBref",
+    "title": "Askari — 2025-2026 Persian Gulf Pro League player statistics",
+    "url": "https://fbref.com/en/players/3381c12f/Mohammad-Askari",
+    "source_type": "player_season_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "Individual player profile; values taken from the 2025-2026 1. Pro League row only, not all competitions."
+  },
+  {
+    "source_id": "SRC-FBREF-PLAYER-KAVEH-REZAEI-2025-26",
+    "publisher": "FBref",
+    "title": "Kaveh Rezaei — 2025-2026 Persian Gulf Pro League player statistics",
+    "url": "https://fbref.com/en/players/2f895007/Kaveh-Rezaei",
+    "source_type": "player_season_statistics",
+    "accessed_on": "2026-12-24",
+    "supports": [
+      "league_appearances",
+      "starts",
+      "minutes",
+      "goals",
+      "assists"
+    ],
+    "notes": "Individual player profile; values taken from the 2025-2026 1. Pro League row only, not all competitions."
   }
 ]

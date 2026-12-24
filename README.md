@@ -51,14 +51,16 @@ Latest 2025–26 working coverage: 476 club-roster entries, 453 master player id
 
 ## Play the game
 
-A first playable Persian web-game prototype is available from the repository root:
+A playable Persian web-game prototype is available from the repository root through GitHub Pages:
 
-- Open `index.html` through GitHub Pages.
-- Choose your club.
-- The game randomly draws another available club-season from the database.
-- Draft an 11-player lineup from that historical roster in a fixed 4-3-3 formation. Players can only fill their primary or recorded secondary position, and each player can be selected once.
-- The current data coverage makes 2025–26 the only playable season for now. More club-season files automatically expand the draw pool when added.
+- Choose an initial club.
+- The game randomly selects a formation.
+- For each of the 11 slots, it draws a club and lets the user draft one eligible player from that club.
+- After the lineup is complete, the game simulates an 18-team double round-robin league (34 matches per team) and reveals the user's fixtures one by one.
+- Match outcomes are simulated from lineup strength; they are not historical match results.
 
-This first version deliberately stops at lineup creation. Match simulation, ratings, league progression and multiplayer are not enabled until their rules and data are ready. The interface is mobile-responsive and uses the existing JSON database directly; no paid backend is required. Future club logos can be added without changing player IDs or the game data model.
+Player strength currently uses a deliberately provisional formula based on available previous-season minutes, starts, goals and assists. Players without usable prior statistics receive a neutral fallback, not a factual rating. See [the rating model and limitations](docs/player-rating-model.md).
+
+The prototype is incomplete: current-season player statistics are sparse, position-specific performance data is missing, and some club rosters are partial. The simulator is intended to improve iteratively as the database grows.
 
 Game implementation notes: [game/README.md](game/README.md).

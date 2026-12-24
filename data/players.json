@@ -166,5 +166,45 @@
     "aliases": [],
     "status": "partially_verified",
     "notes": "Persian spelling is a normalized transliteration; verify against Persian club/Federation records where available."
+  },
+  {
+    "player_id": "P00000022",
+    "name_fa": "آرمین سهرابیان",
+    "name_en": "Armin Sohrabian",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian-script name normalized; confirm against a primary Persian-language club/Federation source. Player-season inclusion and statistics transcribed from the FBref player profile for the 2025-26 Persian Gulf Pro League."
+  },
+  {
+    "player_id": "P00000023",
+    "name_fa": "محمدرضا آزادی",
+    "name_en": "Mohammadreza Azadi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian-script name normalized; confirm against a primary Persian-language club/Federation source. Player-season inclusion and statistics transcribed from the FBref player profile for the 2025-26 Persian Gulf Pro League."
+  },
+  {
+    "player_id": "P00000024",
+    "name_fa": "داکنز نازون",
+    "name_en": "Duckens Nazon",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian-script name normalized; confirm against a primary Persian-language club/Federation source. Player-season inclusion and statistics transcribed from the FBref player profile for the 2025-26 Persian Gulf Pro League."
+  },
+  {
+    "player_id": "P00000025",
+    "name_fa": "عارف آقاسی",
+    "name_en": "Aref Aghasi",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian-script name normalized; confirm against a primary Persian-language club/Federation source. Player-season inclusion and statistics transcribed from the FBref player profile for the 2025-26 Persian Gulf Pro League."
+  },
+  {
+    "player_id": "P00000026",
+    "name_fa": "رامین رضاییان",
+    "name_en": "Ramin Rezaeian",
+    "aliases": [],
+    "status": "partially_verified",
+    "notes": "Persian-script name normalized; confirm against a primary Persian-language club/Federation source. Player-season inclusion and statistics transcribed from the FBref player profile for the 2025-26 Persian Gulf Pro League."
   }
 ]

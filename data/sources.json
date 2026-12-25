@@ -1774,5 +1774,20 @@
       "league_assists"
     ],
     "notes": "Line-up-derived club statistics; minutes are not exposed in the accessible table. Only exact player ID/name matches were updated. Conflicting goal totals were retained with notes rather than overwritten."
+  },
+  {
+    "source_id": "SRC-GIOSCORE-NASSAJI-PLAYER-STATS-2026-27",
+    "publisher": "GioScore",
+    "title": "Nassaji Mazandaran 2026/27 squad and player statistics",
+    "url": "https://gioscore.com/football/team/nassaji-mazandaran/17356",
+    "source_type": "club_player_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "league_appearances",
+      "league_minutes",
+      "league_goals",
+      "league_assists"
+    ],
+    "notes": "Player table lists league appearances, goals and assists; minutes are shown only for some players. Starts are not supplied. Only exact player-name matches against the local season roster were imported."
   }
 ]

@@ -1818,5 +1818,35 @@
       "league_assists"
     ],
     "notes": "Player table lists appearances, minutes for some players, goals and assists. Starts are not supplied. Only exact name matches against the local season roster were imported."
+  },
+  {
+    "source_id": "SRC-GIOSCORE-SHAMSAZAR-PLAYER-STATS-2026-27",
+    "publisher": "GioScore",
+    "title": "Shams Azar Qazvin 2026/27 squad and player statistics",
+    "url": "https://gioscore.com/football/team/shams-azar-qazvin/131933",
+    "source_type": "club_player_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "league_appearances",
+      "league_minutes",
+      "league_goals",
+      "league_assists"
+    ],
+    "notes": "Only exact player-name matches against the local season roster were imported. Starts are not supplied; minutes are imported only where displayed."
+  },
+  {
+    "source_id": "SRC-GIOSCORE-ZOBAHAN-PLAYER-STATS-2026-27",
+    "publisher": "GioScore",
+    "title": "Zob Ahan 2026/27 squad and player statistics",
+    "url": "https://gioscore.com/football/team/zob-ahan/3333",
+    "source_type": "club_player_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "league_appearances",
+      "league_minutes",
+      "league_goals",
+      "league_assists"
+    ],
+    "notes": "Only exact player-name matches against the local season roster were imported. Starts are not supplied; minutes are imported only where displayed."
   }
 ]

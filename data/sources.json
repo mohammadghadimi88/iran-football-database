@@ -1789,5 +1789,19 @@
       "league_assists"
     ],
     "notes": "Player table lists league appearances, goals and assists; minutes are shown only for some players. Starts are not supplied. Only exact player-name matches against the local season roster were imported."
+  },
+  {
+    "source_id": "SRC-GIOSCORE-GOLGOHAR-PLAYER-STATS-2026-27",
+    "publisher": "GioScore",
+    "title": "Gol Gohar 2026/27 squad and player statistics",
+    "url": "https://gioscore.com/football/team/gol-gohar/17358",
+    "source_type": "club_player_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "league_appearances",
+      "league_goals",
+      "league_assists"
+    ],
+    "notes": "Player table lists league appearances, goals and assists; minutes and starts are not exposed in the accessible table. Only exact player-name matches against the local season roster were imported."
   }
 ]

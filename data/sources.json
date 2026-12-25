@@ -1803,5 +1803,20 @@
       "league_assists"
     ],
     "notes": "Player table lists league appearances, goals and assists; minutes and starts are not exposed in the accessible table. Only exact player-name matches against the local season roster were imported."
+  },
+  {
+    "source_id": "SRC-GIOSCORE-CHADORMALU-PLAYER-STATS-2026-27",
+    "publisher": "GioScore",
+    "title": "Chadormalu SC 2026/27 squad and player statistics",
+    "url": "https://gioscore.com/football/team/chadormalu-sc/265011",
+    "source_type": "club_player_statistics",
+    "accessed_on": "2026-12-25",
+    "supports": [
+      "league_appearances",
+      "league_minutes",
+      "league_goals",
+      "league_assists"
+    ],
+    "notes": "Player table lists appearances, minutes for some players, goals and assists. Starts are not supplied. Only exact name matches against the local season roster were imported."
   }
 ]
